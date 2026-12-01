@@ -21,9 +21,41 @@ from guarida.config import DATA, ROOT
 
 CAL = DATA / "calendar.json"
 MAX_CAPTION, MAX_TAGS, MAX_BYTES, SIZE = 2200, 30, 8 * 1024 * 1024, (1080, 1350)
-LINE = re.compile(r"🛒 .+? – \$([\d.]+): (https?://\S+)")
+LINE = re.compile(r"🛒 (.+?) – \$([\d.]+): (https?://\S+)")
 BAD_TEXT = re.compile(r"\bNone\b|\bnan\b|\{|\}|undefined", re.I)
+# Colores que desentonan con la marca (verde/marrón/dorado); ver ERRORES.md
+OFF_PALETTE = {"durazno/rosado #ffb98f": (255, 185, 143)}
+GENERIC = re.compile(r"(?i)una gran opci[oó]n|ideal para|perfecto para|pasar un buen rato|no te lo pierdas|"
+                     r"para toda la familia y amigos|divertido para todos")
+MIN_INTRO = 90  # caracteres del párrafo que cuenta qué es el juego
 log = get_logger("quality", DATA / "quality.log").info
+
+
+def off_palette(im: Image.Image, tol: int = 4, min_px: int = 200) -> list[str]:
+    """Colores prohibidos presentes en la lámina (reducida sin mezclar colores). Tolerancia baja: el texto de la
+    plantilla usa el color exacto, mientras que las fotos de producto solo rozan algún píxel parecido."""
+    data = im.convert("RGB").resize((SIZE[0] // 2, SIZE[1] // 2), Image.NEAREST).tobytes()
+    reds, greens, blues = data[0::3], data[1::3], data[2::3]
+    found = []
+    for name, (r, g, b) in OFF_PALETTE.items():
+        hits = sum(1 for x, y, z in zip(reds, greens, blues) if abs(x - r) <= tol and abs(y - g) <= tol and abs(z - b) <= tol)
+        if hits >= min_px:
+            found.append(name)
+    return found
+
+
+def check_copy(cap: str) -> list[tuple[str, str]]:
+    """Narración: debe contar algo concreto y con energía, no frases de relleno."""
+    out: list[tuple[str, str]] = []
+    paras = [p.strip() for p in cap.split("\n\n") if p.strip()]
+    intro = paras[1] if len(paras) > 1 else ""
+    if intro and len(intro) < MIN_INTRO:
+        out.append(("error", f"la narración es muy corta ({len(intro)} caracteres, mínimo {MIN_INTRO})"))
+    if intro and not re.search(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", intro):
+        out.append(("aviso", "la narración no tiene ningún emoji (queda fría)"))
+    if GENERIC.search(cap):
+        out.append(("aviso", f"frase genérica: «{GENERIC.search(cap).group(0)}»"))
+    return out
 
 
 def check_static(entry: dict, calendar: list[dict] | None = None) -> list[tuple[str, str]]:
@@ -50,6 +82,9 @@ def check_static(entry: dict, calendar: list[dict] | None = None) -> list[tuple[
         with Image.open(p) as im:
             if im.size != SIZE:
                 out.append(("error", f"{rel} mide {im.size}, esperado {SIZE}"))
+            else:
+                for name in off_palette(im):
+                    out.append(("error", f"{rel} usa un color fuera de la paleta: {name}"))
     try:
         day = Date.fromisoformat(entry["date"])
     except (KeyError, ValueError):
@@ -62,6 +97,8 @@ def check_static(entry: dict, calendar: list[dict] | None = None) -> list[tuple[
             out.append(("aviso", "el caption dice 'ya estamos' antes de la apertura"))
     if entry.get("kind") != "catan" and not LINE.search(cap):
         out.append(("aviso", "el caption no tiene links de producto con precio"))
+    if entry.get("kind") != "catan":
+        out += check_copy(cap)
     if calendar and any(o.get("date") != entry.get("date") and o.get("caption") == cap for o in calendar):
         out.append(("aviso", "caption repetido en otro día"))
     return out
@@ -72,17 +109,20 @@ def check_live(entry: dict, fetch=None) -> list[tuple[str, str]]:
     if fetch is None:
         from guarida.catalog import parse_product as fetch
     out: list[tuple[str, str]] = []
-    for price, url in LINE.findall(entry.get("caption") or ""):
+    for name, price, url in LINE.findall(entry.get("caption") or ""):
         url = url.rstrip(".,")
         try:
             p = fetch(url)
         except Exception as e:
-            out.append(("aviso", f"no pude consultar {url} ({e})"))
+            out.append(("aviso", f"no pude consultar «{name}» ({url}): {e}"))
             continue
         if not p.get("in_stock"):
-            out.append(("error", f"sin stock: {p.get('name') or url}"))
-        if p.get("price") and f"{int(float(p['price'])):,}".replace(",", ".") != price:
-            out.append(("error", f"precio desactualizado de {p.get('name')}: caption ${price}, tienda ${float(p['price']):,.0f}"))
+            out.append(("error", f"«{name}» está sin stock en la tienda ({url})"))
+        if p.get("price"):
+            now = f"{int(float(p['price'])):,}".replace(",", ".")
+            if now != price:
+                out.append(("error", f"«{name}» tiene el precio desactualizado: el post dice ${price} y la tienda "
+                                     f"${now} ({url})"))
     return out
 
 

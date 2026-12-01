@@ -302,7 +302,7 @@ def party_slides(products):
     d = ImageDraw.Draw(img)
     y = logo(img, 40, 380)
     y = title(d, "PARTY GAMES", y + 20, 150, CREAM, INK, 10)
-    title(d, "¿CUÁL ES TU FAVORITO?", y, 66, "#ffb98f", INK, 8)
+    title(d, "¿CUÁL ES TU FAVORITO?", y, 66, "#f2d58a", INK, 8)
     spots = [(10, 440, 380), (350, 420, 380), (690, 440, 380), (110, 800, 440), (530, 800, 440)]
     for ph, (sx, sy, size) in zip(photos[:5], spots):
         blend(img, tile(ph, size), sx, sy)
@@ -322,9 +322,9 @@ def carousel_slides_tail(photo):
     d = ImageDraw.Draw(img)
     y = logo(img, 200, 760)
     y = title(d, "¿CUÁL ES TU FAVORITO?", y + 90, 120, CREAM, INK, 10)
-    y = title(d, "CONTANOS EN COMENTARIOS", y + 20, 58, "#ffb98f", INK, 7)
+    y = title(d, "CONTANOS EN COMENTARIOS", y + 20, 58, "#f2d58a", INK, 7)
     y = title(d, "ENVÍOS A TODO EL PAÍS", y + 80, 62, CREAM, INK, 7)
-    title(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 50, 44, "#ffb98f", INK, 6)
+    title(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 50, 44, "#f2d58a", INK, 6)
     out.append(img)
     return out
 

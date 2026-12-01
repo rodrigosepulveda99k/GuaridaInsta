@@ -35,7 +35,7 @@ def flyer(opened=False):
     d.line((300, y + 25, 780, y + 25), fill=TROLL, width=8)
     y = centered(d, "Paseo Alta Italia", y + 55, 62, CREAM, None, face=BOLD)
     y = centered(d, "Local 12", y - 5, 62, CREAM, None, face=BOLD)
-    centered(d, "@guaridadeltroll", 1235, 46, "#ffb98f", None, face=BOLD)
+    centered(d, "@guaridadeltroll", 1235, 46, "#f2d58a", None, face=BOLD)
     return img
 
 

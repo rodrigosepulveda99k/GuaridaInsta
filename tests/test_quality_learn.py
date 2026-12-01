@@ -18,7 +18,8 @@ def entry(tmp_path, monkeypatch):
     monkeypatch.setattr(quality, "ROOT", tmp_path)
     for i in (1, 2):
         Image.new("RGB", quality.SIZE).save(tmp_path / f"s{i}.jpg")
-    cap = ("Hook\n\n🛒 Juego – $20.000: https://tienda/productos/juego/\n\n📍 Ya estamos en Paseo Alta Italia, local 12\n"
+    cap = ("Hook\n\nUn arquero legendario contra una criatura de leyenda. 🏹 Combate táctico sin dados para dos jugadores.\n\n"
+           "🛒 Juego – $20.000: https://tienda/productos/juego/\n\n📍 Ya estamos en Paseo Alta Italia, local 12\n"
            "#juegosdemesa")
     return {"date": "2026-12-20", "caption": cap, "slides": ["s1.jpg", "s2.jpg"], "kind": "producto"}
 
@@ -40,7 +41,8 @@ def test_detects_blocking_problems(entry, tmp_path):
 def test_live_check_flags_price_and_stock(entry):
     fetch = lambda url: {"name": "Juego", "price": "25000", "in_stock": False}
     msgs = [m for lv, m in quality.check_live(entry, fetch) if lv == "error"]
-    assert any("sin stock" in m for m in msgs) and any("desactualizado" in m for m in msgs)
+    assert any("«Juego» está sin stock" in m for m in msgs)
+    assert any("«Juego» tiene el precio desactualizado: el post dice $20.000 y la tienda $25.000" in m for m in msgs)
     assert quality.check_live(entry, lambda u: {"name": "Juego", "price": "20000", "in_stock": True}) == []
 
 
@@ -48,6 +50,24 @@ def test_live_check_failure_is_only_a_warning(entry):
     def boom(url):
         raise OSError("sin red")
     assert [lv for lv, _ in quality.check_live(entry, boom)] == ["aviso"]
+
+
+def test_off_palette_color_is_blocked(tmp_path):
+    ok = Image.new("RGB", quality.SIZE, "#5d6e36")
+    bad = ok.copy()
+    bad.paste(Image.new("RGB", (400, 100), "#ffb98f"), (100, 100))
+    assert quality.off_palette(ok) == []
+    assert quality.off_palette(bad) == ["durazno/rosado #ffb98f"]
+
+
+def test_copy_check_flags_short_and_generic_narration():
+    short = "Hook\n\nUn juego.\n\n🛒 x"
+    assert ("error",) == tuple({lv for lv, _ in quality.check_copy(short) if lv == "error"})
+    generic = "Hook\n\n" + "Es una gran opción para la familia y los amigos de siempre. 🎲 " * 2 + "\n\n🛒 x"
+    assert any("genérica" in m for _, m in quality.check_copy(generic))
+    good = ("Hook\n\nUn arquero legendario contra una criatura de leyenda. 🏹 Combate táctico sin dados "
+            "para dos jugadores.\n\n🛒 x")
+    assert quality.check_copy(good) == []
 
 
 def test_learn_joins_and_ranks_by_reach():

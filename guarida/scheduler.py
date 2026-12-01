@@ -186,8 +186,11 @@ def main(argv: list[str] | None = None) -> int:
         log(f"{today}: [{level}] {msg}")
     problems = [m for lv, m in issues if lv == "error"]
     if problems:
+        if os.environ.get("GITHUB_ACTIONS"):
+            for m in problems:
+                print(f"::error title=Post {today} bloqueado::{m}")
         if not args.dry_run:
-            alert(f"No publico {today}: " + "; ".join(problems), load_env())
+            alert(f"No publico {today}:\n" + "\n".join(f"• {m}" for m in problems), load_env())
         return 1
     if args.dry_run:
         log(f"{today}: publicaría {len(entry['slides'])} láminas\n{entry['caption'][:200]}")

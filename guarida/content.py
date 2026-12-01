@@ -11,7 +11,7 @@ from guarida.images import (BOLD, CAROUSEL, CREAM, IMPACT, INK, ORANGE, THEMES, 
 
 ROOT = images.OUT.parent.parent
 STORE = "https://www.guaridadeltroll.com.ar"
-PEACH = "#ffb98f"
+PEACH = "#f2d58a"
 EXTRA = [{
     "name": "Coffee Rush Invierno", "url": f"{STORE}/productos/coffee-rush-invierno-ooluv/", "in_stock": True,
     "description": "Coffee Rush Invierno: nueva versión de Coffee Rush que nos transporta a una cafetería invernal. "

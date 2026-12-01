@@ -59,7 +59,7 @@ def slides():
     d = ImageDraw.Draw(img)
     y = logo(img, 40, 380)
     y = title(d, "CATAN", y + 10, 230, CREAM, INK, 12)
-    title(d, "TODA LA FAMILIA Y SUS EXPANSIONES", y - 20, 52, "#ffb98f", INK, 7)
+    title(d, "TODA LA FAMILIA Y SUS EXPANSIONES", y - 20, 52, "#f2d58a", INK, 7)
     spots = [("mercaderes", 10, 520, 380), ("navegantes", 350, 500, 380), ("piratas", 690, 520, 380),
              ("ciudades", 120, 840, 420), ("base", 540, 840, 420)]
     for key, sx, sy, size in spots:
@@ -73,7 +73,7 @@ def slides():
     title(d, "EL JUEGO BASE", 140, 90, CREAM, INK, 8)
     card(img, d, "base", (30, 300, 510), 480)
     card(img, d, "amp", (540, 300, 510), 480)
-    title(d, "PARA JUGAR HASTA 6", 1000, 70, "#ffb98f", INK, 7)
+    title(d, "PARA JUGAR HASTA 6", 1000, 70, "#f2d58a", INK, 7)
     title(d, "con la ampliación 5-6 jugadores", 1100, 46, CREAM, INK, 6)
     out.append(img)
 
@@ -91,17 +91,17 @@ def slides():
     title(d, "Y TAMBIÉN", 140, 90, CREAM, INK, 8)
     for i, key in enumerate(("duelo", "junior", "viajeros")):
         card(img, d, key, (20 + i * 350, 400, 340), 330, 36)
-    title(d, "Consultanos también por las", 960, 44, "#ffb98f", INK, 6)
-    title(d, "ampliaciones para 5-6 jugadores", 1020, 44, "#ffb98f", INK, 6)
+    title(d, "Consultanos también por las", 960, 44, "#f2d58a", INK, 6)
+    title(d, "ampliaciones para 5-6 jugadores", 1020, 44, "#f2d58a", INK, 6)
     out.append(img)
 
     img = gradient(CAROUSEL, TROLL, TROLL_DARK)
     d = ImageDraw.Draw(img)
     y = logo(img, 190, 760)
     y = title(d, "¿CUÁL ES TU CATAN?", y + 80, 120, CREAM, INK, 10)
-    y = title(d, "TODA LA FAMILIA CATAN", y + 20, 54, "#ffb98f", INK, 7)
+    y = title(d, "TODA LA FAMILIA CATAN", y + 20, 54, "#f2d58a", INK, 7)
     y = title(d, "ENVÍOS A TODO EL PAÍS", y + 70, 60, CREAM, INK, 7)
-    title(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 40, 42, "#ffb98f", INK, 6)
+    title(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 40, 42, "#f2d58a", INK, 6)
     out.append(img)
     return out
 
