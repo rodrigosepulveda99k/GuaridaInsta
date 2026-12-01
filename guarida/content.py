@@ -6,7 +6,7 @@ import unicodedata
 from PIL import Image, ImageDraw
 
 from guarida import assets, flyer as flyer_mod, images
-from guarida.images import (BOLD, CAROUSEL, CREAM, IMPACT, INK, ORANGE, PALETTE, blend, font, gradient, load_photo, logo,
+from guarida.images import (BOLD, CAROUSEL, CREAM, IMPACT, INK, ORANGE, THEMES, blend, font, gradient, load_photo, logo,
                             tile, title, wrap)
 
 ROOT = images.OUT.parent.parent
@@ -76,8 +76,11 @@ def blurb(product, limit=170):
     return text[:limit + 40]
 
 
+_theme = "clasico"
+
+
 def bg(idx):
-    return gradient(CAROUSEL, *PALETTE[idx % 2])
+    return gradient(CAROUSEL, *THEMES[_theme][idx % 2])
 
 
 def outlined(d, text, y, size, fill=CREAM, sw=8, face=IMPACT, width=1000):
@@ -193,7 +196,7 @@ def info(heading, bullets, product, idx):
 def end(kind, question, opened):
     if kind == "flyer":
         return flyer_mod.flyer(opened)
-    img = gradient(CAROUSEL, *PALETTE[1])
+    img = gradient(CAROUSEL, *THEMES[_theme][1])
     d = ImageDraw.Draw(img)
     y = logo(img, 190, 760)
     y = outlined(d, question.upper(), y + 80, 104, width=960) + 20
@@ -203,6 +206,8 @@ def end(kind, question, opened):
 
 
 def build_slides(entry, opened):
+    global _theme
+    _theme = entry.get("theme", "clasico")
     kind = entry["kind"]
     prods = [find(n) for n in entry["products"]]
     last = end(entry.get("end", "cta"), entry["question"], opened)

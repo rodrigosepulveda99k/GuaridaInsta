@@ -19,7 +19,7 @@ from datetime import date, datetime, timezone
 
 from PIL import Image
 
-from guarida import images
+from guarida import images, quality
 from guarida.common import get_logger, load_env, session, write_json_atomic
 from guarida.config import (DATA, GRAPH_API as API, HTTP_TIMEOUT, MAX_ATTEMPTS, ROOT, TOKEN_RENEW_DAYS,
                             TOKEN_WARN_DAYS)
@@ -163,6 +163,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--skip-live", action="store_true", help="no comparar precio y stock con la tienda")
     ap.add_argument("--require-approval", action="store_true", help="no publica sin data/approvals/<fecha>.ok")
     ap.add_argument("--approve", metavar="FECHA", help="aprueba la publicación de esa fecha y sale")
     args = ap.parse_args(argv)
@@ -180,6 +181,14 @@ def main(argv: list[str] | None = None) -> int:
     if st.get("done"):
         log(f"{today}: ya publicado ({st.get('id')})")
         return 0
+    issues = quality.validate(entry, json.loads(CAL.read_text(encoding="utf-8")), live=not args.skip_live)
+    for level, msg in issues:
+        log(f"{today}: [{level}] {msg}")
+    problems = [m for lv, m in issues if lv == "error"]
+    if problems:
+        if not args.dry_run:
+            alert(f"No publico {today}: " + "; ".join(problems), load_env())
+        return 1
     if args.dry_run:
         log(f"{today}: publicaría {len(entry['slides'])} láminas\n{entry['caption'][:200]}")
         return 0

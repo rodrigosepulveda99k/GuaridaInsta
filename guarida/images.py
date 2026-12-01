@@ -79,6 +79,13 @@ CAVE, CAVE_DARK = "#906643", "#5a3d24"
 TROLL, TROLL_DARK = "#5d6e36", "#38441f"
 CREAM, INK, ORANGE = "#f7f4ec", "#2a2820", "#d96a3f"
 PALETTE = [(CAVE, CAVE_DARK), (TROLL, TROLL_DARK)]
+# Temas de diseño: cada uno alterna dos degradés entre láminas. El plan rota entre ellos y las métricas dicen cuál rinde.
+THEMES = {
+    "clasico": PALETTE,
+    "noche": [("#4a3a8a", "#1c1230"), ("#1f5a8a", "#0e2a45")],
+    "fuego": [("#c2512d", "#7a2a12"), ("#8c2f39", "#4a1219")],
+    "bosque": [("#2f8a78", "#164a40"), (TROLL, TROLL_DARK)],
+}
 LOGO = ROOT / "assets" / "logo.png"
 
 

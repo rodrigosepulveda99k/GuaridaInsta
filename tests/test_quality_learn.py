@@ -1,0 +1,62 @@
+import json
+
+import pytest
+from PIL import Image
+
+from guarida import learn, quality
+from guarida.images import THEMES
+from guarida.plan import theme_for
+
+
+def test_consecutive_days_never_share_theme():
+    assert all(theme_for(d) != theme_for(d + 1) for d in range(1, 31))
+    assert set(theme_for(d) for d in range(1, 5)) == set(THEMES)
+
+
+@pytest.fixture
+def entry(tmp_path, monkeypatch):
+    monkeypatch.setattr(quality, "ROOT", tmp_path)
+    for i in (1, 2):
+        Image.new("RGB", quality.SIZE).save(tmp_path / f"s{i}.jpg")
+    cap = ("Hook\n\n🛒 Juego – $20.000: https://tienda/productos/juego/\n\n📍 Ya estamos en Paseo Alta Italia, local 12\n"
+           "#juegosdemesa")
+    return {"date": "2026-12-20", "caption": cap, "slides": ["s1.jpg", "s2.jpg"], "kind": "producto"}
+
+
+def test_valid_entry_has_no_issues(entry):
+    assert quality.check_static(entry) == []
+
+
+def test_detects_blocking_problems(entry, tmp_path):
+    Image.new("RGB", (500, 500)).save(tmp_path / "s2.jpg")
+    entry["slides"].append("falta.jpg")
+    entry["caption"] += " None"
+    entry["date"] = "2026-12-15"
+    entry["caption"] += "\n📍 Abrimos local el 12/12"
+    msgs = " | ".join(m for lv, m in quality.check_static(entry) if lv == "error")
+    assert "mide" in msgs and "falta la lámina" in msgs and "None" in msgs and "ya pasó" in msgs
+
+
+def test_live_check_flags_price_and_stock(entry):
+    fetch = lambda url: {"name": "Juego", "price": "25000", "in_stock": False}
+    msgs = [m for lv, m in quality.check_live(entry, fetch) if lv == "error"]
+    assert any("sin stock" in m for m in msgs) and any("desactualizado" in m for m in msgs)
+    assert quality.check_live(entry, lambda u: {"name": "Juego", "price": "20000", "in_stock": True}) == []
+
+
+def test_live_check_failure_is_only_a_warning(entry):
+    def boom(url):
+        raise OSError("sin red")
+    assert [lv for lv, _ in quality.check_live(entry, boom)] == ["aviso"]
+
+
+def test_learn_joins_and_ranks_by_reach():
+    cal = [{"date": f"2026-12-0{i}", "caption": f"post {i}", "kind": "lista" if i < 4 else "producto",
+            "theme": "noche", "end": "cta", "products": 3} for i in range(1, 7)]
+    media = [{"caption": f"post {i}", "reach": 100 * i, "saved": i, "like_count": 10, "comments_count": 0}
+             for i in range(1, 7)] + [{"caption": "otro", "reach": 5}]
+    rows = learn.join(media, cal)
+    assert len(rows) == 6
+    g = learn.group(rows, "kind")
+    assert [x["name"] for x in g] == ["producto", "lista"] and g[0]["n"] == 3
+    assert "«producto» rinde más que «lista»" in learn.render(rows)

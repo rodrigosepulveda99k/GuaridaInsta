@@ -8,7 +8,11 @@
    "data/calendar/2026-12-01/slide_3.jpg",
    "data/calendar/2026-12-01/slide_4.jpg",
    "data/calendar/2026-12-01/slide_5.jpg"
-  ]
+  ],
+  "kind": "catan",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 0
  },
  {
   "date": "2026-12-02",
@@ -18,7 +22,11 @@
    "data/calendar/2026-12-02/slide_2.jpg",
    "data/calendar/2026-12-02/slide_3.jpg",
    "data/calendar/2026-12-02/slide_4.jpg"
-  ]
+  ],
+  "kind": "info",
+  "theme": "fuego",
+  "end": "cta",
+  "products": 2
  },
  {
   "date": "2026-12-03",
@@ -28,7 +36,11 @@
    "data/calendar/2026-12-03/slide_2.jpg",
    "data/calendar/2026-12-03/slide_3.jpg",
    "data/calendar/2026-12-03/slide_4.jpg"
-  ]
+  ],
+  "kind": "info",
+  "theme": "bosque",
+  "end": "flyer",
+  "products": 1
  },
  {
   "date": "2026-12-04",
@@ -38,7 +50,11 @@
    "data/calendar/2026-12-04/slide_2.jpg",
    "data/calendar/2026-12-04/slide_3.jpg",
    "data/calendar/2026-12-04/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 2
  },
  {
   "date": "2026-12-05",
@@ -47,7 +63,11 @@
    "data/calendar/2026-12-05/slide_1.jpg",
    "data/calendar/2026-12-05/slide_2.jpg",
    "data/calendar/2026-12-05/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "noche",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-06",
@@ -57,7 +77,11 @@
    "data/calendar/2026-12-06/slide_2.jpg",
    "data/calendar/2026-12-06/slide_3.jpg",
    "data/calendar/2026-12-06/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "fuego",
+  "end": "flyer",
+  "products": 2
  },
  {
   "date": "2026-12-07",
@@ -68,7 +92,11 @@
    "data/calendar/2026-12-07/slide_3.jpg",
    "data/calendar/2026-12-07/slide_4.jpg",
    "data/calendar/2026-12-07/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "bosque",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-08",
@@ -78,7 +106,11 @@
    "data/calendar/2026-12-08/slide_2.jpg",
    "data/calendar/2026-12-08/slide_3.jpg",
    "data/calendar/2026-12-08/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 2
  },
  {
   "date": "2026-12-09",
@@ -87,7 +119,11 @@
    "data/calendar/2026-12-09/slide_1.jpg",
    "data/calendar/2026-12-09/slide_2.jpg",
    "data/calendar/2026-12-09/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "noche",
+  "end": "flyer",
+  "products": 1
  },
  {
   "date": "2026-12-10",
@@ -98,7 +134,11 @@
    "data/calendar/2026-12-10/slide_3.jpg",
    "data/calendar/2026-12-10/slide_4.jpg",
    "data/calendar/2026-12-10/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "fuego",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-11",
@@ -107,7 +147,11 @@
    "data/calendar/2026-12-11/slide_1.jpg",
    "data/calendar/2026-12-11/slide_2.jpg",
    "data/calendar/2026-12-11/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "bosque",
+  "end": "flyer",
+  "products": 1
  },
  {
   "date": "2026-12-12",
@@ -118,7 +162,11 @@
    "data/calendar/2026-12-12/slide_3.jpg",
    "data/calendar/2026-12-12/slide_4.jpg",
    "data/calendar/2026-12-12/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "clasico",
+  "end": "flyer",
+  "products": 3
  },
  {
   "date": "2026-12-13",
@@ -128,7 +176,11 @@
    "data/calendar/2026-12-13/slide_2.jpg",
    "data/calendar/2026-12-13/slide_3.jpg",
    "data/calendar/2026-12-13/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "noche",
+  "end": "cta",
+  "products": 2
  },
  {
   "date": "2026-12-14",
@@ -137,7 +189,11 @@
    "data/calendar/2026-12-14/slide_1.jpg",
    "data/calendar/2026-12-14/slide_2.jpg",
    "data/calendar/2026-12-14/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "fuego",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-15",
@@ -148,7 +204,11 @@
    "data/calendar/2026-12-15/slide_3.jpg",
    "data/calendar/2026-12-15/slide_4.jpg",
    "data/calendar/2026-12-15/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "bosque",
+  "end": "flyer",
+  "products": 3
  },
  {
   "date": "2026-12-16",
@@ -157,7 +217,11 @@
    "data/calendar/2026-12-16/slide_1.jpg",
    "data/calendar/2026-12-16/slide_2.jpg",
    "data/calendar/2026-12-16/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-17",
@@ -168,7 +232,11 @@
    "data/calendar/2026-12-17/slide_3.jpg",
    "data/calendar/2026-12-17/slide_4.jpg",
    "data/calendar/2026-12-17/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "noche",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-18",
@@ -178,7 +246,11 @@
    "data/calendar/2026-12-18/slide_2.jpg",
    "data/calendar/2026-12-18/slide_3.jpg",
    "data/calendar/2026-12-18/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "fuego",
+  "end": "flyer",
+  "products": 2
  },
  {
   "date": "2026-12-19",
@@ -187,7 +259,11 @@
    "data/calendar/2026-12-19/slide_1.jpg",
    "data/calendar/2026-12-19/slide_2.jpg",
    "data/calendar/2026-12-19/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "bosque",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-20",
@@ -198,7 +274,11 @@
    "data/calendar/2026-12-20/slide_3.jpg",
    "data/calendar/2026-12-20/slide_4.jpg",
    "data/calendar/2026-12-20/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-21",
@@ -207,7 +287,11 @@
    "data/calendar/2026-12-21/slide_1.jpg",
    "data/calendar/2026-12-21/slide_2.jpg",
    "data/calendar/2026-12-21/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "noche",
+  "end": "flyer",
+  "products": 1
  },
  {
   "date": "2026-12-22",
@@ -218,7 +302,11 @@
    "data/calendar/2026-12-22/slide_3.jpg",
    "data/calendar/2026-12-22/slide_4.jpg",
    "data/calendar/2026-12-22/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "fuego",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-23",
@@ -229,7 +317,11 @@
    "data/calendar/2026-12-23/slide_3.jpg",
    "data/calendar/2026-12-23/slide_4.jpg",
    "data/calendar/2026-12-23/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "bosque",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-24",
@@ -238,7 +330,11 @@
    "data/calendar/2026-12-24/slide_1.jpg",
    "data/calendar/2026-12-24/slide_2.jpg",
    "data/calendar/2026-12-24/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "clasico",
+  "end": "flyer",
+  "products": 1
  },
  {
   "date": "2026-12-25",
@@ -248,7 +344,11 @@
    "data/calendar/2026-12-25/slide_2.jpg",
    "data/calendar/2026-12-25/slide_3.jpg",
    "data/calendar/2026-12-25/slide_4.jpg"
-  ]
+  ],
+  "kind": "versus",
+  "theme": "noche",
+  "end": "cta",
+  "products": 2
  },
  {
   "date": "2026-12-26",
@@ -259,7 +359,11 @@
    "data/calendar/2026-12-26/slide_3.jpg",
    "data/calendar/2026-12-26/slide_4.jpg",
    "data/calendar/2026-12-26/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "fuego",
+  "end": "cta",
+  "products": 3
  },
  {
   "date": "2026-12-27",
@@ -270,7 +374,11 @@
    "data/calendar/2026-12-27/slide_3.jpg",
    "data/calendar/2026-12-27/slide_4.jpg",
    "data/calendar/2026-12-27/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "bosque",
+  "end": "flyer",
+  "products": 3
  },
  {
   "date": "2026-12-28",
@@ -279,7 +387,11 @@
    "data/calendar/2026-12-28/slide_1.jpg",
    "data/calendar/2026-12-28/slide_2.jpg",
    "data/calendar/2026-12-28/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "clasico",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-29",
@@ -288,7 +400,11 @@
    "data/calendar/2026-12-29/slide_1.jpg",
    "data/calendar/2026-12-29/slide_2.jpg",
    "data/calendar/2026-12-29/slide_3.jpg"
-  ]
+  ],
+  "kind": "producto",
+  "theme": "noche",
+  "end": "cta",
+  "products": 1
  },
  {
   "date": "2026-12-30",
@@ -299,7 +415,11 @@
    "data/calendar/2026-12-30/slide_3.jpg",
    "data/calendar/2026-12-30/slide_4.jpg",
    "data/calendar/2026-12-30/slide_5.jpg"
-  ]
+  ],
+  "kind": "lista",
+  "theme": "fuego",
+  "end": "flyer",
+  "products": 3
  },
  {
   "date": "2026-12-31",
@@ -307,6 +427,10 @@
   "slides": [
    "data/calendar/2026-12-31/slide_1.jpg",
    "data/calendar/2026-12-31/slide_2.jpg"
-  ]
+  ],
+  "kind": "cierre",
+  "theme": "bosque",
+  "end": "cta",
+  "products": 5
  }
 ]

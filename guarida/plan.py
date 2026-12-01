@@ -8,6 +8,7 @@ from datetime import date
 
 from guarida import catan, content
 from guarida.common import write_json_atomic
+from guarida.images import THEMES
 
 YEAR = 2026
 FLYER_DAYS = {3, 6, 9, 11, 12, 15, 18, 21, 24, 27, 30}
@@ -123,6 +124,12 @@ ENTRIES = [
 ]
 
 
+def theme_for(day: int) -> str:
+    """Rota los temas de diseño; días consecutivos nunca repiten estilo."""
+    names = list(THEMES)
+    return names[day % len(names)]
+
+
 def build(only=None):
     out = []
     for e in ENTRIES:
@@ -130,10 +137,12 @@ def build(only=None):
             continue
         d = date(YEAR, 12, e["day"])
         opened = d >= date(YEAR, 12, 12)
+        theme = theme_for(e["day"])
+        end = "flyer" if e["day"] in FLYER_DAYS else "cta"
         if e["kind"] == "catan":
-            slides, text = catan.slides(), catan.caption()
+            slides, text, theme, end = catan.slides(), catan.caption(), "clasico", "cta"
         else:
-            e = {**e, "end": "flyer" if e["day"] in FLYER_DAYS else "cta"}
+            e = {**e, "end": end, "theme": theme}
             slides, text = content.build_slides(e, opened), content.caption(e, d)
         folder = content.ROOT / "data" / "calendar" / d.isoformat()
         folder.mkdir(parents=True, exist_ok=True)
@@ -142,7 +151,8 @@ def build(only=None):
             p = folder / f"slide_{i}.jpg"
             s.save(p, "JPEG", quality=92)
             paths.append(p.relative_to(content.ROOT).as_posix())
-        out.append({"date": d.isoformat(), "caption": text, "slides": paths})
+        out.append({"date": d.isoformat(), "caption": text, "slides": paths, "kind": e["kind"], "theme": theme,
+                    "end": end, "products": len(e.get("products", []))})
         print(d, e["kind"], len(slides), "láminas")
     return out
 

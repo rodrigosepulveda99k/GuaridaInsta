@@ -57,6 +57,12 @@ renueva solo cuando faltan 30 días o menos. Sin esas claves estima el vencimien
 Los errores se escriben en `data/ALERTA.txt`, se muestran como globo de Windows y, si completás
 `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, llegan también por Telegram.
 
+## Calidad, diseño y aprendizaje
+
+- **Validador** (`python -m guarida.quality --date AAAA-MM-DD --live`): antes de publicar, el scheduler revisa caption, láminas (cantidad, tamaño 1080x1350, peso), textos desactualizados y, en vivo, que el precio y el stock de cada producto coincidan con la tienda. Un error frena la publicación y avisa (workflow en rojo). `--skip-live` en el scheduler omite la consulta a la tienda.
+- **Temas de diseño** (`THEMES` en `images.py`): `plan.py` rota entre `clasico`, `noche`, `fuego` y `bosque`, sin repetir en días seguidos. Cada día del calendario guarda `kind`, `theme`, `end` y `products`.
+- **Aprendizajes** (`python -m guarida.learn --fetch`): cruza las métricas de Instagram con esos datos y escribe `learnings/APRENDIZAJES.md` (alcance, guardados y engagement por tipo, tema, cierre y cantidad de productos). Corre solo los lunes con el workflow `Aprendizajes`.
+
 ## Notas
 
 - `data/` (salvo `calendar.json` y `calendar/`) y `.env` no se versionan. Los logs rotan (1 MB x 3).

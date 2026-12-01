@@ -1,0 +1,36 @@
+name: Aprendizajes
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"  # lunes 10:00 Argentina
+  workflow_dispatch:
+
+concurrency:
+  group: aprendizajes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  aprender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Bajar métricas y generar informe
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m guarida.learn --fetch
+      - name: Guardar informe
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add learnings
+          git diff --cached --quiet || (git commit -m "Actualizar aprendizajes $(date +%F)" && git pull --rebase origin main && git push)

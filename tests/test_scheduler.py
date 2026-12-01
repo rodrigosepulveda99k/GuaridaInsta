@@ -12,7 +12,15 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setattr(scheduler, "CAL", cal)
     monkeypatch.setattr(scheduler, "STATE", tmp_path / "state.json")
     monkeypatch.setattr(scheduler, "APPROVALS", tmp_path / "approvals")
+    monkeypatch.setattr(scheduler.quality, "validate", lambda *a, **k: [])
     return tmp_path
+
+
+def test_validation_errors_block_publishing(env, monkeypatch):
+    monkeypatch.setattr(scheduler.quality, "validate", lambda *a, **k: [("error", "precio desactualizado")])
+    monkeypatch.setattr(scheduler, "load_env", lambda: {})
+    assert scheduler.main(["--date", "2026-12-05"]) == 1
+    assert not (env / "state.json").exists()
 
 
 def test_no_entry_for_date_is_ok(env):
