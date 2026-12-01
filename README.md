@@ -63,6 +63,8 @@ Los errores se escriben en `data/ALERTA.txt`, se muestran como globo de Windows 
 - **Temas de diseño** (`THEMES` en `images.py`): `plan.py` rota entre `clasico`, `noche`, `fuego` y `bosque`, sin repetir en días seguidos. Cada día del calendario guarda `kind`, `theme`, `end` y `products`.
 - **Aprendizajes** (`python -m guarida.learn --fetch`): cruza las métricas de Instagram con esos datos y escribe `learnings/APRENDIZAJES.md` (alcance, guardados y engagement por tipo, tema, cierre y cantidad de productos). Corre solo los lunes con el workflow `Aprendizajes`.
 
+- **Proveedores** (`python -m guarida.suppliers`): lee los Excel de Invictvs y Maldon desde Descargas (o `GUARIDA_DOWNLOADS`), detecta productos nuevos comparando versiones, los cruza con la tienda y sugiere posts en `proveedores/NUEVOS.md`. Esa carpeta no se sube (tiene costos mayoristas). Ver `PROVEEDORES.md`.
+
 ## Notas
 
 - `data/` (salvo `calendar.json` y `calendar/`) y `.env` no se versionan. Los logs rotan (1 MB x 3).

@@ -4,3 +4,6 @@ data/*
 !data/calendar/
 __pycache__/
 .pytest_cache/
+
+# costos mayoristas: el repo es público
+proveedores/
