@@ -18,7 +18,15 @@ def get(url):
     return BeautifulSoup(r.text, "html.parser")
 
 
-def product_links():
+def sitemap_links():
+    """Productos publicados según sitemap.xml (incluye los que no salen en el listado paginado)."""
+    r = session().get(f"{BASE}/sitemap.xml", headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    urls = re.findall(r"<loc>\s*(https?://[^<\s]+/productos/[^<\s/?]+/?)\s*</loc>", r.text)
+    return sorted({u if u.endswith("/") else u + "/" for u in urls})
+
+
+def listing_links():
     links, page = [], 1
     while True:
         soup = get(f"{BASE}/productos/?page={page}")
@@ -34,6 +42,14 @@ def product_links():
         time.sleep(0.5)
 
 
+def product_links():
+    """Unión del listado paginado y el sitemap, sin duplicados (con '/' final)."""
+    try:
+        extra = sitemap_links()
+    except requests.RequestException as e:
+        print("sitemap no disponible:", e)
+        extra = []
+    return sorted({u if u.endswith("/") else u + "/" for u in [*listing_links(), *extra]})
 def parse_product(url):
     soup = get(url)
     product = {}

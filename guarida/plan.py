@@ -110,7 +110,7 @@ ENTRIES = [
     E(28, "producto", ["Taco vs Burrito"], "Tacos contra burritos: la guerra del almuerzo",
       "Estrategia y humor para preparar el mejor plato antes que tus rivales.", "¿TACO O BURRITO?",
       tags=["#tacovsburrito"]),
-    E(29, "producto", ["Unmatched Battle of Legends Vol. 1"], "Leyendas contra leyendas: Unmatched",
+    E(29, "producto", ["Unmatched: Robin Hood vs Bigfoot"], "Robin Hood contra Bigfoot",
       "Combate táctico sin dados para dos jugadores. Cada héroe tiene su propio mazo y estilo.", "¿QUIÉN GANA?",
       tags=["#unmatched"]),
     E(30, "lista", ["Brass", "Agricola", "La Guerra del Anillo"], "Para los que juegan en serio",

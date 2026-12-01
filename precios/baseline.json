@@ -1,0 +1,834 @@
+{
+ "date": "2026-12-01",
+ "rate": 1585.0,
+ "products": {
+  "https://www.guaridadeltroll.com.ar/productos/7-wonders-duel/": {
+   "name": "7 Wonders Duel",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/7-wonders-muestra/": {
+   "name": "7 Wonders edición Estándar",
+   "ars": 160000.0,
+   "usd": 100.95,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/agricola/": {
+   "name": "Agricola",
+   "ars": 170000.0,
+   "usd": 107.26,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/akropolis-1q8m7/": {
+   "name": "Akrópolis",
+   "ars": 70000.0,
+   "usd": 44.16,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/alce-agrupa-caos-una-aventura-salvaje-116w5/": {
+   "name": "Alce Agrupa Caos - Una Aventura Salvaje",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/alhambra-muestra/": {
+   "name": "Alhambra",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/amigos-de-mierda-2-1rqgj/": {
+   "name": "Amigos de Mierda 2",
+   "ars": 20000.0,
+   "usd": 12.62,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/amigos-de-mierda/": {
+   "name": "Amigos de Mierda",
+   "ars": 20000.0,
+   "usd": 12.62,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/ark-nova-1t99d/": {
+   "name": "Ark Nova",
+   "ars": 180000.0,
+   "usd": 113.56,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/aventureros-america-90ivq/": {
+   "name": "Aventureros al Tren",
+   "ars": 120000.0,
+   "usd": 75.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/aventureros-europa-180oz/": {
+   "name": "Aventureros al Tren EUROPA",
+   "ars": 120000.0,
+   "usd": 75.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/azul-duel0-1a639/": {
+   "name": "Azul Duel",
+   "ars": 80000.0,
+   "usd": 50.47,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/azul-mini/": {
+   "name": "Azul Mini",
+   "ars": 85000.0,
+   "usd": 53.63,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/azul-pabellon-de-verano-mini/": {
+   "name": "Azul: Pabellón de Verano Mini",
+   "ars": 85000.0,
+   "usd": 53.63,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/barbecubes-1hpcm/": {
+   "name": "Barbecubes",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/bitoku-expansion/": {
+   "name": "Bitoku + Expansión",
+   "ars": 200000.0,
+   "usd": 126.18,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/boticario/": {
+   "name": "Boticario",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/brass/": {
+   "name": "Brass",
+   "ars": 200000.0,
+   "usd": 126.18,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/brick-like-this-lego-l02b6/": {
+   "name": "Brick Like This - LEGO",
+   "ars": 78900.0,
+   "usd": 49.78,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/carcassonne-big-box-muestra/": {
+   "name": "Carcassonne Big Box (Muestra)",
+   "ars": 160000.0,
+   "usd": 100.95,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/carrera-loca-1f9sp/": {
+   "name": "Carrera Loca",
+   "ars": 130000.0,
+   "usd": 82.02,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-4tax5/": {
+   "name": "Catan",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-amp-5-6-jug-1ei6y/": {
+   "name": "CATAN AMP. 5-6 JUG.",
+   "ars": 60500.0,
+   "usd": 38.17,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-el-duelo-eras-oscuras-er-1rh6k/": {
+   "name": "Catan El Duelo: Eras Oscuras, Eras Doradas",
+   "ars": 55000.0,
+   "usd": 34.7,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-mercaderes-y-barbaros-7zy4t/": {
+   "name": "Catan: expansión Mercaderes y Barbaros",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/citadels-duel-1ck0s/": {
+   "name": "Citadels Duel",
+   "ars": 75000.0,
+   "usd": 47.32,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/cod-secreto-regreso-a-hogwarts-zl813/": {
+   "name": "Código Secreto: Regreso a Hogwarts",
+   "ars": 77500.0,
+   "usd": 48.9,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/codigo-secreto-4a9hn/": {
+   "name": "Código Secreto",
+   "ars": 65000.0,
+   "usd": 41.01,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/coffee-rush-invierno-ooluv/": {
+   "name": "Coffee Rush Invierno",
+   "ars": 120000.0,
+   "usd": 75.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/coffee-rush/": {
+   "name": "Coffee Rush",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/cofre-de-baratijas-1t189/": {
+   "name": "Cofre de Baratijas",
+   "ars": 46000.0,
+   "usd": 29.02,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/covenant-1o4ft/": {
+   "name": "Covenant",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/cover-your-assets/": {
+   "name": "Cover Your Assets",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/daitoshi-rrx4y/": {
+   "name": "Daitoshi",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/decisiones-de-mierda-18tn4/": {
+   "name": "Decisiones de Mierda",
+   "ars": 20000.0,
+   "usd": 12.62,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-disney-1839e/": {
+   "name": "DIXIT Disney",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit/": {
+   "name": "Dixit",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dnup-1tv34/": {
+   "name": "Dnup",
+   "ars": 36000.0,
+   "usd": 22.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/don-t-get-stabbed/": {
+   "name": "Don't Get Stabbed!",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/don-t-go-in-there/": {
+   "name": "Don't Go In There",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/doomlings/": {
+   "name": "Doomlings",
+   "ars": 55000.0,
+   "usd": 34.7,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/duel-for-cardia-m459x/": {
+   "name": "Duelo por Cardia",
+   "ars": 36000.0,
+   "usd": 22.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/el-jardin-de-alicia-13jmn/": {
+   "name": "El Jardin de Alicia",
+   "ars": 50000.0,
+   "usd": 31.55,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/el-monstruo-de-colores-buq6p/": {
+   "name": "El Monstruo de Colores",
+   "ars": 75000.0,
+   "usd": 47.32,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/el-senor-de-los-anillos-el-destino-de-la-comunidad/": {
+   "name": "El Señor de los Anillos: El destino de la Comunidad",
+   "ars": 260000.0,
+   "usd": 164.04,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/ese-juego-de-los-sonidos-8occc/": {
+   "name": "Ese juego de los sonidos",
+   "ars": 95000.0,
+   "usd": 59.94,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/everdell-muestra/": {
+   "name": "Everdell (Muestra)",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/evergreen/": {
+   "name": "Evergreen",
+   "ars": 130000.0,
+   "usd": 82.02,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/expansiones-para-say-my-name/": {
+   "name": "Expansiones para Say my name",
+   "ars": 12000.0,
+   "usd": 7.57,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/experimento-626-un-juego-de-travesuras-alienigenas-19xuh/": {
+   "name": "Experimento 626: un juego de travesuras alienígenas",
+   "ars": 36000.0,
+   "usd": 22.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/exploding-kittens-muestra/": {
+   "name": "Exploding Kittens",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/face-change-1bx48/": {
+   "name": "Face Change",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/fantasma-blitz/": {
+   "name": "Fantasma Blitz",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/flip-7/": {
+   "name": "Flip 7",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/flores-escarchadas-1lz7r/": {
+   "name": "Flores Escarchadas",
+   "ars": 95000.0,
+   "usd": 59.94,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/garden-nation/": {
+   "name": "Garden Nation",
+   "ars": 70000.0,
+   "usd": 44.16,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/gaudi-yhnnr/": {
+   "name": "Gaudí",
+   "ars": 80000.0,
+   "usd": 50.47,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/got-five-4bg38/": {
+   "name": "Got Five!",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/guerra-del-anillo-z2dvf/": {
+   "name": "La Guerra del Anillo",
+   "ars": 250000.0,
+   "usd": 157.73,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/h-d-p-itylu/": {
+   "name": "H.D.P",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/hanabi-uc4jo/": {
+   "name": "Hanabi",
+   "ars": 22000.0,
+   "usd": 13.88,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/harmonies/": {
+   "name": "Harmonies",
+   "ars": 120000.0,
+   "usd": 75.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/hdp-dibujame-1tz9b/": {
+   "name": "HDP Dibujame",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/heat-pedal-to-the-metal/": {
+   "name": "HEAT: Pedal to the Metal",
+   "ars": 230000.0,
+   "usd": 145.11,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/hive-pocket-ultimate-18tnj/": {
+   "name": "Hive Pocket Ultimate",
+   "ars": 50000.0,
+   "usd": 31.55,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/hues-and-cues-193f4/": {
+   "name": "Hues and Cues",
+   "ars": 80000.0,
+   "usd": 50.47,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/iceberg-11z6q/": {
+   "name": "Iceberg",
+   "ars": 55000.0,
+   "usd": 34.7,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/jinxo-p5b6j/": {
+   "name": "Jinxo",
+   "ars": 70000.0,
+   "usd": 44.16,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/kienparake-kjwm2/": {
+   "name": "KiénParaKé",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/king-of-tokio-duel-or2yo/": {
+   "name": "King of Tokio - Duel",
+   "ars": 85000.0,
+   "usd": 53.63,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/king-of-tokyo-monster-box/": {
+   "name": "King of Tokyo: Monster Box",
+   "ars": 230000.0,
+   "usd": 145.11,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/king-of-tokyo/": {
+   "name": "King of Tokyo",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/kittin-famch/": {
+   "name": "Kittin",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/la-isla-de-los-gatos-2lx76/": {
+   "name": "La Isla de los Gatos",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/la-torre-encantada-cetdf/": {
+   "name": "La Escalera Encantada",
+   "ars": 70000.0,
+   "usd": 44.16,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/las-mansiones-de-la-locura-2-edicion-1ebhb/": {
+   "name": "Las Mansiones de la Locura 2ª Edición",
+   "ars": 350000.0,
+   "usd": 220.82,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/llamagedon/": {
+   "name": "Llamagedón",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/magic-maze-t6bbs/": {
+   "name": "Magic Maze",
+   "ars": 90000.0,
+   "usd": 56.78,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/magical-athlete-13m3h/": {
+   "name": "Magical Athlete",
+   "ars": 86000.0,
+   "usd": 54.26,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/magnetic-game-1sj63/": {
+   "name": "Magnetic Game",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": false
+  },
+  "https://www.guaridadeltroll.com.ar/productos/mal-trago-19bhc/": {
+   "name": "Mal Trago",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/odin-rsqf9/": {
+   "name": "Odin",
+   "ars": 22000.0,
+   "usd": 13.88,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/one-night-ultimate-werewolf/": {
+   "name": "One Night Ultimate Werewolf",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/one-round-1q5yb/": {
+   "name": "One Round?",
+   "ars": 38000.0,
+   "usd": 23.97,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/oveja-oveja-7bogi/": {
+   "name": "Oveja Oveja",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/patchwork-79891/": {
+   "name": "Patchwork",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pistas-cruzadas-1c505/": {
+   "name": "Pistas Cruzadas",
+   "ars": 36000.0,
+   "usd": 22.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/polilla-tramposa-1dior/": {
+   "name": "Polilla Tramposa",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/power-hungry-pets-1om2c/": {
+   "name": "Power Hungry Pets",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pradera/": {
+   "name": "Pradera",
+   "ars": 120000.0,
+   "usd": 75.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/quoridor-pac-man-12rnu/": {
+   "name": "Quoridor Pac-man",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-a-sunday-afternoon-on-the-island-of-la-grand-jatte-2000-piezas-o51sw/": {
+   "name": "Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-bear-village-2000-piezas/": {
+   "name": "Rompecabezas Bear Village – 2000 piezas",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-color-cactus-1000-piezas/": {
+   "name": "Rompecabezas Color Cactus – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-disney-2000-piezas/": {
+   "name": "Rompecabezas Disney – 2000 piezas",
+   "ars": 55000.0,
+   "usd": 34.7,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-eibsee-lake-1000-piezas-dyjnb/": {
+   "name": "Rompecabezas Eibsee Lake - 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-emerald-peacock-1000-piezas/": {
+   "name": "Rompecabezas Emerald Peacock – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-mosaic-tree-of-life-1000-piezas/": {
+   "name": "Rompecabezas Mosaic Tree of Life – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-petals-pages-1000-piezas/": {
+   "name": "Rompecabezas Petals & Pages – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-poppies-panorama-1000-piezas/": {
+   "name": "Rompecabezas Poppies Panorama – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-the-starry-night-2000-piezas/": {
+   "name": "Rompecabezas The Starry Night – 2000 piezas",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rompecabezas-tree-of-life-1000-piezas/": {
+   "name": "Rompecabezas Tree of Life – 1000 piezas",
+   "ars": 40000.0,
+   "usd": 25.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/sagrada-1yw0s/": {
+   "name": "Sagrada",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/salem/": {
+   "name": "Salem",
+   "ars": 90000.0,
+   "usd": 56.78,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/say-my-name/": {
+   "name": "Say my name",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/skull-king-3n6pi/": {
+   "name": "Skull King",
+   "ars": 51000.0,
+   "usd": 32.18,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/splendor-duel/": {
+   "name": "Splendor Duel",
+   "ars": 85000.0,
+   "usd": 53.63,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/splendor-marvel/": {
+   "name": "Splendor Marvel",
+   "ars": 150000.0,
+   "usd": 94.64,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/spooky-tower-dmro6/": {
+   "name": "Spooky Tower",
+   "ars": 70000.0,
+   "usd": 44.16,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/sunrise-sunset-6f261/": {
+   "name": "Sunrise Sunset",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/survive-the-island-do2g6/": {
+   "name": "Survive the Island",
+   "ars": 100000.0,
+   "usd": 63.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/sushi-express-i8nx5/": {
+   "name": "Sushi Express",
+   "ars": 49500.0,
+   "usd": 31.23,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/sushi-go-muestra/": {
+   "name": "Sushi Go!",
+   "ars": 29500.0,
+   "usd": 18.61,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/sushi-go-party-1q0tx/": {
+   "name": "Sushi GO Party",
+   "ars": 58000.0,
+   "usd": 36.59,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco-atras-cabra-queso-pizza-obx98/": {
+   "name": "Taco, atrás, cabra, queso, pizza",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco-cumple-torta-gorro-pizza-bqkiw/": {
+   "name": "Taco Cumple Torta Gorro Pizza",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco-gatito-pizza-1ca25/": {
+   "name": "Taco Gatito Pizza",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco-gato-cabra-queso-pizza-impermeable-b31ia/": {
+   "name": "Taco Gato Cabra Queso Pizza Impermeable",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco-vs-burrito-11joh/": {
+   "name": "Taco vs Burrito",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/taco/": {
+   "name": "Taco, gato, cabra, queso, pizza",
+   "ars": 25000.0,
+   "usd": 15.77,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/take-time/": {
+   "name": "Take Time",
+   "ars": 80000.0,
+   "usd": 50.47,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/terraforming-mars-el-juego-de-dados-mi-1k1oa/": {
+   "name": "Terraforming mars: El juego de dados",
+   "ars": 35000.0,
+   "usd": 22.08,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-gang-145z9/": {
+   "name": "The Gang",
+   "ars": 36000.0,
+   "usd": 22.71,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-hanging-gardens-1b3l0/": {
+   "name": "The Hanging Gardens",
+   "ars": 60000.0,
+   "usd": 37.85,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-lord-of-the-rings-adventure-to-mount-doom/": {
+   "name": "The Lord of the Rings: Adventure to Mount Doom",
+   "ars": 200000.0,
+   "usd": 126.18,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-mind-60ssc/": {
+   "name": "The Mind",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/toy-battle/": {
+   "name": "Toy Battle",
+   "ars": 80000.0,
+   "usd": 50.47,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/tranvia-mortal-kzxpu/": {
+   "name": "Tranvía Mortal",
+   "ars": 75000.0,
+   "usd": 47.32,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/tree-society-16i1t/": {
+   "name": "Tree Society",
+   "ars": 95000.0,
+   "usd": 59.94,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-battle-of-legends-vol-1-1g38o/": {
+   "name": "Unmatched Battle of Legends Vol. 1",
+   "ars": 110000.0,
+   "usd": 69.4,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-robin-hood-vs-bigfoot-1137w/": {
+   "name": "Unmatched: Robin Hood vs Bigfoot",
+   "ars": 77000.0,
+   "usd": 48.58,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unstable-unicorns-nsfw-sqejv/": {
+   "name": "Unstable Unicorns NSFW",
+   "ars": 87000.0,
+   "usd": 54.89,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unstable-unicorns-toe7d/": {
+   "name": "Unstable Unicorns",
+   "ars": 87000.0,
+   "usd": 54.89,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/white-castle-duel-copbv/": {
+   "name": "The White Castle Duel",
+   "ars": 55000.0,
+   "usd": 34.7,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/wingspan/": {
+   "name": "Wingspan",
+   "ars": 130000.0,
+   "usd": 82.02,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/wyrmspan-18957/": {
+   "name": "Wyrmspan",
+   "ars": 136000.0,
+   "usd": 85.8,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/zombicide-segunda-edicion-14l7z/": {
+   "name": "Zombicide Segunda Edición",
+   "ars": 320000.0,
+   "usd": 201.89,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/zombie-kittens-15f9w/": {
+   "name": "Zombie Kittens",
+   "ars": 45000.0,
+   "usd": 28.39,
+   "in_stock": true
+  }
+ }
+}
