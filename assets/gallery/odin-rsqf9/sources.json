@@ -1,0 +1,77 @@
+{
+ "tienda": "Odin",
+ "bgg_name": "Odin",
+ "bgg_id": "406854",
+ "imagenes": [
+  {
+   "file": "01.jpg",
+   "url": "https://cf.geekdo-images.com/nsEwZBbJe0MiEkFrSZI0Jg__large/img/NUtQCZAStsiU2OEJQX82Lt8Ou2w=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8369282.jpg",
+   "imageid": "8369282",
+   "caption": "2p session",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "02.jpg",
+   "url": "https://cf.geekdo-images.com/k4BDB9RsRn28qfq2ROvJDg__large/img/2DAziIASFwA7Wn32WcSZSPuEm9I=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8769230.jpg",
+   "imageid": "8769230",
+   "caption": "Odin components",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://cf.geekdo-images.com/-F_luoEGNh_znZPSV4FrSw__large/img/rlqHfwJfzOdJ_ca7RFdVJlTV2Qc=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8043658.png",
+   "imageid": "8043658",
+   "caption": "Spanish cover by Fractal Juegos",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://cf.geekdo-images.com/aZs5zYrvovn0CE_FlQHVEg__large/img/bUArj1696AiIxfJ-O_msF_81eM0=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8482819.jpg",
+   "imageid": "8482819",
+   "caption": "Odin",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "05.jpg",
+   "url": "https://cf.geekdo-images.com/X3eZzdHUcBw_JT225XAD1A__large/img/YkE1PRmjtZzfRjjAECV7v0e0GUM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8482818.jpg",
+   "imageid": "8482818",
+   "caption": "Odin",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "06.jpg",
+   "url": "https://cf.geekdo-images.com/qK8NNZiABJp3lq2DDiQn1A__large/img/U6SfYCkudHejy6m3GqRrXFQXHwk=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8482817.jpg",
+   "imageid": "8482817",
+   "caption": "Odin",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "07.jpg",
+   "url": "https://cf.geekdo-images.com/ueCWAmL-vdLCEtRx6d7Thg__large/img/-l7UGFMgOnr5g4cQQvNv-5wlR6s=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8482816.jpg",
+   "imageid": "8482816",
+   "caption": "Odin",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "08.jpg",
+   "url": "https://cf.geekdo-images.com/NiUcZwAo8arH6C7t2jfSZQ__large/img/jVTm8E-Echd_M6biyZEGgpfxFIc=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8422704.jpg",
+   "imageid": "8422704",
+   "caption": "Odin over pastries in Peru",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "09.jpg",
+   "url": "https://cf.geekdo-images.com/R0Az5Wsgh5XkOymfxKmI1Q__large/img/Kw7FnOf0H1WSUek9bjhD1GupVnk=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8369286.jpg",
+   "imageid": "8369286",
+   "caption": "2p session",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  },
+  {
+   "file": "10.jpg",
+   "url": "https://cf.geekdo-images.com/hh5YOk9OQ3e0uJbMOfvT2g__large/img/g1MW3rcE4tWKkk8DcDV4P0s8Hk8=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic7921978.jpg",
+   "imageid": "7921978",
+   "caption": "Odin, Helvetiq, 2024 — front cover (image provided by the publisher)",
+   "bgg_page": "https://boardgamegeek.com/boardgame/406854"
+  }
+ ]
+}

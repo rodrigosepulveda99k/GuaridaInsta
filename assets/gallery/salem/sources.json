@@ -1,0 +1,66 @@
+{
+ "tienda": "Salem",
+ "fuente": "Updown Juegos Chile (Salem 1692)",
+ "imagenes": [
+  {
+   "file": "01.jpeg",
+   "url": "https://www.updown.cl/wp-content/uploads/2025/07/original-1911.jpeg",
+   "pagina": "https://www.updown.cl/producto/salem-1692/"
+  },
+  {
+   "file": "02.jpeg",
+   "url": "https://www.updown.cl/wp-content/uploads/2025/07/original-1912.jpeg",
+   "pagina": "https://www.updown.cl/producto/salem-1692/"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://cf.geekdo-images.com/bv5KABUytL-dlrXlfUWZig__large/img/Hego_LkF1cA-_10HA-SQezvIAUc=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4024903.jpg",
+   "imageid": "4024903",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://cf.geekdo-images.com/5mMnlh9IiAJX72hXmqs3mg__large/img/pxLDARDwwL0DdphYOVPkBIg41ac=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic3966617.jpg",
+   "imageid": "3966617",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "05.jpg",
+   "url": "https://cf.geekdo-images.com/qgjHgQH7IE_r0MKKUowN3Q__large/img/7fubRCS7MQIjGYIiLgwhx6Ro69k=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic2464289.jpg",
+   "imageid": "2464289",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "06.jpg",
+   "url": "https://cf.geekdo-images.com/dOnrM-IY7fhu653TX0yfEA__large/img/BkVdiR9QTx_YRafPqeViYyhAXW8=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic2464282.jpg",
+   "imageid": "2464282",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "07.jpg",
+   "url": "https://cf.geekdo-images.com/YDs3EJAtfuHmbjPElVpYJA__large/img/5w9NVKlrqfTQJMCHUN-sQQJ2Q98=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic3796193.jpg",
+   "imageid": "3796193",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "08.jpg",
+   "url": "https://cf.geekdo-images.com/82qV0mLHgWmfED3HWNEk1w__large/img/Oa5PfUy1abtytryAX9IKd_euVlo=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic2464283.jpg",
+   "imageid": "2464283",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "09.jpg",
+   "url": "https://cf.geekdo-images.com/TORtBngMJJ2TiVGr1tIzMw__large/img/UHRaVeeqrUHligJBPVmLSeBYqYU=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6157522.jpg",
+   "imageid": "6157522",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  },
+  {
+   "file": "10.jpg",
+   "url": "https://cf.geekdo-images.com/MnqjnzRcvtiM3tt_xrhYZA__large/img/WSwOc83kuJ5gDx5scAre4B61lio=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic2464281.png",
+   "imageid": "2464281",
+   "bgg_page": "https://boardgamegeek.com/boardgame/175549"
+  }
+ ],
+ "bgg_name": "Salem 1692",
+ "bgg_id": "175549"
+}

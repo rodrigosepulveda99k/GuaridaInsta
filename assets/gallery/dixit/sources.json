@@ -1,0 +1,77 @@
+{
+ "tienda": "Dixit",
+ "bgg_name": "Dixit",
+ "bgg_id": "284007",
+ "imagenes": [
+  {
+   "file": "01.jpg",
+   "url": "https://cf.geekdo-images.com/yKTj5vJ_Xl5Y6QVbFplNjg__large/img/tNZdOYsQyOO-Ot1lOWagObA1eR8=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4838867.jpg",
+   "imageid": "4838867",
+   "caption": "The 24 cards",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "02.jpg",
+   "url": "https://cf.geekdo-images.com/QhO10lnCBfTyn-NXj5oJfQ__large/img/IJXQCIKI4fq1SsgmzzOphoBPh6s=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4861026.jpg",
+   "imageid": "4861026",
+   "caption": "Nordic edition: back of pack.",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://cf.geekdo-images.com/SF0GP6DJfuErJfnCrImPfQ__large/img/Buw85Gi5e7yM7kN32kUHQya_1ps=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4838866.jpg",
+   "imageid": "4838866",
+   "caption": "Card size comparison with normal Dixit Game",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://cf.geekdo-images.com/jgZ9irEHuMnpsCs8tk07EQ__large/img/fgb_VMd8NfE5M-5coDiu_tyilYY=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4838865.jpg",
+   "imageid": "4838865",
+   "caption": "The rule cards",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "05.jpg",
+   "url": "https://cf.geekdo-images.com/x1h99vfpXnIxkbw3PuuzuA__large/img/mK5vCityomqqRreL0FQ1Ziwiu80=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4838722.jpg",
+   "imageid": "4838722",
+   "caption": "The pack",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "06.jpg",
+   "url": "https://cf.geekdo-images.com/Rc2iu-VwUxHCcw5fpNDYQA__large/img/0NpAR1hP4wxqGVKRRRgEgghmUSM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic9136451.jpg",
+   "imageid": "9136451",
+   "caption": "Dixit demospel - dutch edition back",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "07.jpg",
+   "url": "https://cf.geekdo-images.com/mtm36JszvsqFem9dLIEv8Q__large/img/ktT2vqmlLayrKZt7JrH-6IsRZt0=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic9136450.jpg",
+   "imageid": "9136450",
+   "caption": "Dixit demospel - dutch edition front",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "08.jpg",
+   "url": "https://cf.geekdo-images.com/k-mKnly9J2pSvSpbjJ61ow__large/img/B6HKkfCcQUzsjeH0ECsbmSlanJw=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic9082420.jpg",
+   "imageid": "9082420",
+   "caption": "Dixit Demospiel German Edition 2024) back",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "09.jpg",
+   "url": "https://cf.geekdo-images.com/IgWagPPU1HX-SchZygme3Q__large/img/bfnoUt2FlLAF2unPxPLWn2A9QNM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic9082419.jpg",
+   "imageid": "9082419",
+   "caption": "Dixit Demospiel German Edition 2024) front",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  },
+  {
+   "file": "10.jpg",
+   "url": "https://cf.geekdo-images.com/mJs57KPogXd6ftQ0yA3n_A__large/img/tjeF43bu1JIfzu6k-uzARzEN3b0=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8898522.jpg",
+   "imageid": "8898522",
+   "caption": "Dixit Demo Spiel",
+   "bgg_page": "https://boardgamegeek.com/boardgame/284007"
+  }
+ ]
+}

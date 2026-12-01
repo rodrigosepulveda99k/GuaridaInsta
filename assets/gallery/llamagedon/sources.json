@@ -1,0 +1,35 @@
+{
+ "tienda": "Llamagedón",
+ "bgg_name": "Llamageddon",
+ "bgg_id": "365685",
+ "imagenes": [
+  {
+   "file": "01.jpg",
+   "url": "https://cf.geekdo-images.com/OooqpUakpjoFz4Lsp_SxDw__large/img/uZxXf786ke1BmPX4uMQyG6wwJ2Y=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6934332.jpg",
+   "imageid": "6934332",
+   "caption": "Cover",
+   "bgg_page": "https://boardgamegeek.com/boardgame/365685"
+  },
+  {
+   "file": "02.jpg",
+   "url": "https://cf.geekdo-images.com/bTlF_kuKLnWJVZnrycFvaA__large/img/m_smF02nnl5DaQsjRrqbAraZBkk=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6936623.jpg",
+   "imageid": "6936623",
+   "caption": "Game setup",
+   "bgg_page": "https://boardgamegeek.com/boardgame/365685"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://cf.geekdo-images.com/uRQ12IO1kqlia4FWJercWg__large/img/ZzTl4WP1tAfO5vL7CseIADanAtY=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6936622.jpg",
+   "imageid": "6936622",
+   "caption": "Applicant cards & LlamaPoints",
+   "bgg_page": "https://boardgamegeek.com/boardgame/365685"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://cf.geekdo-images.com/hKGtz7IE9ugSXsrlihJZCw__large/img/JWt3KBpMjlE4hvfHuuiyXKnjG9w=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6936621.jpg",
+   "imageid": "6936621",
+   "caption": "Playing the game",
+   "bgg_page": "https://boardgamegeek.com/boardgame/365685"
+  }
+ ]
+}

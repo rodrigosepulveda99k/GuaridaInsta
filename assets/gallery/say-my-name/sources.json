@@ -1,0 +1,42 @@
+{
+ "tienda": "Say my name",
+ "bgg_name": "Say my Name",
+ "bgg_id": "197786",
+ "imagenes": [
+  {
+   "file": "01.jpg",
+   "url": "https://cf.geekdo-images.com/PK3SkxJg5wGbl51N9ahDxQ__large/img/JRBWuWWQyCJLqaHZm3xahEvaxr4=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic8200447.jpg",
+   "imageid": "8200447",
+   "caption": "2D Argentinian Game Cover - 2nd Edition",
+   "bgg_page": "https://boardgamegeek.com/boardgame/197786"
+  },
+  {
+   "file": "02.jpg",
+   "url": "https://cf.geekdo-images.com/8NYarfJ-rB_LtzymrCZ-vw__large/img/8QFGbDdG3jdj2Z0lNqg-tk7SNm8=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic6404586.jpg",
+   "imageid": "6404586",
+   "caption": "Buró Argentinian edition",
+   "bgg_page": "https://boardgamegeek.com/boardgame/197786"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://cf.geekdo-images.com/FhaKcl-xiKswcM9-Yik_vQ__large/img/HcKI3em2deI4pA1JuFzwxF9Obyo=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4860333.png",
+   "imageid": "4860333",
+   "caption": "Second edition",
+   "bgg_page": "https://boardgamegeek.com/boardgame/197786"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://cf.geekdo-images.com/RSGIJn4TEuUH5OyXxQT05Q__large/img/EiYL0KZHiJEs8eIYn_3xFu_wNzE=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic4814238.png",
+   "imageid": "4814238",
+   "caption": "Second edition announcement",
+   "bgg_page": "https://boardgamegeek.com/boardgame/197786"
+  },
+  {
+   "file": "05.jpg",
+   "url": "https://cf.geekdo-images.com/v9eEwD2U8ycaA04wwALUFw__large/img/2G15JbC2PdBZxt7Urp7fgukia3A=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic2986133.jpg",
+   "imageid": "2986133",
+   "caption": "Box Front",
+   "bgg_page": "https://boardgamegeek.com/boardgame/197786"
+  }
+ ]
+}
