@@ -52,6 +52,19 @@ def specs(product):
     return out
 
 
+def money(value):
+    """'20000' -> '$20.000' (formato argentino)."""
+    return "$" + f"{int(float(value)):,}".replace(",", ".")
+
+
+def price_chip(product):
+    """Precio de lista y precio con 10% off por transferencia/efectivo, o '' si no hay precio."""
+    if not product.get("price"):
+        return ""
+    price = float(product["price"])
+    return f"{money(price)} · {money(round(price * 0.9))} transf."
+
+
 def blurb(product, limit=170):
     sentences = re.split(r"(?<=[.!?])\s+", (product["description"] or "").replace("\n", " "))
     sentences = [s for s in sentences if not re.search(r"(?i)compr[aá] online|env[ií]os|buscó en la web|stock|unidad|muestra|precio especial|oferta|promo|descuento", s)]
@@ -136,6 +149,9 @@ def detail(product, idx, number=None):
     chips = specs(product)
     if chips:
         y = outlined(d, "  ·  ".join(chips), y + 6, 38, PEACH, 6, BOLD, 1000)
+    chip = price_chip(product)
+    if chip:
+        y = outlined(d, chip, y + 6, 40, CREAM, 6, BOLD, 1000)
     extra = extra_photo(product)
     if extra is not None:
         card = rounded_card(extra, (940, 800))
@@ -213,9 +229,17 @@ def local_line(date):
     return "📍 Ya estamos en Paseo Alta Italia, local 12"
 
 
+def product_line(p):
+    """Línea de caption por producto: nombre, ficha (jugadores/edad/minutos), precio y link."""
+    facts = " · ".join(s.lower() if s.startswith("+") else s.capitalize() for s in specs(p))
+    price = f" – {money(p['price'])}" if p.get("price") else ""
+    line = f"🛒 {p['name']}{price}: {p['url']}"
+    return f"{line}\n   👥 {facts}" if facts else line
+
+
 def caption(entry, date):
     prods = [find(n) for n in entry["products"]]
-    links = "\n".join(f"🛒 {p['name']}: {p['url']}" for p in prods[:4])
+    links = "\n".join(product_line(p) for p in prods[:4])
     tags = " ".join(["#juegosdemesa", "#guaridadeltroll", *entry.get("tags", [])])
     return (
         f"{entry['hook']}\n\n{entry['intro']}\n\n{links}\n\n"

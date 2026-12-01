@@ -110,7 +110,7 @@ ENTRIES = [
     E(28, "producto", ["Taco vs Burrito"], "Tacos contra burritos: la guerra del almuerzo",
       "Estrategia y humor para preparar el mejor plato antes que tus rivales.", "¿TACO O BURRITO?",
       tags=["#tacovsburrito"]),
-    E(29, "producto", ["Unmatched: Robin Hood vs Bigfoot"], "Robin Hood contra Bigfoot",
+    E(29, "producto", ["Unmatched Battle of Legends Vol. 1"], "Leyendas contra leyendas: Unmatched",
       "Combate táctico sin dados para dos jugadores. Cada héroe tiene su propio mazo y estilo.", "¿QUIÉN GANA?",
       tags=["#unmatched"]),
     E(30, "lista", ["Brass", "Agricola", "La Guerra del Anillo"], "Para los que juegan en serio",
@@ -141,7 +141,7 @@ def build(only=None):
         for i, s in enumerate(slides, 1):
             p = folder / f"slide_{i}.jpg"
             s.save(p, "JPEG", quality=92)
-            paths.append(str(p.relative_to(content.ROOT)))
+            paths.append(p.relative_to(content.ROOT).as_posix())
         out.append({"date": d.isoformat(), "caption": text, "slides": paths})
         print(d, e["kind"], len(slides), "láminas")
     return out

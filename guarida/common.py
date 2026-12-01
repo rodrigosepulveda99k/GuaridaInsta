@@ -35,16 +35,26 @@ def session() -> requests.Session:
     return _session
 
 
+ENV_KEYS = ("IG_USER_ID", "IG_ACCESS_TOKEN", "IG_APP_ID", "IG_APP_SECRET", "TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID")
+
+
 def load_env(path: Path | None = None) -> dict[str, str]:
-    """Lee KEY=VALUE ignorando comentarios, líneas vacías y comillas."""
+    """Lee KEY=VALUE ignorando comentarios, líneas vacías y comillas.
+
+    Si falta el archivo (p. ej. en GitHub Actions) o una clave, la toma de las variables de entorno.
+    """
     path = path or ROOT / ".env"
     env: dict[str, str] = {}
-    for line in path.read_text(encoding="utf-8").splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line:
-            continue
-        key, value = line.split("=", 1)
-        env[key.strip()] = value.strip().strip("'\"")
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            env[key.strip()] = value.strip().strip("'\"")
+    for key in ENV_KEYS:
+        if not env.get(key) and os.environ.get(key):
+            env[key] = os.environ[key].strip()
     return env
 
 

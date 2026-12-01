@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -108,14 +109,17 @@ def token_days_left(env: dict) -> float:
             return (exp - datetime.now(timezone.utc)).total_seconds() / 86400
     except Exception as e:
         log(f"no pude consultar el vencimiento del token: {e}")
-    age = (time.time() - (ROOT / ".env").stat().st_mtime) / 86400
+    env_file = ROOT / ".env"
+    if not env_file.exists():
+        return float("inf")  # sin .env (CI) no hay fecha de emisión; solo sirve debug_token
+    age = (time.time() - env_file.stat().st_mtime) / 86400
     return 60 - age
 
 
 def check_token(env: dict, state: dict) -> dict:
     """Renueva el token si le quedan pocos días (si hay IG_APP_ID/SECRET); si no, avisa una vez por mes."""
     left = token_days_left(env)
-    if left <= TOKEN_RENEW_DAYS and env.get("IG_APP_ID") and env.get("IG_APP_SECRET"):
+    if left <= TOKEN_RENEW_DAYS and env.get("IG_APP_ID") and env.get("IG_APP_SECRET") and (ROOT / ".env").exists():
         try:
             renew_token(env)
             env = load_env()
@@ -140,6 +144,15 @@ def approve(day: str) -> None:
 
 def is_approved(day: str) -> bool:
     return (APPROVALS / f"{day}.ok").exists()
+
+
+def slide_url(rel: str, today: str, n: int) -> str:
+    """URL pública de una lámina. En GitHub Actions Instagram la lee directo del repo; en local se sube a catbox."""
+    rel = rel.replace("\\", "/")
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if repo:
+        return f"https://raw.githubusercontent.com/{repo}/{os.environ.get('GITHUB_SHA', 'main')}/{rel}"
+    return retry(lambda: images.upload(Image.open(ROOT / rel).convert("RGB"), f"{today}_{n}.jpg"))
 
 
 def find_entry(today: str) -> dict | None:
@@ -204,8 +217,7 @@ def main(argv: list[str] | None = None) -> int:
     st["attempts"] += 1
     save_state(state)
     try:
-        urls = [retry(lambda p=p, i=i: images.upload(Image.open(ROOT / p).convert("RGB"), f"{today}_{i}.jpg"))
-                for i, p in enumerate(entry["slides"], 1)]
+        urls = [slide_url(p, today, i) for i, p in enumerate(entry["slides"], 1)]
         post_id = publish_carousel(urls, entry["caption"], env)
     except Exception as e:
         log(f"{today}: ERROR intento {st['attempts']}: {e}")

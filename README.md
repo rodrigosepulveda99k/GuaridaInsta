@@ -22,6 +22,23 @@ copy .env.example .env                 # completar IG_USER_ID e IG_ACCESS_TOKEN
 
 ## Publicación diaria
 
+### Sin la PC prendida (GitHub Actions)
+
+El workflow `.github/workflows/publish.yml` corre todos los días a las 13:00 (Argentina), más un reintento a las
+14:30 que no duplica porque antes consulta Instagram. Publica las láminas ya generadas que están en
+`data/calendar/`, que Instagram lee directo desde `raw.githubusercontent.com` (por eso el repo debe ser público).
+
+1. Cargá los secretos en el repo (Settings → Secrets → Actions): `IG_USER_ID`, `IG_ACCESS_TOKEN` y, opcionales,
+   `IG_APP_ID`, `IG_APP_SECRET`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
+2. Las láminas usan fuentes de Windows, así que se generan en tu PC: `python -m guarida.catalog`,
+   `python -m guarida.plan`, y después `git add data/calendar.json data/calendar` + commit + push.
+3. Probalo a mano en Actions → "Publicar en Instagram" → Run workflow (con `dry_run`).
+
+Si falla, el job queda en rojo y GitHub te manda un mail. El token no se renueva solo en este modo: con
+`IG_APP_ID`/`IG_APP_SECRET` avisa por Telegram cuando faltan 15 días; renovalo y actualizá el secreto
+`IG_ACCESS_TOKEN`. GitHub desactiva los workflows programados tras 60 días sin actividad en el repo.
+
+### En tu PC (Task Scheduler)
 ```
 powershell -ExecutionPolicy Bypass -File scripts\install_task.ps1            # tarea diaria a las 13:00
 powershell -ExecutionPolicy Bypass -File scripts\install_task.ps1 -RequireApproval
@@ -42,7 +59,7 @@ Los errores se escriben en `data/ALERTA.txt`, se muestran como globo de Windows 
 
 ## Notas
 
-- `data/` y `.env` no se versionan. Los logs rotan (1 MB x 3).
+- `data/` (salvo `calendar.json` y `calendar/`) y `.env` no se versionan. Los logs rotan (1 MB x 3).
 - `assets/` pesa ~110 MB; si crece mucho conviene pasarlo a Git LFS.
 - Las fotos de `assets/gallery` provienen de BoardGameGeek y Amazon: revisar su uso antes de publicarlas.
 - Configuración central (rutas, tienda, hashtags, horario, intentos) en `guarida/config.py`.

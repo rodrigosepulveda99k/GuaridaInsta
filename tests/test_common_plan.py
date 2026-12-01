@@ -11,6 +11,15 @@ def test_load_env_ignores_comments_and_quotes(tmp_path):
     assert common.load_env(f) == {"A": "1", "B": "dos", "C": "x=y"}
 
 
+def test_load_env_falls_back_to_environment(tmp_path, monkeypatch):
+    monkeypatch.setenv("IG_USER_ID", " 123 ")
+    monkeypatch.setenv("IG_ACCESS_TOKEN", "from-env")
+    f = tmp_path / ".env"
+    f.write_text("IG_ACCESS_TOKEN=from-file\n", encoding="utf-8")
+    assert common.load_env(f) == {"IG_ACCESS_TOKEN": "from-file", "IG_USER_ID": "123"}
+    assert common.load_env(tmp_path / "missing.env")["IG_ACCESS_TOKEN"] == "from-env"
+
+
 def test_update_env_replaces_and_appends(tmp_path):
     f = tmp_path / ".env"
     f.write_text("A=1\nB=2\n", encoding="utf-8")

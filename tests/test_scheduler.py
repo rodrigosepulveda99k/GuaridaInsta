@@ -36,6 +36,18 @@ def test_require_approval_blocks_until_approved(env, monkeypatch):
     assert scheduler.is_approved("2026-12-05")
 
 
+def test_slide_url_uses_repo_raw_url_in_github_actions(monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+    monkeypatch.setenv("GITHUB_SHA", "abc123")
+    assert scheduler.slide_url("data\\calendar\\2026-12-05\\slide_1.jpg", "2026-12-05", 1) == \
+        "https://raw.githubusercontent.com/o/r/abc123/data/calendar/2026-12-05/slide_1.jpg"
+
+
+def test_token_days_left_without_env_file_and_credentials_is_infinite(monkeypatch, tmp_path):
+    monkeypatch.setattr(scheduler, "ROOT", tmp_path)
+    assert scheduler.token_days_left({}) == float("inf")
+
+
 def test_retry_backs_off_then_succeeds(monkeypatch):
     monkeypatch.setattr(scheduler.time, "sleep", lambda s: None)
     calls = []
