@@ -2,21 +2,18 @@
 import json
 import re
 import time
-from pathlib import Path
 
 import requests
-import truststore
 from bs4 import BeautifulSoup
 
-truststore.inject_into_ssl()  # usa los certificados de Windows (proxies con CA propia)
+from guarida.common import session
+from guarida.config import DATA, HEADERS, STORE as BASE
 
-BASE = "https://www.guaridadeltroll.com.ar"
-HEADERS = {"User-Agent": "Mozilla/5.0 (GuaridaMarketingBot)"}
-OUT = Path(__file__).resolve().parent.parent / "data" / "catalog.json"
+OUT = DATA / "catalog.json"
 
 
 def get(url):
-    r = requests.get(url, headers=HEADERS, timeout=30)
+    r = session().get(url, headers=HEADERS, timeout=30)
     r.raise_for_status()
     return BeautifulSoup(r.text, "html.parser")
 

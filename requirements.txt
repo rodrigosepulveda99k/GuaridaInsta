@@ -1,4 +1,4 @@
-requests
-beautifulsoup4
-truststore
-pillow
+requests==2.34.2
+beautifulsoup4==4.15.0
+truststore==0.10.5
+pillow==13.0.0

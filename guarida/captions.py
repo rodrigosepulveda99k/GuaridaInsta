@@ -7,11 +7,8 @@ Salida: data/campaigns.json (lista de posts con imagen + caption).
 import json
 import random
 import sys
-from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
-STORE = "https://www.guaridadeltroll.com.ar"
-TAGS = "#juegosdemesa #boardgames #guaridadeltroll #mendoza #maipu #juegosdecartas #noche_de_juegos"
+from guarida.config import DATA, STORE, TAGS
 
 
 CTA = "🛒 {url}\n(Copiá el link o entrá desde la bio)"

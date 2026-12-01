@@ -1,58 +1,93 @@
 """Publica la entrada del calendario de hoy (data/calendar.json). Pensado para correr a diario.
 
-  python -m guarida.scheduler              # publica lo de hoy si falta
-  python -m guarida.scheduler --dry-run    # solo muestra qué haría
+  python -m guarida.scheduler                    # publica lo de hoy si falta
+  python -m guarida.scheduler --dry-run          # solo muestra qué haría
   python -m guarida.scheduler --date 2026-12-05
+  python -m guarida.scheduler --require-approval # solo publica si el día fue aprobado
+  python -m guarida.scheduler --approve 2026-12-05
 """
+from __future__ import annotations
+
 import argparse
 import json
+import re
 import subprocess
 import sys
 import time
-from datetime import date, datetime
+from datetime import date, datetime, timezone
 
-import requests
 from PIL import Image
 
 from guarida import images
-from guarida.instagram import API, ROOT, load_env, publish_carousel
+from guarida.common import get_logger, load_env, session, write_json_atomic
+from guarida.config import (DATA, GRAPH_API as API, HTTP_TIMEOUT, MAX_ATTEMPTS, ROOT, TOKEN_RENEW_DAYS,
+                            TOKEN_WARN_DAYS)
+from guarida.instagram import NEVER, publish_carousel, renew_token, token_expiry
 
-CAL = ROOT / "data" / "calendar.json"
-STATE = ROOT / "data" / "state.json"
-LOG = ROOT / "data" / "scheduler.log"
-MAX_ATTEMPTS = 3
+CAL = DATA / "calendar.json"
+STATE = DATA / "state.json"
+APPROVALS = DATA / "approvals"
 
-
-def log(msg):
-    line = f"{datetime.now():%Y-%m-%d %H:%M:%S} {msg}"
-    print(line, flush=True)
-    with open(LOG, "a", encoding="utf-8") as f:
-        f.write(line + "\n")
+logger = get_logger("scheduler", DATA / "scheduler.log")
 
 
-def load_state():
+def log(msg: str) -> None:
+    logger.info(msg)
+
+
+def load_state() -> dict:
     return json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
 
 
-def save_state(state):
-    STATE.write_text(json.dumps(state, indent=1), encoding="utf-8")
+def save_state(state: dict) -> None:
+    write_json_atomic(STATE, state)
 
 
-def already_posted(env, caption):
+def retry(fn, tries: int = 3, base: float = 2.0):
+    """Reintenta con backoff exponencial (2s, 4s, ...). Re-lanza el último error."""
+    for i in range(tries):
+        try:
+            return fn()
+        except Exception as e:
+            if i == tries - 1 or is_auth_error(e):
+                raise
+            wait = base * 2 ** i
+            log(f"reintento {i + 1}/{tries - 1} en {wait:.0f}s ({e})")
+            time.sleep(wait)
+
+
+def is_auth_error(e: Exception) -> bool:
+    return bool(re.search(r'"code"\s*:\s*190\b|OAuthException', str(e)))
+
+
+def already_posted(env: dict, caption: str) -> bool:
     """Revisa en Instagram si ya existe un post con el mismo caption (evita duplicados)."""
-    r = requests.get(f"{API}/{env['IG_USER_ID'].strip()}/media",
-                     params={"fields": "id,caption", "limit": 30, "access_token": env["IG_ACCESS_TOKEN"].strip()},
-                     timeout=60)
+    r = session().get(f"{API}/{env['IG_USER_ID'].strip()}/media",
+                      params={"fields": "id,caption", "limit": 30, "access_token": env["IG_ACCESS_TOKEN"].strip()},
+                      timeout=HTTP_TIMEOUT)
     r.raise_for_status()
     head = caption[:80]
     return any((m.get("caption") or "").startswith(head) for m in r.json().get("data", []))
 
 
-def alert(msg):
-    """Aviso visible: globo de Windows + archivo data/ALERTA.txt."""
+def notify_telegram(env: dict, text: str) -> None:
+    token, chat = env.get("TELEGRAM_BOT_TOKEN"), env.get("TELEGRAM_CHAT_ID")
+    if not (token and chat):
+        return
+    try:
+        session().post(f"https://api.telegram.org/bot{token}/sendMessage",
+                       data={"chat_id": chat, "text": text[:4000]}, timeout=30)
+    except Exception as e:
+        log(f"no pude avisar por Telegram: {e}")
+
+
+def alert(msg: str, env: dict | None = None) -> None:
+    """Aviso visible: globo de Windows + data/ALERTA.txt (+ Telegram si está configurado)."""
     log("ALERTA: " + msg)
-    with open(ROOT / "data" / "ALERTA.txt", "a", encoding="utf-8") as f:
+    with open(DATA / "ALERTA.txt", "a", encoding="utf-8") as f:
         f.write(f"{datetime.now():%Y-%m-%d %H:%M} {msg}\n")
+    if env:
+        notify_telegram(env, "La Guarida - " + msg)
     ps = ("Add-Type -AssemblyName System.Windows.Forms,System.Drawing;"
           "$n=New-Object System.Windows.Forms.NotifyIcon;$n.Icon=[System.Drawing.SystemIcons]::Warning;$n.Visible=$true;"
           f"$n.ShowBalloonTip(15000,'La Guarida - Instagram','{msg.replace(chr(39), '')}','Warning');Start-Sleep 16;$n.Dispose()")
@@ -62,19 +97,68 @@ def alert(msg):
         pass
 
 
-def token_age_days():
-    """El token dura ~60 días; usamos la fecha de .env como fecha de emisión."""
-    return (time.time() - (ROOT / ".env").stat().st_mtime) / 86400
+def token_days_left(env: dict) -> float:
+    """Días hasta el vencimiento (inf si no vence). Usa debug_token si hay credenciales de app;
+    si no se puede consultar, estima 60 días desde la fecha del .env."""
+    try:
+        exp = token_expiry(env)
+        if exp is NEVER:
+            return float("inf")
+        if exp:
+            return (exp - datetime.now(timezone.utc)).total_seconds() / 86400
+    except Exception as e:
+        log(f"no pude consultar el vencimiento del token: {e}")
+    age = (time.time() - (ROOT / ".env").stat().st_mtime) / 86400
+    return 60 - age
 
 
-def main():
+def check_token(env: dict, state: dict) -> dict:
+    """Renueva el token si le quedan pocos días (si hay IG_APP_ID/SECRET); si no, avisa una vez por mes."""
+    left = token_days_left(env)
+    if left <= TOKEN_RENEW_DAYS and env.get("IG_APP_ID") and env.get("IG_APP_SECRET"):
+        try:
+            renew_token(env)
+            env = load_env()
+            log(f"token renovado (le quedaban ~{int(left)} días)")
+            return env
+        except Exception as e:
+            log(f"no pude renovar el token: {e}")
+    if left <= 60 - TOKEN_WARN_DAYS:
+        key = "token_warned_" + date.today().isoformat()[:7]
+        if not state.get(key):
+            state[key] = True
+            save_state(state)
+            alert(f"El token de Instagram vence en ~{max(int(left), 0)} días. Renovalo pronto.", env)
+    return env
+
+
+def approve(day: str) -> None:
+    APPROVALS.mkdir(parents=True, exist_ok=True)
+    (APPROVALS / f"{day}.ok").write_text(datetime.now().isoformat(), encoding="utf-8")
+    log(f"{day}: aprobado")
+
+
+def is_approved(day: str) -> bool:
+    return (APPROVALS / f"{day}.ok").exists()
+
+
+def find_entry(today: str) -> dict | None:
+    return next((e for e in json.loads(CAL.read_text(encoding="utf-8")) if e["date"] == today), None)
+
+
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     ap.add_argument("--dry-run", action="store_true")
-    args = ap.parse_args()
+    ap.add_argument("--require-approval", action="store_true", help="no publica sin data/approvals/<fecha>.ok")
+    ap.add_argument("--approve", metavar="FECHA", help="aprueba la publicación de esa fecha y sale")
+    args = ap.parse_args(argv)
+    if args.approve:
+        approve(args.approve)
+        return 0
     today = args.date or date.today().isoformat()
 
-    entry = next((e for e in json.loads(CAL.read_text(encoding="utf-8")) if e["date"] == today), None)
+    entry = find_entry(today)
     if not entry:
         log(f"{today}: sin publicación programada")
         return 0
@@ -88,6 +172,16 @@ def main():
         return 0
 
     env = load_env()
+    if args.require_approval and not is_approved(today):
+        if not st.get("approval_asked"):
+            st["approval_asked"] = True
+            save_state(state)
+            notify_telegram(env, f"Pendiente de aprobación ({today}):\n\n{entry['caption'][:600]}\n\n"
+                                 f"Aprobar: python -m guarida.scheduler --approve {today}")
+        log(f"{today}: esperando aprobación (data/approvals/{today}.ok)")
+        return 2
+    env = check_token(env, state)
+
     try:
         if already_posted(env, entry["caption"]):
             st.update(done=True, id="ya existía en Instagram")
@@ -96,10 +190,10 @@ def main():
             return 0
     except Exception as e:
         log(f"{today}: no pude consultar Instagram ({e}); no publico para evitar duplicados")
-        if "190" in str(e) or "OAuth" in str(e):
-            alert("El token de Instagram venció o es inválido. Hay que generar uno nuevo.")
+        if is_auth_error(e):
+            alert("El token de Instagram venció o es inválido. Hay que generar uno nuevo.", env)
         elif st["attempts"] >= MAX_ATTEMPTS - 1:
-            alert(f"No se pudo verificar/publicar el post del {today}.")
+            alert(f"No se pudo verificar/publicar el post del {today}.", env)
         st["attempts"] += 1
         save_state(state)
         return 1
@@ -110,23 +204,19 @@ def main():
     st["attempts"] += 1
     save_state(state)
     try:
-        urls = [images.upload(Image.open(ROOT / p).convert("RGB"), f"{today}_{i}.jpg")
+        urls = [retry(lambda p=p, i=i: images.upload(Image.open(ROOT / p).convert("RGB"), f"{today}_{i}.jpg"))
                 for i, p in enumerate(entry["slides"], 1)]
         post_id = publish_carousel(urls, entry["caption"], env)
     except Exception as e:
         log(f"{today}: ERROR intento {st['attempts']}: {e}")
-        if "190" in str(e) or "OAuth" in str(e):
-            alert("El token de Instagram venció o es inválido. Hay que generar uno nuevo.")
+        if is_auth_error(e):
+            alert("El token de Instagram venció o es inválido. Hay que generar uno nuevo.", env)
         elif st["attempts"] >= MAX_ATTEMPTS:
-            alert(f"No se pudo publicar el post del {today} tras {MAX_ATTEMPTS} intentos.")
+            alert(f"No se pudo publicar el post del {today} tras {MAX_ATTEMPTS} intentos.", env)
         return 1
     st.update(done=True, id=post_id)
     save_state(state)
     log(f"{today}: Publicado {post_id}")
-    if token_age_days() >= 45 and not state.get("token_warned_" + today[:7]):
-        state["token_warned_" + today[:7]] = True
-        save_state(state)
-        alert(f"El token de Instagram tiene ~{int(token_age_days())} días y vence a los ~60. Renovalo pronto.")
     return 0
 
 

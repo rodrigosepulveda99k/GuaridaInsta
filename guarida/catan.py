@@ -6,10 +6,10 @@
 import argparse
 import io
 
-import requests
 from PIL import Image, ImageDraw
 
 from guarida import images, instagram
+from guarida.common import session
 from guarida.images import (CAROUSEL, CAVE, CAVE_DARK, CREAM, IMPACT, INK, ORANGE, TROLL, TROLL_DARK, BOLD,
                             blend, font, gradient, logo, tile, title, wrap)
 
@@ -33,7 +33,7 @@ _cache = {}
 
 def photo(key):
     if key not in _cache:
-        r = requests.get(DEVIR.format(GAMES[key][1]), timeout=60)
+        r = session().get(DEVIR.format(GAMES[key][1]), timeout=60)
         r.raise_for_status()
         _cache[key] = Image.open(io.BytesIO(r.content)).convert("RGBA")
     return _cache[key]

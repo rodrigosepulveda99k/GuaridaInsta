@@ -3,15 +3,13 @@
 Las imágenes se guardan en data/img/ y devuelven URLs públicas para Instagram.
 """
 import io
-from pathlib import Path
 
-import requests
-import truststore
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
-truststore.inject_into_ssl()
+from guarida.common import session
+from guarida.config import DATA, ROOT
 
-OUT = Path(__file__).resolve().parent.parent / "data" / "img"
+OUT = DATA / "img"
 BG, CARD, ACCENT, TEXT = "#1c1230", "#2a1d47", "#f5a524", "#ffffff"
 BOLD = r"C:\Windows\Fonts\segoeuib.ttf"
 IMPACT = r"C:\Windows\Fonts\impact.ttf"
@@ -69,7 +67,7 @@ def draw_text(draw, text, y, size, color=TEXT, bold=True, size_w=1080, margin=80
 
 
 def fetch_photo(url):
-    r = requests.get(url.replace("-480-0", "-1024-1024"), timeout=60)
+    r = session().get(url.replace("-480-0", "-1024-1024"), timeout=60)
     r.raise_for_status()
     img = Image.open(io.BytesIO(r.content)).convert("RGBA")
     white = Image.new("RGBA", img.size, (255, 255, 255, 255))
@@ -81,7 +79,7 @@ CAVE, CAVE_DARK = "#906643", "#5a3d24"
 TROLL, TROLL_DARK = "#5d6e36", "#38441f"
 CREAM, INK, ORANGE = "#f7f4ec", "#2a2820", "#d96a3f"
 PALETTE = [(CAVE, CAVE_DARK), (TROLL, TROLL_DARK)]
-LOGO = Path(__file__).resolve().parent.parent / "assets" / "logo.png"
+LOGO = ROOT / "assets" / "logo.png"
 
 
 def logo(img, y, width=520):
@@ -340,7 +338,7 @@ def upload(img, name):
     path = OUT / name
     img.save(path, "JPEG", quality=92)
     with open(path, "rb") as f:
-        r = requests.post(
+        r = session().post(
             "https://catbox.moe/user/api.php",
             data={"reqtype": "fileupload"},
             files={"fileToUpload": (name, f, "image/jpeg")},

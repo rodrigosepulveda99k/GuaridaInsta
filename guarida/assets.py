@@ -8,14 +8,12 @@ import sys
 from pathlib import Path
 
 import requests
-import truststore
 from bs4 import BeautifulSoup
 
-truststore.inject_into_ssl()
+from guarida.common import session
+from guarida.config import HEADERS, ROOT
 
-ROOT = Path(__file__).resolve().parent.parent
 DEST = ROOT / "assets" / "products"
-HEADERS = {"User-Agent": "Mozilla/5.0 (GuaridaMarketingBot)"}
 IMG = re.compile(r"(?:https:)?//[^\"'\s\\()]*mitiendanube\.com/stores/[^\"'\s\\()]*?/products/[^\"'\s\\()]+?\.(?:webp|jpg|png)")
 
 
@@ -42,7 +40,7 @@ def image_urls(html):
 def fetch(url, tries=3):
     for i in range(tries):
         try:
-            r = requests.get(url, headers=HEADERS, timeout=40)
+            r = session().get(url, headers=HEADERS, timeout=40)
             return r
         except requests.RequestException:
             if i == tries - 1:

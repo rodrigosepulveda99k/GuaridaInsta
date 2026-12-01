@@ -1,0 +1,48 @@
+# La Guarida – automatización de Instagram
+
+Genera el contenido de la tienda (catálogo, galerías, láminas) y publica una entrada diaria del calendario.
+
+## Instalación
+
+```
+pip install -r requirements.txt        # o requirements-dev.txt para correr los tests
+copy .env.example .env                 # completar IG_USER_ID e IG_ACCESS_TOKEN
+```
+
+## Flujo
+
+| Paso | Comando |
+|------|---------|
+| Catálogo de la tienda | `python -m guarida.catalog` |
+| Fotos de productos / galerías | `python -m guarida.assets`, `python -m guarida.gallery`, `python -m guarida.puzzles` |
+| Generar calendario y láminas | `python -m guarida.plan` (`--day 5` para un solo día) |
+| Publicar lo de hoy | `python -m guarida.scheduler` (`--dry-run` para probar) |
+| Métricas de los posts | `python -m guarida.insights` → `data/metrics.json` |
+| Tests | `python -m pytest` |
+
+## Publicación diaria
+
+```
+powershell -ExecutionPolicy Bypass -File scripts\install_task.ps1            # tarea diaria a las 13:00
+powershell -ExecutionPolicy Bypass -File scripts\install_task.ps1 -RequireApproval
+```
+
+Con `--require-approval` el scheduler no publica hasta que apruebes el día:
+`python -m guarida.scheduler --approve 2026-12-05`.
+
+## Token de Instagram
+
+Dura ~60 días. Si agregás `IG_APP_ID` e `IG_APP_SECRET` al `.env`, el scheduler consulta el vencimiento real y lo
+renueva solo cuando faltan 30 días o menos. Sin esas claves estima el vencimiento por la fecha del `.env` y avisa.
+
+## Avisos
+
+Los errores se escriben en `data/ALERTA.txt`, se muestran como globo de Windows y, si completás
+`TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, llegan también por Telegram.
+
+## Notas
+
+- `data/` y `.env` no se versionan. Los logs rotan (1 MB x 3).
+- `assets/` pesa ~110 MB; si crece mucho conviene pasarlo a Git LFS.
+- Las fotos de `assets/gallery` provienen de BoardGameGeek y Amazon: revisar su uso antes de publicarlas.
+- Configuración central (rutas, tienda, hashtags, horario, intentos) en `guarida/config.py`.

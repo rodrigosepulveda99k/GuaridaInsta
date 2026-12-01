@@ -4,10 +4,10 @@
   python -m guarida.plan --day 5    # solo ese día (para revisar)
 """
 import argparse
-import json
 from datetime import date
 
 from guarida import catan, content
+from guarida.common import write_json_atomic
 
 YEAR = 2026
 FLYER_DAYS = {3, 6, 9, 11, 12, 15, 18, 21, 24, 27, 30}
@@ -153,8 +153,7 @@ def main():
     args = ap.parse_args()
     entries = build(args.day)
     if not args.day:
-        (content.ROOT / "data" / "calendar.json").write_text(json.dumps(entries, ensure_ascii=False, indent=1),
-                                                             encoding="utf-8")
+        write_json_atomic(content.ROOT / "data" / "calendar.json", entries)
         print("Calendario guardado:", len(entries), "días")
 
 

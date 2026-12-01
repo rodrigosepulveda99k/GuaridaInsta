@@ -8,27 +8,49 @@ Uso:
 import argparse
 import json
 import time
-from pathlib import Path
+from datetime import datetime, timezone
 
-import requests
-import truststore
+from guarida.common import load_env, session, update_env
+from guarida.config import GRAPH_API as API, HTTP_TIMEOUT, ROOT
 
-truststore.inject_into_ssl()
-
-ROOT = Path(__file__).resolve().parent.parent
-API = "https://graph.facebook.com/v21.0"
-
-
-def load_env():
-    lines = (ROOT / ".env").read_text(encoding="utf-8").splitlines()
-    return dict(l.split("=", 1) for l in lines if "=" in l)
+__all__ = ["API", "ROOT", "load_env", "call", "publish", "publish_carousel", "publish_story",
+           "token_expiry", "renew_token"]
 
 
 def call(method, url, **kw):
-    r = requests.request(method, url, timeout=60, **kw)
+    r = session().request(method, url, timeout=HTTP_TIMEOUT, **kw)
     if not r.ok:
         raise RuntimeError(f"{r.status_code}: {r.text}")
     return r.json()
+
+
+NEVER = object()  # centinela: el token no vence
+
+
+def token_expiry(env):
+    """Vencimiento del token: datetime UTC, NEVER si no vence, None si no se puede saber.
+
+    Requiere IG_APP_ID e IG_APP_SECRET en .env.
+    """
+    app_id, secret = env.get("IG_APP_ID"), env.get("IG_APP_SECRET")
+    if not (app_id and secret):
+        return None
+    data = call("GET", f"{API}/debug_token", params={
+        "input_token": env["IG_ACCESS_TOKEN"].strip(), "access_token": f"{app_id}|{secret}"})["data"]
+    exp = data.get("expires_at", 0)
+    return datetime.fromtimestamp(exp, timezone.utc) if exp else NEVER
+
+
+def renew_token(env):
+    """Canjea el token por uno nuevo de larga duración y lo guarda en .env. Devuelve el token."""
+    app_id, secret = env.get("IG_APP_ID"), env.get("IG_APP_SECRET")
+    if not (app_id and secret):
+        raise RuntimeError("Faltan IG_APP_ID / IG_APP_SECRET en .env para renovar el token")
+    new = call("GET", f"{API}/oauth/access_token", params={
+        "grant_type": "fb_exchange_token", "client_id": app_id, "client_secret": secret,
+        "fb_exchange_token": env["IG_ACCESS_TOKEN"].strip()})["access_token"]
+    update_env("IG_ACCESS_TOKEN", new)
+    return new
 
 
 def wait_ready(container, token):

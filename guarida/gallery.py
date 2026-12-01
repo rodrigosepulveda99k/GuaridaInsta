@@ -12,11 +12,9 @@ import sys
 import time
 
 import requests
-import truststore
 
 from guarida import assets, content, plan
-
-truststore.inject_into_ssl()
+from guarida.common import session
 
 DEST = content.ROOT / "assets" / "gallery"
 H = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
@@ -51,7 +49,7 @@ def norm(s):
 
 
 def find_bgg(query):
-    r = requests.get("https://boardgamegeek.com/search/boardgame", params={"q": query, "nosession": 1, "showcount": 8},
+    r = session().get("https://boardgamegeek.com/search/boardgame", params={"q": query, "nosession": 1, "showcount": 8},
                      headers=H, timeout=30)
     r.raise_for_status()
     items = r.json().get("items", [])
@@ -63,7 +61,7 @@ def find_bgg(query):
 
 
 def gallery(objectid, n):
-    r = requests.get("https://api.geekdo.com/api/images", headers=H, timeout=30, params={
+    r = session().get("https://api.geekdo.com/api/images", headers=H, timeout=30, params={
         "ajax": 1, "gallery": "all", "nosession": 1, "objecttype": "thing", "objectid": objectid,
         "pageid": 1, "showcount": n, "size": "thumb", "sort": "hot"})
     r.raise_for_status()
@@ -90,7 +88,7 @@ def fetch_game(name):
         if not url:
             continue
         try:
-            data = requests.get(url, headers=H, timeout=60).content
+            data = session().get(url, headers=H, timeout=60).content
         except requests.RequestException:
             continue
         (folder / f"{i:02d}.jpg").write_bytes(data)

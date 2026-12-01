@@ -6,11 +6,9 @@
 import argparse
 import json
 import random
-from pathlib import Path
 
 from guarida import images, instagram
-
-ROOT = Path(__file__).resolve().parent.parent
+from guarida.config import ROOT
 CATEGORY_URL = "https://www.guaridadeltroll.com.ar/party-games-13hnv/"
 SKIP = ("nsfw", "expansion", "taco cumple", "face change", "unstable")
 
