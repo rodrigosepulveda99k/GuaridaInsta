@@ -24,7 +24,9 @@ MAX_CAPTION, MAX_TAGS, MAX_BYTES, SIZE = 2200, 30, 8 * 1024 * 1024, (1080, 1350)
 LINE = re.compile(r"🛒 (.+?)(?: – \$([\d.]+))?: (https?://\S+)")
 BAD_TEXT = re.compile(r"\bNone\b|\bnan\b|\{|\}|undefined", re.I)
 # Colores que desentonan con la marca (verde/marrón/dorado); ver ERRORES.md
-OFF_PALETTE = {"durazno/rosado #ffb98f": (255, 185, 143)}
+OFF_PALETTE = {"durazno/rosado #ffb98f": (255, 185, 143), "bordó #8E1B2B": (142, 27, 43), "bordó #6E1522": (110, 21, 34),
+               "rojo #8c2f39": (140, 47, 57), "naranja fuerte #c2512d": (194, 81, 45), "azul #1f5a8a": (31, 90, 138),
+               "violeta #4a3a8a": (74, 58, 138), "verde agua #2f8a78": (47, 138, 120), "verde pino #1F5236": (31, 82, 54)}
 GENERIC = re.compile(r"(?i)una gran opci[oó]n|ideal para|perfecto para|pasar un buen rato|no te lo pierdas|"
                      r"para toda la familia y amigos|divertido para todos")
 MIN_INTRO = 90  # caracteres del párrafo que cuenta qué es el juego
@@ -133,6 +135,23 @@ def validate(entry: dict, calendar: list[dict] | None = None, live: bool = False
     return issues
 
 
+def foreign_photos() -> list[str]:
+    """Fotos de láminas que vienen de la carpeta de OTRO juego (ej. el Coffee Rush original en Invierno); ver ERRORES.md."""
+    from guarida import content, slides
+    slides.facts("")  # carga las fichas
+    out = []
+    for name, f in sorted((slides._facts or {}).items()):
+        try:
+            slug = re.search(r"/productos/([^/]+)/", content.find(name)["url"]).group(1)
+        except (KeyError, AttributeError):
+            continue
+        for ph in f.get("photos", []):
+            parts = ph.split("/")
+            if len(parts) > 2 and parts[1] in ("products", "gallery") and parts[2] != slug:
+                out.append(f"{name}: usa {ph}, que es de otro juego")
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
@@ -142,6 +161,9 @@ def main(argv: list[str] | None = None) -> int:
     cal = json.loads(CAL.read_text(encoding="utf-8"))
     entries = cal if args.all else [e for e in cal if e["date"] == (args.date or Date.today().isoformat())]
     errors = 0
+    for msg in foreign_photos():
+        print(f"fichas [error] {msg}")
+        errors += 1
     for e in entries:
         for level, msg in validate(e, cal, args.live):
             print(f"{e['date']} [{level}] {msg}")

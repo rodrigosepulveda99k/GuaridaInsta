@@ -33,8 +33,13 @@ def flyer(opened=False):
         y = centered(d, "12/12", y - 10, 280, ORANGE, INK, 12)
         y = centered(d, "NUEVO LOCAL", y + 5, 80, CREAM)
     d.line((300, y + 25, 780, y + 25), fill=TROLL, width=8)
-    y = centered(d, "Paseo Alta Italia", y + 55, 62, CREAM, None, face=BOLD)
-    y = centered(d, "Local 12", y - 5, 62, CREAM, None, face=BOLD)
+    if opened:
+        y = centered(d, "Paseo Alta Italia · Local 12", y + 50, 50, CREAM, None, face=BOLD)
+        y = centered(d, "Lun a jue 18 a 21 h · Vie hasta 23 h", y + 4, 36, "#f2d58a", None, face=BOLD)
+        centered(d, "Sáb 10 a 23 h · Dom cerrado", y - 6, 36, "#f2d58a", None, face=BOLD)
+    else:
+        y = centered(d, "Paseo Alta Italia", y + 55, 62, CREAM, None, face=BOLD)
+        y = centered(d, "Local 12", y - 5, 62, CREAM, None, face=BOLD)
     centered(d, "@guaridadeltroll", 1235, 46, "#f2d58a", None, face=BOLD)
     return img
 

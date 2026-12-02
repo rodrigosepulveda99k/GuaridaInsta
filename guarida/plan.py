@@ -11,7 +11,9 @@ from guarida.common import write_json_atomic
 from guarida.images import THEMES
 
 YEAR = 2026
-FLYER_DAYS = {3, 6, 9, 11, 12, 15, 18, 21, 24, 27, 30}
+FLYER_DAYS = {7, 9, 11, 12, 15}  # el flyer de apertura arranca el lunes 7; después del 15 no se repite
+# Solo algunos días llevan el toque navideño (nieve y marco dorado), siempre con la paleta de la marca.
+XMAS_DAYS = {7, 9, 17, 24, 25}
 
 
 def E(day, kind, products, hook, intro, question, **kw):
@@ -33,91 +35,85 @@ ENTRIES = [
                                                  "102 fichas de ingrediente y 90 cartas de pedido",
                                                  "8 meeples, 15 galletitas y 12 vasos"])],
       tags=["#coffeerush", "#boardgames"]),
-    E(3, "info", ["Harmonies"],     "Harmonies: armá tu propio paisaje",
-          "Elegís fichas de terreno y las apilás en tu tablero para formar ríos, montañas y bosques. 🌿\nCuando cumplís el patrón de una carta, llega un animal y suma puntos.\nSe juega de 1 a 4, desde 10 años, en unos 30 minutos. Ganó el Swiss Gamers Award 2024.",
-      "¿LO PROBARÍAS?",
-      panels=[("Qué trae la caja", ["1 tablero central y 4 tableros personales", "120 fichas de madera de colores",
-                                    "Cubos de animal y una bolsa", "32 cartas de Animal y 10 de Espíritu de la naturaleza",
-                                    "Cuadernillo de puntuación"]),
-              ("Cómo se juega", ["Elegís fichas de colores del tablero central",
-                                 "Las apilás en tu tablero: ríos, montañas, árboles y campos",
-                                 "Cumplís cartas de animal para sumar puntos",
-                                 "1 a 4 jugadores, desde 10 años, 30 minutos"])],
-      tags=["#harmonies", "#boardgames"]),
+    E(3, "producto", ["Harmonies"], "Harmonies: armá tu propio paisaje",
+      "Cada ficha que apilás puede ser un río, una montaña o un bosque... y un animal busca justo ese lugar. 🌿\n🔹 Tomás 3 fichas del tablero central y las ubicás en tu tablero.\n🔹 Armás paisajes que cumplan el patrón de tus cartas de animal.\n🔹 Cada animal que se muda a tu paisaje suma puntos.\nDe 1 a 4 jugadores, desde 10 años, unos 30 minutos. Fue nominado al Spiel des Jahres 2024.",
+      "¿LO PROBARÍAS?", modes=["how", "score"], tags=["#harmonies", "#boardgames"]),
     E(4, "versus", ["H.D.P", "HDP Dibujame"],     "H.D.P: ¿cartas o dibujo?",
       "Dos juegos de humor negro, solo para adultos. 😈\n🔹 H.D.P: leés una frase incompleta y cada uno responde con una carta. Gana la más graciosa. De 4 a 12.\n🔹 H.D.P Dibujame: dibujás una consigna y otro la interpreta por escrito. Después se revela cómo cambió todo. De 4 a 8.", "¿CUÁL JUGARÍAS?",
       tags=["#hdp", "#partygames"]),
-    E(5, "producto", ["Dixit"],     "Dixit: una carta, una pista",
-      "Das una pista sobre tu carta y el resto busca la que mejor le calza. 🎨\nTe conviene que algunos la encuentren, pero no todos.\nSon 84 cartas ilustradas, sin texto. De 3 a 8 jugadores, desde 8 años. Ganó el Spiel des Jahres 2010.", "¿LO JUGASTE?",
-      tags=["#dixit", "#boardgames"]),
+    E(5, "producto", ["Dixit"], "Dixit: una carta, una pista",
+      "Una palabra, un sonido o una frase: con eso tienen que encontrar tu carta. 🎨\n🔹 El narrador elige una carta y da una pista.\n🔹 El resto pone la carta suya que mejor le calce y todos votan.\n🔹 Si la adivinan todos o nadie, el narrador no suma: la gracia está en el medio.\nSon 84 cartas ilustradas, sin texto. De 3 a 8 jugadores, desde 8 años. Ganó el Spiel des Jahres 2010.",
+      "¿LO JUGASTE?", tags=["#dixit", "#boardgames"]),
     E(6, "versus", ["Skull King", "Sushi Go!"],     "¿Piratas o sushi?",
       "Dos juegos de cartas, dos estilos. 🏴‍☠️🍣\n🔹 Skull King: apostás cuántas bazas vas a ganar y ganás si acertás justo. Las cartas especiales cambian todo. De 2 a 8, 30-45 min.\n🔹 Sushi Go!: elegís una carta y pasás el resto. Armás tu menú en 3 rondas. De 2 a 5, 15 min.", "¿CUÁL ELEGÍS?",
       tags=["#skullking", "#sushigo"]),
     E(7, "lista", ["Flip 7", "Pistas Cruzadas", "Fantasma Blitz"],     "3 juegos rápidos para Navidad",
       "Para la sobremesa, cuando ya nadie quiere levantarse. 🎄\n🔹 Flip 7: das vuelta cartas y decidís cuándo plantarte. Si repetís número, perdés la ronda.\n🔹 Pistas Cruzadas: una palabra que conecte fila y columna, y el equipo adivina la casilla.\n🔹 Fantasma Blitz: agarrá primero el objeto correcto.", "¿CUÁL ARMAMOS?",
       tags=["#navidad", "#juegosenfamilia"]),
-    E(8, "versus", ["Amigos de Mierda", "Amigos de Mierda 2"],     "Amigos de Mierda: ¿el 1 o el 2?",
-      "Se lee una pregunta y, a la cuenta de tres, todos señalan a quien mejor encaja. 🔥\nQuien recibe más dedos se lleva la carta, y gana el primero en juntar cinco.\nCada caja trae 110 cartas, solo para adultos. El 2 se juega solo o mezclado con el primero.", "¿CUÁL ES TU FAVORITO?",
-      tags=["#amigosdemierda", "#partygames"]),
-    E(9, "producto", ["Coffee Rush Invierno"],     "Coffee Rush Invierno: la cafetería navideña",
-      "Atendés los pedidos de todos los clientes a la vez, contra reloj. ☕🎄\nEl tablero es modular y las bebidas son de temporada, con rodajas de naranja y hielo con forma de muñeco de nieve.\nCada like suma 2 puntos y cada dislike resta 1.",
+    E(8, "versus", ["Amigos de Mierda", "Amigos de Mierda 2"], "Amigos de Mierda: ¿el 1 o el 2?",
+      "Se lee la pregunta, cuenta hasta tres... y todos señalan a la misma persona. 🔥\n🔹 Quien recibe más dedos se lleva la carta.\n🔹 Gana (o pierde, según se mire) el primero en juntar cinco.\n🔹 El 2 trae preguntas nuevas y se juega solo o mezclado con el primero.\nSolo para adultos y para grupos grandes.",
+      "¿CUÁL ES TU FAVORITO?", tags=["#amigosdemierda", "#partygames"]),
+    E(9, "producto", ["Coffee Rush Invierno"], "Coffee Rush Invierno: la cafetería navideña",
+      "Llega la fila de clientes y todos quieren su bebida de temporada ya. ☕🎄\n🔹 Movés a tu barista por el tablero modular y juntás ingredientes.\n🔹 Aparecen las rodajas de naranja y los hielos con forma de muñeco de nieve.\n🔹 Cada carta de 'me gusta' suma 2 puntos; cada 'no me gusta' resta 1.\nDe 2 a 4 jugadores, unos 30 minutos.",
       "¿LO ARMAMOS?", tags=["#coffeerush", "#navidad"]),
     E(10, "lista", ["Hanabi", "Magic Maze", "The Mind"],     "Cooperativos: ganan todos o pierde la mesa",
           "Tres juegos para jugar en equipo. 🤝\n🔹 Hanabi: ves las cartas de los demás, pero no las tuyas. Ganó el Spiel des Jahres 2013.\n🔹 Magic Maze: cuatro héroes, un reloj y casi nada de hablar. De 1 a 8.\n🔹 The Mind: poner cartas del 1 al 100 en orden, sin decir una palabra.", "¿CUÁL JUGARÍAS?", tags=["#cooperativos"]),
-    E(11, "producto", ["Oveja Oveja"],     "Oveja Oveja: ¿pensás como el grupo?",
-          "Juego por equipos: todos completan frases a la vez y arriesgan las cartas que acumularon. 🐑\nSon 240 cartas, de 3 a 9 jugadores, desde 12 años, en unos 20 minutos.\nPerfecto para una juntada con mucha gente.",
+    E(11, "producto", ["Oveja Oveja"], "Oveja Oveja: ¿pensás como el grupo?",
+      "Acá no gana la respuesta más original: gana la que piensa todo el equipo. 🐑\n🔹 Se lee una frase incompleta y todos la completan a la vez.\n🔹 Si coinciden, suman; si alguien se sale del rebaño, arriesgan las cartas acumuladas.\n🔹 Son 240 cartas, de 3 a 9 jugadores, desde 12 años, en unos 20 minutos.\nCon mucha gente en la mesa es cuando más se disfruta.",
       "¿SOS OVEJA?", tags=["#ovejaoveja", "#partygames"]),
     E(12, "lista", ["Azul Duel", "Patchwork", "7 Wonders Duel"],     "Juegos para dos: ¿cuál es el tuyo?",
           "Tres duelos, tres estilos. ⚔️\n🔹 Azul Duel: elegís azulejos y lo que sobra le queda al rival.\n🔹 Patchwork: encajás parches en tu tablero de 9x9 y el tiempo marca el turno.\n🔹 7 Wonders Duel: armás tu civilización y ganás por puntos, ciencia o ejército.", "¿CON QUIÉN JUGÁS?",
       tags=["#juegosdedos"]),
     E(13, "versus", ["Wingspan", "Pradera"],     "Wingspan vs Pradera: ¿qué cambia?",
           "Dos juegos de naturaleza con ilustraciones hermosas. 🦅🌱\n🔹 Wingspan: sumás aves a tus hábitats y armás un motor de acciones. De 1 a 5, 40-70 min. Ganó el Kennerspiel des Jahres 2019.\n🔹 Pradera: reclutás cartas del mercado y encadenás símbolos y requisitos. De 1 a 4, 60-90 min.", "¿CUÁL ELEGÍS?", tags=["#wingspan"]),
-    E(14, "producto", ["Sagrada"],     "Sagrada: armá tu vitral con dados",
-          "Elegís dados y los colocás en tu vitral, respetando reglas de color y número. 🪟\nSon 90 dados, de 1 a 4 jugadores, en 30-45 minutos.\nLas reseñas elogian lo lindo que se ve y lo fácil que se aprende.",
+    E(14, "producto", ["Sagrada"], "Sagrada: armá tu vitral con dados",
+      "Cada dado es un pedacito de vidrio de color y tu vitral no perdona errores. 🪟\n🔹 En cada ronda se tiran dados y se eligen por turnos.\n🔹 Los ubicás respetando color y número de tu patrón.\n🔹 Sumás puntos por los objetivos de la partida.\nSon 90 dados, de 1 a 4 jugadores, en 30-45 minutos. Las reseñas destacan lo lindo que queda y lo fácil que se aprende.",
       "¿TE ANIMÁS?", tags=["#sagrada"]),
-    E(15, "lista", ["Odin", "Dnup", "Magical Athlete"],     "Magical Athlete: carreras de dados con poderes",
-          "Una carrera donde cada atleta rompe las reglas a su manera. ⚡\nHay 36 atletas con poderes distintos, de 2 a 6 jugadores, 30 minutos.\nLas reseñas lo definen como puro caos divertido: ideal para reírse, no para planear.", "¿CUÁL EMPEZAMOS?",
-      tags=["#juegosrapidos"]),
-    E(16, "producto", ["Ark Nova"],     "Ark Nova: armá tu zoológico",
-          "Construís tu zoológico y sumás puntos por proteger especies. 🦒\nUsás cinco cartas de acción y su posición define cuán fuertes son.\nSon 255 cartas, de 1 a 4 jugadores, 90-150 minutos. Las reseñas elogian la variedad y avisan que lleva tiempo aprenderlo.",
+    E(15, "lista", ["Odin", "Dnup", "Magical Athlete"], "3 juegos rápidos con mucha sorpresa",
+      "Partidas cortas donde todo puede dar vuelta en un turno. ⚡\n🔹 Odin: tenés que superar lo que hay en la mesa con cartas del mismo número o color, y vaciar tu mano primero.\n🔹 Dnup: no podés reordenar tus cartas y vuelven giradas... ¡con otro valor!\n🔹 Magical Athlete: carreras de dados donde cada corredor tiene un poder que rompe las reglas.",
+      "¿CUÁL EMPEZAMOS?", tags=["#juegosrapidos"]),
+    E(16, "producto", ["Ark Nova"], "Ark Nova: armá tu zoológico",
+      "Recintos, animales y proyectos de conservación: el zoológico es tuyo. 🦒\n🔹 Tenés 5 cartas de acción y su posición define cuán fuertes son.\n🔹 Construís recintos y sumás animales de todo el mundo.\n🔹 Ganás puntos de atractivo y de conservación.\nSon 255 cartas, de 1 a 4 jugadores, 90-150 minutos. Las reseñas elogian la variedad y avisan que lleva tiempo aprenderlo.",
       "¿SOS DE ESTRATEGIA?", tags=["#arknova", "#estrategia"]),
     E(17, "lista", ["Sushi GO Party", "Llamagedón", "Kittin"], "Navidad en familia, parte 2",
-          "Tres juegos para chicos y grandes. 🎄\n🔹 Sushi Go Party!: elegís y pasás cartas para armar tu menú. De 2 a 8, 20 min.\n🔹 Llamagedón: construís y defendés tu refugio antes de que llegue el meteorito. 10 min.\n🔹 Kittin: apilás gatitos según la carta, más rápido que el resto. De 2 a 8.", "¿CUÁL ELEGÍS?",
-      tags=["#navidad", "#juegosenfamilia"]),
+      "Tres juegos para chicos y grandes. 🎄\n🔹 Sushi Go Party!: elegís y pasás cartas para armar tu menú. De 2 a 8, 20 min.\n🔹 Llamagedón: construís y defendés tu refugio antes de que caiga el meteorito. Unos 15 min.\n🔹 Kittin: apilás gatitos de madera igual que la carta, más rápido que el resto. De 2 a 4 (hasta 8 en equipos).",
+      "¿CUÁL ELEGÍS?", tags=["#navidad", "#juegosenfamilia"]),
     E(18, "versus", ["Código Secreto", "Jinxo"],     "Código Secreto vs Jinxo: ¿qué cambia?",
           "Dos juegos de palabras para el grupo. 🧠\n🔹 Código Secreto: un jefe da pistas de una palabra a su equipo para encontrar agentes. Spiel des Jahres 2016.\n🔹 Jinxo: todos escriben a la vez y suman si coinciden con una sola persona. Spiel des Jahres 2026.", "¿CUÁL JUGARÍAS?", tags=["#juegosdepalabras"]),
-    E(19, "producto", ["Aventureros al Tren"],     "Aventureros al Tren: conectá ciudades",
-          "Juntás cartas de vagón y reclamás rutas para unir tus ciudades. 🚂\nGanó el Spiel des Jahres 2004. De 2 a 5 jugadores, desde 8 años, 30-60 min.\nLas reseñas lo destacan por lo fácil de aprender y la tensión de que te bloqueen el camino.", "¿YA LO JUGASTE?",
-      tags=["#aventurerosaltren"]),
+    E(19, "producto", ["Aventureros al Tren"], "Aventureros al Tren: conectá ciudades",
+      "Te falta un solo tramo para unir tus ciudades... y alguien te lo acaba de ocupar. 🚂\n🔹 Juntás cartas de vagón del mismo color.\n🔹 Con ellas reclamás rutas en el mapa.\n🔹 Cumplís tus billetes de destino y armás la ruta más larga.\nGanó el Spiel des Jahres 2004. De 2 a 5 jugadores, desde 8 años, 30-60 min.",
+      "¿YA LO JUGASTE?", tags=["#aventurerosaltren"]),
     E(20, "lista", ["Rompecabezas The Starry Night", "Rompecabezas Eibsee Lake", "Rompecabezas Tree of Life"],
-      "Desconectá con un buen rompecabezas", "Mate, tarde de calor y un montón de piezas por armar. 🧩 Tres opciones para desconectarte del celular: The Starry Night, Eibsee Lake o Tree of Life. ¿Con cuál empezás?",
+      "Desconectá con un buen rompecabezas",
+      "Mate, música tranquila y un montón de piezas por armar. 🧩\n🔹 The Starry Night: 2000 piezas con la noche estrellada de Van Gogh, para un desafío largo.\n🔹 Eibsee Lake: 1000 piezas de un lago de montaña en Alemania, con reflejos que engañan.\n🔹 Tree of Life: 1000 piezas con un árbol de la vida en estilo vitral, lleno de color.",
       "¿CUÁL ARMARÍAS?", tags=["#rompecabezas", "#puzzles"]),
-    E(21, "producto", ["King of Tokyo"],     "King of Tokyo: ¿quién se queda con Tokio?",
-          "Monstruos que tiran dados para atacar, curarse y sumar puntos. 🦖\nQuedarte en Tokio da puntos, pero recibís los golpes de todos.\nDe 2 a 6 jugadores, desde 8 años, 30 minutos. Ganó el Golden Geek Party Game 2012.", "¿QUÉ MONSTRUO SOS?",
-      tags=["#kingoftokyo"]),
+    E(21, "producto", ["King of Tokyo"], "King of Tokyo: ¿quién se queda con Tokio?",
+      "Monstruos gigantes, dados y una sola ciudad para todos. 🦖\n🔹 Tirás los dados hasta 3 veces y elegís cuáles repetir.\n🔹 Atacás, te curás, juntás energía o sumás puntos.\n🔹 Quedarte en Tokio da puntos, pero recibís los golpes de todos.\nDe 2 a 6 jugadores, desde 8 años, 30 minutos.",
+      "¿QUÉ MONSTRUO SOS?", tags=["#kingoftokyo"]),
     E(22, "lista", ["Evergreen", "Garden Nation", "El Jardin de Alicia"],     "Juegos tranquilos para después de cenar",
           "Tres juegos para jugar sin apuro. 🌳\n🔹 Evergreen: elegís biomas y plantás árboles evitando las sombras. De 1 a 4.\n🔹 Garden Nation: construís edificios y cumplís objetivos, eligiendo dónde y quién juega después. De 2 a 4.\n🔹 El Jardín de Alicia: armás tu jardín con losetas en unos 30 minutos. De 1 a 4.", "¿CUÁL ELEGÍS?",
       tags=["#juegostranquilos"]),
     E(23, "lista", ["Taco, gato, cabra, queso, pizza", "Zombie Kittens", "Exploding Kittens"],
       "Se explican en 2 minutos", "Tres juegos para jugar ya. 💥\n🔹 Taco, gato, cabra, queso, pizza: decís la secuencia y golpeás el mazo cuando coincide con la carta.\n🔹 Exploding Kittens: robás cartas y evitás al gato explosivo.\n🔹 Zombie Kittens: lo mismo, pero los eliminados pueden volver.",
       "¿CUÁL JUGARÍAS?", tags=["#partygames"]),
-    E(24, "producto", ["Coffee Rush Invierno"], "Nochebuena con café y juegos",
-      "Mientras esperás las 12, que la mesa no se enfríe. ☕🎄 Armá la cafetería invernal en familia y despedí la noche sirviendo pedidos. ¡Felices fiestas de parte de La Guarida del Troll!",
+    E(24, "cierre", ["Coffee Rush Invierno", "Dixit", "Fantasma Blitz"], "¡Feliz Nochebuena!",
+      "Esta noche la mesa es para compartir. 🎄 Si después del brindis quedan ganas de jugar, estos andan bien con toda la familia:\n🔹 Coffee Rush Invierno: la cafetería navideña, contrarreloj.\n🔹 Dixit: imaginación pura, sin importar la edad.\n🔹 Fantasma Blitz: reflejos y risas en dos minutos.\n¡Felices fiestas de parte de La Guarida del Troll!",
       "¿QUÉ JUGÁS HOY?", tags=["#navidad", "#nochebuena"]),
-    E(25, "versus", ["Catan", "Aventureros al Tren"],     "Catan vs Aventureros al Tren",
-          "Dos clásicos, dos formas de ganar. 🎲\n🔹 Catan: los dados dan recursos y negociás para construir. De 3 a 4, 60-75 min.\n🔹 Aventureros al Tren: juntás cartas de vagón y reclamás rutas. De 2 a 5, 30-60 min.", "¿CUÁL ELEGÍS?", tags=["#catan"]),
+    E(25, "versus", ["Catan", "Aventureros al Tren"], "Catan vs Aventureros al Tren",
+      "Si hoy llegó un clásico de regalo, seguro es uno de estos dos. 🎁🎲\n🔹 Catan: los dados dan recursos y negociás para construir. Mucha charla en la mesa. De 3 a 4, 60-75 min.\n🔹 Aventureros al Tren: juntás cartas de vagón y reclamás rutas. Más fácil de explicar. De 2 a 5, 30-60 min.",
+      "¿CUÁL ELEGÍS?", modes=["box", "how"], tags=["#catan"]),
     E(26, "lista", ["Say my name", "Cover Your Assets", "Hues and Cues"], "Para las juntadas de fin de año",
           "Tres juegos para mesas con mucha gente. 🎉\n🔹 Say My Name: equipos que adivinan títulos y personajes con pistas y mímica. De 4 a 12.\n🔹 Cover Your Assets: formás parejas de bienes y robás las del resto. De 2 a 6.\n🔹 Hues and Cues: describís un color con una o dos palabras para que lo ubiquen en el tablero. De 3 a 10.", "¿CUÁL JUGARÍAS?",
       tags=["#partygames"]),
     E(27, "lista", ["Salem", "One Night Ultimate Werewolf", "Experimento 626"], "¿Quién miente en tu mesa?",
           "Tres juegos de roles ocultos. 🕵️\n🔹 Salem 1692: acusás y descubrís a las brujas. De 2 a 12.\n🔹 One Night Ultimate Werewolf: cada uno actúa una sola noche, debaten y votan. 10 min.\n🔹 Experimento 626: deducción rápida con 22 cartas. De 2 a 5, 10 min.", "¿CUÁL ELEGÍS?",
       tags=["#deduccionsocial"]),
-    E(28, "producto", ["Taco vs Burrito"],     "Taco vs Burrito: armá tu comida",
-          "Armás la comida más valiosa y saboteás la de los demás. 🌮🌯\nSon 60 cartas, de 2 a 4 jugadores, entre 15 y 45 minutos.\nOjo: una carta puede destruir un plato entero.", "¿TACO O BURRITO?",
-      tags=["#tacovsburrito"]),
+    E(28, "producto", ["Taco vs Burrito"], "Taco vs Burrito: armá tu comida",
+      "Armás la comida más rica... y le arruinás la suya al de al lado. 🌮🌯\n🔹 Cada uno arma su taco o burrito sumando ingredientes.\n🔹 Con las cartas de acción robás, saboteás o cambiás platos.\n🔹 Gana quien termina con la comida más valiosa.\nSon 60 cartas, de 2 a 4 jugadores, entre 15 y 45 minutos.",
+      "¿TACO O BURRITO?", tags=["#tacovsburrito"]),
     E(29, "producto", ["Unmatched: Robin Hood vs Bigfoot"], "Robin Hood contra Bigfoot",
-          "Duelo para dos con héroes muy distintos. 🏹\nCada uno tiene su miniatura y su mazo de 30 cartas.\nPartidas de 10 a 20 minutos. Las reseñas elogian el arte y la táctica.", "¿QUIÉN GANA?",
-      tags=["#unmatched"]),
+      "Duelo para dos con héroes que no se parecen en nada. 🏹\n🔹 Robin Hood ataca a distancia y se mueve con su banda.\n🔹 Bigfoot pega fuerte y aguanta más de lo que parece.\n🔹 Cada uno tiene su miniatura y su mazo de 30 cartas: el combate se resuelve con cartas, sin dados.\nPartidas de unos 20 minutos. Las reseñas elogian el arte y la táctica.",
+      "¿QUIÉN GANA?", tags=["#unmatched"]),
     E(30, "lista", ["Brass", "Agricola", "La Guerra del Anillo"], "Para los que juegan en serio",
           "Tres juegos de estrategia para toda la tarde. 🎲\n🔹 Brass: Birmingham: construís industrias y redes. De 2 a 4, 60-120 min.\n🔹 Agricola: desarrollás tu granja y alimentás a la familia. De 1 a 4, unos 90 min.\n🔹 La Guerra del Anillo: Pueblos Libres contra la Sombra. De 2 a 4, 150-240 min.", "¿CUÁL ELEGÍS?",
       tags=["#estrategia"]),
@@ -146,7 +142,7 @@ def build(only=None):
         if e["kind"] == "catan":
             slides, text, theme, end = catan.slides(), catan.caption(), "clasico", "cta"
         else:
-            e = {**e, "end": end, "theme": theme}
+            e = {**e, "end": end, "theme": theme, "xmas": e["day"] in XMAS_DAYS}
             slides, text = content.build_slides(e, opened), content.caption(e, d)
         folder = content.ROOT / "data" / "calendar" / d.isoformat()
         folder.mkdir(parents=True, exist_ok=True)
@@ -164,7 +160,16 @@ def build(only=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--day", type=int)
+    ap.add_argument("--since", type=int, help="regenera desde ese día y conserva los anteriores (ya publicados)")
     args = ap.parse_args()
+    if args.since:
+        import json
+        cal = content.ROOT / "data" / "calendar.json"
+        keep = [x for x in json.loads(cal.read_text(encoding="utf-8")) if int(x["date"][-2:]) < args.since]
+        fresh = [x for d in range(args.since, 32) for x in build(d)]
+        write_json_atomic(cal, keep + fresh)
+        print("Calendario guardado:", len(keep + fresh), "días")
+        return
     entries = build(args.day)
     if not args.day:
         write_json_atomic(content.ROOT / "data" / "calendar.json", entries)

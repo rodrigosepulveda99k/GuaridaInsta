@@ -77,15 +77,29 @@ def blurb(product, limit=170):
 
 
 _theme = "clasico"
+_pal_product = None
+_pal = THEMES["clasico"]
+_accent = PEACH
 
 
 def bg(idx):
-    return gradient(CAROUSEL, *THEMES[_theme][idx % 2])
+    return gradient(CAROUSEL, *_pal[idx % 2])
+
+
+def cover_file(product):
+    """Archivo que usa la portada (mismo criterio que images.load_photo), para no repetirlo en el interior."""
+    folder = assets.DEST / assets.slug(product["url"])
+    files = sorted(folder.glob("*.webp"), key=lambda f: int(f.stem))
+    for f in files:
+        if Image.open(f).convert("RGBA").getchannel("A").getextrema()[0] < 250:
+            return f.relative_to(ROOT).as_posix()
+    return files[0].relative_to(ROOT).as_posix() if files else ""
 
 
 def outlined(d, text, y, size, fill=CREAM, sw=8, face=IMPACT, width=1000):
+    from guarida.slides import balanced
     fnt = font(face, size)
-    for line in wrap(d, text, fnt, width):
+    for line in balanced(d, text, fnt, width):
         tw = d.textlength(line, font=fnt)
         d.text(((CAROUSEL[0] - tw) / 2, y), line, font=fnt, fill=fill, stroke_width=sw, stroke_fill=INK)
         y += int(size * 1.12)
@@ -109,8 +123,16 @@ def rounded_card(photo, box=(900, 640)):
     return card
 
 
-def cover(hook, products, idx, labels=None):
+def _vs(d, cx, cy):
+    d.ellipse((cx - 66, cy - 66, cx + 66, cy + 66), fill=ORANGE, outline=INK, width=7)
+    fnt = font(IMPACT, 70)
+    d.text((cx - d.textlength("VS", font=fnt) / 2, cy - 46), "VS", font=fnt, fill=CREAM)
+
+
+def cover(hook, products, idx, labels=None, versus=False):
+    from guarida.slides import _festive
     img = bg(idx)
+    _festive(img, hook)
     d = ImageDraw.Draw(img)
     logo(img, 40, 360)
     size = 104 if len(hook) <= 18 else 88 if len(hook) <= 34 else 72
@@ -121,16 +143,22 @@ def cover(hook, products, idx, labels=None):
     if n == 1:
         s = min(area, 900)
         blend(img, tile(photos[0], s), (CAROUSEL[0] - s) // 2, y + (area - s) // 2)
+    elif n == 2 and not labels and area >= 900:
+        # Dos cajas grandes en diagonal: llenan la lámina en vez de quedar chicas en el medio.
+        s = min(area // 2 + 150, 620)
+        top = y + (area - (2 * s - 240)) // 2
+        blend(img, tile(photos[0], s), 40, top)
+        blend(img, tile(photos[1], s), CAROUSEL[0] - 40 - s, top + s - 240)
+        if versus:
+            _vs(d, CAROUSEL[0] // 2, top + s - 120)
     elif n == 2:
         s = min(area, 540)
         top = y + (area - s) // 2 - (50 if labels else 0)
         for i, ph in enumerate(photos):
             blend(img, tile(ph, s), 10 + i * 530, top)
+        if labels or versus:
+            _vs(d, CAROUSEL[0] // 2, top + s // 2)
         if labels:
-            cx = CAROUSEL[0] // 2
-            d.ellipse((cx - 62, top + s // 2 - 62, cx + 62, top + s // 2 + 62), fill=ORANGE, outline=INK, width=7)
-            fnt = font(IMPACT, 66)
-            d.text((cx - d.textlength("VS", font=fnt) / 2, top + s // 2 - 44), "VS", font=fnt, fill=CREAM)
             for i, lab in enumerate(labels):
                 fnt = font(IMPACT, 46)
                 tw = d.textlength(lab, font=fnt)
@@ -138,9 +166,9 @@ def cover(hook, products, idx, labels=None):
                 d.rounded_rectangle((mx - tw / 2 - 28, top + s + 6, mx + tw / 2 + 28, top + s + 78), radius=36, fill=CREAM, outline=INK, width=5)
                 d.text((mx - tw / 2, top + s + 10), lab, font=fnt, fill=INK)
     elif n == 3:
-        s = min((area - 10) // 2, 440)
-        top = y + (area - (2 * s - 10)) // 2
-        for ph, (sx, sy) in zip(photos, [(100, top), (540, top), (320, top + s - 10)]):
+        s = min((area + 40) // 2, 480)
+        top = y + (area - (2 * s - 40)) // 2
+        for ph, (sx, sy) in zip(photos, [(60, top), (CAROUSEL[0] - 60 - s, top), ((CAROUSEL[0] - s) // 2, top + s - 40)]):
             blend(img, tile(ph, s), sx, sy)
     else:
         s = min((area - 20) // 2, 400)
@@ -205,44 +233,65 @@ def info(heading, bullets, product, idx):
 def end(kind, question, opened):
     if kind == "flyer":
         return flyer_mod.flyer(opened)
-    img = gradient(CAROUSEL, *THEMES[_theme][1])
+    from guarida.slides import _festive
+    img = gradient(CAROUSEL, *_pal[0])
+    _festive(img, question)
     d = ImageDraw.Draw(img)
-    y = logo(img, 190, 760)
-    y = outlined(d, question.upper(), y + 80, 104, width=960) + 20
-    y = outlined(d, "ENVÍOS A TODO EL PAÍS", y + 40, 56)
-    outlined(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 30, 42, PEACH, 6)
+    y = logo(img, 230, 760)
+    y = outlined(d, question.upper(), y + 110, 120, width=960) + 10
+    y = outlined(d, "TE LEEMOS EN LOS COMENTARIOS", y + 20, 48, _accent, 6, BOLD)
+    d.line((300, y + 50, 780, y + 50), fill=_accent, width=4)
+    y = outlined(d, "ENVÍOS A TODO EL PAÍS", y + 100, 60)
+    y = outlined(d, "LINK EN LA BIO · @GUARIDADELTROLL", y + 20, 42, _accent, 6)
+    outlined(d, "LOCAL 12 · PASEO ALTA ITALIA · MAIPÚ", y + 20, 40, CREAM, 6, BOLD)
     return img
 
 
 INFO_PHOTOS = {
     "Original vs Invierno": ["assets/products/coffee-rush/1.webp", "assets/products/coffee-rush-invierno-ooluv/1.webp"],
     "Lo nuevo de Invierno": ["assets/products/coffee-rush-invierno-ooluv/1.webp"],
-    "Qué trae la caja de Invierno": ["assets/products/coffee-rush/3.webp"],
+    # La tienda no tiene foto de los componentes de Invierno (las de galería son de la edición coreana): va sin foto.
+    "Qué trae la caja de Invierno": [],
 }
 
 
-def _inner(name, p, mode, idx, number=None):
-    """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda."""
+def _inner(name, p, mode, idx, number=None, used=None):
+    """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda.
+    used: fotos ya mostradas en el carrusel (portada incluida); se suma la que use esta lámina."""
     from guarida import slides
-    return slides.game_slide(name, mode, _theme, number, 1 if mode == "how" else 0, p) or detail(p, idx, number)
+    used = used if used is not None else set()
+    avoid = set(used)
+    img = slides.game_slide(name, mode, _theme, number, 0, _pal_product, avoid)
+    left = [x for x in (slides.facts(name) or {}).get("photos", []) if x not in avoid]
+    if left:
+        used.add(left[0])
+    return img or detail(p, idx, number)
 
 
 def build_slides(entry, opened):
-    global _theme
+    global _theme, _pal, _accent, _pal_product
+    from guarida import slides
     _theme = entry.get("theme", "clasico")
     kind = entry["kind"]
     names = entry["products"]
     prods = [find(n) for n in names]
+    _pal_product = prods[0] if prods else None
+    _pal, _accent = slides.palette(_theme, _pal_product)
+    slides.FESTIVE = bool(entry.get("xmas"))
+    used = {cover_file(p) for p in prods}
     last = end(entry.get("end", "cta"), entry["question"], opened)
+    modes = entry.get("modes", ["box"] * len(names))
     if kind == "producto":
-        return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], "box", 0),
-                _inner(names[0], prods[0], "how", 0), last]
+        m1, m2 = entry.get("modes", ["box", "how"])
+        return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], m1, 0, used=used),
+                _inner(names[0], prods[0], m2, 0, used=used), last]
     if kind == "lista":
-        singles = [_inner(n, p, "box", i, i + 1) for i, (n, p) in enumerate(zip(names[:3], prods[:3]))]
+        singles = [_inner(n, p, m, i, i + 1, used) for i, (n, p, m) in enumerate(zip(names[:3], prods[:3], modes))]
         return [cover(entry["hook"], prods, 0), *singles, last]
     if kind == "versus":
-        return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], "box", 0),
-                _inner(names[1], prods[1], "box", 1), last]
+        return [cover(entry["hook"], prods, 0, entry.get("labels"), versus=True),
+                _inner(names[0], prods[0], modes[0], 0, used=used), _inner(names[1], prods[1], modes[1], 1, used=used),
+                last]
     if kind == "info":
         from guarida import slides
         panels = [slides.info_slide(h, b, names, i, _theme, INFO_PHOTOS.get(h)) or info(h, b, prods[-1], i)

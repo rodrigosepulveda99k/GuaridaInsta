@@ -10,7 +10,7 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
 - Usar datos verificados y reseñas reales; incluir comparaciones y diferencias entre juegos.
 - Investigar los componentes de cada juego (qué trae la caja) antes de escribir o diseñar. No inventar.
 - Juegos con historia (ej. Mansiones de la Locura): armar posts narrativos.
-- Desde el 13/12 promocionar la tarde de juegos en el local (día, hora y reserva: preguntar al usuario, aún sin definir).
+- Desde el 13/12 promocionar la tarde de juegos en el local: en el horario del local, sin reserva, por orden de llegada. Va en una publicación APARTE, no en los posts de muestra de juegos (no agregar "vení a jugar" a esos captions). Las láminas de cierre con la tarde de juegos quedan para más adelante.
 - Oveja Oveja es el mismo juego que Mouton Mouton, en inglés.
 
 ## Imágenes
@@ -23,8 +23,11 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
   - Story: 1080x1920 (9:16). Dejar libres los primeros ~250 px y los últimos ~340 px (los tapan la barra y el campo de respuesta). Texto dentro de 1080x1420 centrales.
   - Los diseños de Canva se hacen en 1080x1350; una story, en 1080x1920.
 - Paleta oficial de la marca (los códigos son aproximados, tomados del logo y recursos): verde oliva claro #A6A66B, verde oliva oscuro #53672C, marrón tierra #986C45, marrón muy oscuro / carbón #241A12, gris piedra #5D5C59, crema / blanco cálido #F5F2E8. Identidad: base natural y terrosa, contrastes oscuros y texto claro. Los más representativos: verde oliva, marrón madera y carbón. Usar estos en las láminas "de marca" (en `images.py` los valores actuales CAVE/TROLL son una aproximación anterior).
-- Alternar dos paletas: Harmonies (violeta #1f1633, crema #f7f4ec, naranja #d96a3f, dorado #e6b450) y la de marca. Violeta para misterio, rojo/naranja para fiestas, verde para familiares y cooperativos.
+- Fondos: siempre la paleta de la marca (pedido del usuario, 2/12). De Harmonies quedan solo el dorado #e6b450 (acentos) y el naranja #d96a3f (círculo del VS); ya no se usan fondos violeta ni rojos.
 - El logo (`assets\logo.png`) es blanco.
+- Láminas: cada carrusel lleva UN solo color de la marca (`slides.BRAND`). Nada de azul, violeta ni bordó, ni siquiera en Navidad.
+- Navidad: solo algunos días llevan nieve y marco dorado (`plan.XMAS_DAYS`), siempre con los colores de la marca.
+- Canva: las fotos subidas por la API (create-upload-url) no aparecen en "Subidos" y no se pueden mover a carpetas; se usan por ID (`data/canva_fotos.json`). Para tenerlas ordenadas en Canva, arrastrar a mano las carpetas de `assets\canva\fotos-por-juego` (nombre exacto de la tienda; los ":" quedan como " -" porque Windows no los acepta).
 
 ## Publicación
 - No publicar ni hacer push sin aprobación del usuario. La publicación automática está desactivada (tarea `GuaridaInstagramDiario` y workflow "Publicar en Instagram", id 437141330).

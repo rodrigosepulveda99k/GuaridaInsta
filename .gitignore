@@ -10,3 +10,6 @@ proveedores/
 
 # datos verificados de las láminas
 !data/slide_facts/
+
+# copia de assets/products con nombres de juego, para arrastrar a Canva
+assets/canva/fotos-por-juego/

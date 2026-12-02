@@ -7,8 +7,24 @@
  },
  "Coffee Rush Invierno": {
   "photos": [
-   "assets/products/coffee-rush/3.webp",
    "assets/products/coffee-rush-invierno-ooluv/1.webp"
+  ]
+ },
+ "Harmonies": {
+  "how": [
+   "En tu turno tomás las 3 fichas de un espacio del tablero central",
+   "Las ubicás en tu tablero: agua, campo, casa, montaña o árbol",
+   "Apilando fichas armás montañas y árboles de hasta 3 pisos"
+  ],
+  "tip": "Además podés elegir una carta de animal (hasta 4 en la mano)",
+  "score": [
+   "Si armás el paisaje que pide una carta, el animal se muda y suma puntos",
+   "Árboles y montañas más altos valen más; el río más largo, también",
+   "Termina cuando se vacía la bolsa o alguien queda con 2 casillas libres"
+  ],
+  "score_tip": "Gana quien suma más puntos. Partidas de unos 30 minutos",
+  "sources_rules": [
+   "https://cdn.svc.asmodee.net/production-libellud/uploads/2024/12/HARMONIES_Rules_EN.pdf"
   ]
  }
 }

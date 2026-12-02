@@ -1,27 +1,35 @@
 """Láminas interiores con fotos reales de componentes y datos verificados (data/slide_facts/*.json)."""
 import json
 
-from PIL import Image, ImageDraw
+from PIL import ImageChops, Image, ImageDraw
 
 from guarida import content
-from guarida.images import BOLD, CAROUSEL, CREAM, IMPACT, INK, ORANGE, THEMES, blend, font, gradient, logo, wrap
+from guarida.images import BOLD, CAROUSEL, IMPACT, INK, blend, font, gradient, logo, wrap
 
 ROOT = content.ROOT
 GOLD = "#e6b450"
 OLIVE_L, OLIVE_D, EARTH, CHARCOAL, STONE, WARM = "#A6A66B", "#53672C", "#986C45", "#241A12", "#5D5C59", "#F5F2E8"
-# Paleta oficial de la marca para las láminas interiores (ver .github/copilot-instructions.md).
-# Solo "noche" conserva la armonía violeta (Harmonies); el resto usa la gama de la marca.
-BRAND = {"clasico": [(EARTH, CHARCOAL), (STONE, CHARCOAL)],
-         "bosque": [(OLIVE_D, CHARCOAL), (EARTH, CHARCOAL)],
-         "fuego": [(EARTH, CHARCOAL), (OLIVE_D, CHARCOAL)]}
-# Gama de Navidad (diciembre): rojo, verde pino y dorado, mezclada con la de la marca.
-# "noche" queda para el color propio de cada juego.
-XMAS = {"fuego": [("#8E1B2B", "#2A0F12"), ("#6E1522", "#241A12")],
-        "bosque": [("#1F5236", "#0F2418"), (OLIVE_D, "#142016")],
-        "clasico": [(EARTH, CHARCOAL), ("#8E1B2B", CHARCOAL)]}
+# Paleta oficial de la marca (ver .github/copilot-instructions.md): cada carrusel usa UN solo color de fondo,
+# con una variante apenas más oscura para alternar láminas. Nada de azules, violetas ni bordó.
+def _minutes(m):
+    """'30' -> '30 min'; '30 por jugador' -> '30 min por jugador'."""
+    m = str(m)
+    if "min" in m:
+        return m
+    num, _, rest = m.partition(" ")
+    return f"{num} min {rest}".strip()
+
+
+def _shade(hexc, k=0.82):
+    r, g, b = (int(hexc[i:i + 2], 16) for i in (1, 3, 5))
+    return "#%02x%02x%02x" % (int(r * k), int(g * k), int(b * k))
+
+
+BRAND = {t: [(c, CHARCOAL), (_shade(c), CHARCOAL)] for t, c in
+         {"clasico": EARTH, "noche": STONE, "fuego": OLIVE_L, "bosque": OLIVE_D}.items()}
+# Toque navideño (nieve suave y marco dorado) solo en los días que lo piden; content.build_slides lo activa.
+FESTIVE = False
 MARGIN = 70
-# Juegos cuya caja y cartas son blanco y negro: se muestran monocromos aunque la caja tenga un detalle de color.
-MONO = {"H.D.P": True, "HDP Dibujame": True}
 _facts = None
 
 
@@ -35,15 +43,34 @@ def facts(name):
     return _facts.get(name)
 
 
-def _photo(path, box):
+def _trim_white(im, pad=0.05):
+    """Saca el margen blanco de las fotos de caja para que todas ocupen lo mismo en la tarjeta."""
+    diff = ImageChops.difference(im, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 18 else 0)
+    box = diff.getbbox()
+    if not box:
+        return im
+    x0, y0, x1, y1 = box
+    if (x1 - x0) * (y1 - y0) > 0.9 * im.width * im.height:
+        return im
+    m = int(max(x1 - x0, y1 - y0) * pad)
+    return im.crop((max(0, x0 - m), max(0, y0 - m), min(im.width, x1 + m), min(im.height, y1 + m)))
+
+
+def _photo(path, box, canvas=None):
     im = Image.open(ROOT / path)
     if im.mode in ("RGBA", "LA", "P"):
         im = im.convert("RGBA")
         bg = Image.new("RGBA", im.size, "white")
         bg.alpha_composite(im)
         im = bg
-    im = im.convert("RGB")
-    im.thumbnail(box, Image.LANCZOS)
+    im = _trim_white(im.convert("RGB"))
+    k = min(box[0] / im.width, box[1] / im.height)
+    if canvas or k < 1:  # en comparaciones también se agranda, así las cajas quedan del mismo tamaño
+        im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
+    if canvas:  # misma medida para todas las fotos de una comparación
+        bg = Image.new("RGB", canvas, "white")
+        bg.paste(im, ((canvas[0] - im.width) // 2, (canvas[1] - im.height) // 2))
+        im = bg
     mask = Image.new("L", im.size, 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, *im.size), radius=30, fill=255)
     card = Image.new("RGBA", (im.width + 28, im.height + 28), (0, 0, 0, 0))
@@ -56,11 +83,29 @@ def _photo(path, box):
 
 def _centered(d, text, y, size, fill, face=IMPACT, width=940, stroke=0):
     fnt = font(face, size)
-    for line in wrap(d, text, fnt, width):
+    for line in balanced(d, text, fnt, width):
         tw = d.textlength(line, font=fnt)
         d.text(((CAROUSEL[0] - tw) / 2, y), line, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=INK)
         y += int(size * 1.15)
     return y
+
+
+def balanced(d, text, fnt, width):
+    """Corta el texto en líneas parejas: prefiere cortar después de ':' o '?' y nunca deja una palabra suelta."""
+    lines = wrap(d, text, fnt, width)
+    if len(lines) != 2:
+        return lines
+    words = text.split()
+    best = None
+    for i in range(1, len(words)):
+        a, b = " ".join(words[:i]), " ".join(words[i:])
+        wa, wb = d.textlength(a, font=fnt), d.textlength(b, font=fnt)
+        if wa > width or wb > width:
+            continue
+        score = max(wa, wb) - (400 if a.endswith((":", "?", ",")) else 0)
+        if best is None or score < best[0]:
+            best = (score, [a, b])
+    return best[1] if best else lines
 
 
 def _bullets(d, items, y, size=40, width=840, accent=GOLD):
@@ -77,6 +122,8 @@ def _bullets(d, items, y, size=40, width=840, accent=GOLD):
 
 def _festive(img, seed):
     """Nieve suave y marco dorado fino; no tapa foto ni texto."""
+    if not FESTIVE:
+        return
     import random
     rnd = random.Random(seed)
     ov = Image.new("RGBA", CAROUSEL, (0, 0, 0, 0))
@@ -88,42 +135,19 @@ def _festive(img, seed):
     img.paste(ov, (0, 0), ov)
 
 
-def game_palette(product):
-    """Colores de la caja: (fondo claro, fondo oscuro, acento). Juegos en blanco y negro -> monocromo."""
-    import colorsys
-    from guarida.images import load_photo
-    ph = load_photo(product).convert("RGBA")
-    ph.thumbnail((120, 120))
-    px = [(r, g, b) for r, g, b, a in ph.get_flattened_data() if a > 200] if hasattr(ph, "get_flattened_data") else \
-        [(r, g, b) for r, g, b, a in ph.getdata() if a > 200]
-    sat = []
-    for r, g, b in px:
-        h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
-        if s > 0.3 and 0.2 < v < 1:
-            sat.append((round(h * 18) % 18, r, g, b))
-    if MONO.get(product["name"]) or len(sat) < 0.1 * max(1, len(px)):
-        return "#3a3a3a", "#0d0d0d", "#f5f2e8"
-    from collections import Counter
-    top = Counter(k[0] for k in sat).most_common(1)[0][0]
-    rs = [k[1:] for k in sat if k[0] == top]
-    r, g, b = (sum(c[i] for c in rs) // len(rs) for i in range(3))
-    h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
-    hexc = lambda hh, ss, vv: "#%02x%02x%02x" % tuple(int(c * 255) for c in colorsys.hsv_to_rgb(hh, ss, vv))
-    return hexc(h, min(s, 0.75), 0.42), hexc(h, min(s, 0.7), 0.14), hexc(h, 0.45, 0.92)
+def palette(theme, product=None):
+    """Dos degradés del MISMO color de marca y un acento dorado para todo el carrusel (portada, interiores y cierre)."""
+    return BRAND.get(theme, BRAND["clasico"]), GOLD
 
 
-def game_slide(name, mode, theme, number=None, photo_index=0, product=None):
-    """mode 'box' = qué trae la caja; mode 'how' = cómo se juega. Devuelve None si faltan datos verificados."""
-    f = facts(name)
-    if not f or not f.get("photos"):
-        return None
-    c1, c2 = {**THEMES, **BRAND, **XMAS}[theme][1 if mode == "how" else 0]
-    accent = GOLD if theme in XMAS or theme == "noche" else OLIVE_L
-    if theme == "noche" and product is not None:
-        g1, g2, accent = game_palette(product)
-        c1, c2 = (g1, g2) if mode == "box" else (g2, CHARCOAL)
-    img = gradient(CAROUSEL, c1, c2)
-    _festive(img, name)
+def _panel(img, top, bottom):
+    panel = Image.new("RGBA", CAROUSEL, (0, 0, 0, 0))
+    ImageDraw.Draw(panel).rounded_rectangle((44, top, CAROUSEL[0] - 44, bottom), radius=36, fill=(36, 26, 18, 200),
+                                            outline=OLIVE_L, width=3)
+    img.paste(panel, (0, 0), panel)
+
+
+def _header(img, name, theme, number, f, accent):
     d = ImageDraw.Draw(img)
     logo(img, 36, 280)
     if number:
@@ -131,63 +155,122 @@ def game_slide(name, mode, theme, number=None, photo_index=0, product=None):
         fnt = font(IMPACT, 62)
         tw = d.textlength(str(number), font=fnt)
         d.text((95 - tw / 2, 42), str(number), font=fnt, fill=WARM)
-    y = _centered(d, name.upper(), 118, 66, WARM, stroke=6)
-    chips = [f"{f['players']} jugadores" if f.get("players") else "", f"{f['minutes']} min" if f.get("minutes") else "",
+    y = _centered(d, name.upper(), 118, 66, WARM, stroke=6, width=760 if number else 940)
+    chips = [f"{f['players']} jugadores" if f.get("players") else "", _minutes(f['minutes']) if f.get("minutes") else "",
              f"+{f['age']} años" if f.get("age") else ""]
     chips = "  ·  ".join(c for c in chips if c)
     if chips:
         y = _centered(d, chips, y + 4, 38, accent, BOLD, stroke=0)
-    items = f["components"] if mode == "box" else f["how"]
-    heading = "QUÉ TRAE LA CAJA" if mode == "box" else "CÓMO SE JUEGA"
-    # Texto primero para saber cuánto alto le queda a la foto.
-    probe = Image.new("RGB", CAROUSEL)
-    pd = ImageDraw.Draw(probe)
-    tip_h = len(wrap(pd, f["tip"], font(BOLD, 36), 900)) * 42 + 10 if mode == "how" and f.get("tip") else 0
-    text_h = _bullets(pd, items, 0) + tip_h + 70
-    photo_h = max(380, min(640, 1280 - (y + 20) - text_h - 30))
-    path = f["photos"][min(photo_index, len(f["photos"]) - 1)]
-    card = _photo(path, (920, photo_h))
-    blend(img, card, (CAROUSEL[0] - card.width) // 2, y + 20)
-    y += 20 + card.height + 20
-    panel = Image.new("RGBA", CAROUSEL, (0, 0, 0, 0))
-    ImageDraw.Draw(panel).rounded_rectangle((44, y, CAROUSEL[0] - 44, 1318), radius=36, fill=(36, 26, 18, 190),
-                                            outline=OLIVE_L, width=3)
-    img.paste(panel, (0, 0), panel)
+    return y
+
+
+BOTTOM = 1300
+HEADINGS = {"box": "QUÉ TRAE LA CAJA", "how": "CÓMO SE JUEGA", "score": "CÓMO SE GANAN PUNTOS"}
+
+
+def _steps(img, d, items, tip, y, accent, heading="CÓMO SE JUEGA"):
+    """Lámina sin foto: ítems numerados grandes (para no repetir la foto de la caja ni usar la de otro juego)."""
+    fnt = font(BOLD, 46)
+    probe = ImageDraw.Draw(Image.new("RGB", CAROUSEL))
+    blocks = [wrap(probe, it, fnt, 760) for it in items]
+    tip_lines = wrap(probe, tip, font(BOLD, 40), 880) if tip else []
+    h = 90 + sum(max(110, len(b) * 60 + 30) for b in blocks) + (len(tip_lines) * 52 + 40 if tip_lines else 0)
+    top = y + 30 + max(0, (BOTTOM - y - 30 - h) // 2)
+    _panel(img, top, top + h)
     d = ImageDraw.Draw(img)
-    d.text((MARGIN, y + 18), heading, font=font(IMPACT, 44), fill=accent)
-    y = _bullets(d, items, y + 78, accent=accent)
-    if mode == "how" and f.get("tip"):
-        _centered(d, f["tip"], y + 2, 36, WARM, BOLD, width=900)
+    d.text((MARGIN + 20, top + 24), heading, font=font(IMPACT, 52), fill=accent)
+    yy = top + 100
+    for i, lines in enumerate(blocks, 1):
+        d.ellipse((MARGIN + 20, yy, MARGIN + 100, yy + 80), fill=OLIVE_D, outline=accent, width=5)
+        n = font(IMPACT, 54)
+        d.text((MARGIN + 60 - d.textlength(str(i), font=n) / 2, yy + 6), str(i), font=n, fill=WARM)
+        ty = yy + max(0, (80 - len(lines) * 60) // 2) + 4
+        for line in lines:
+            d.text((MARGIN + 130, ty), line, font=fnt, fill=WARM)
+            ty += 60
+        yy += max(110, len(lines) * 60 + 30)
+    if tip_lines:
+        d.line((MARGIN + 60, yy + 6, CAROUSEL[0] - MARGIN - 60, yy + 6), fill=OLIVE_L, width=3)
+        _centered(d, tip, yy + 24, 40, accent, BOLD, width=880)
+
+
+def game_slide(name, mode, theme, number=None, photo_index=0, product=None, avoid=()):
+    """mode 'box' = qué trae la caja; mode 'how' = cómo se juega. Devuelve None si faltan datos verificados.
+    avoid: fotos ya usadas en el carrusel (portada incluida); si no queda otra, la lámina va sin foto."""
+    f = facts(name)
+    if not f or not f.get("photos"):
+        return None
+    pals, accent = palette(theme, product)
+    c1, c2 = pals[0 if mode == "box" else 1]
+    img = gradient(CAROUSEL, c1, c2)
+    _festive(img, name)
+    y = _header(img, name, theme, number, f, accent)
+    d = ImageDraw.Draw(img)
+    items = {"box": f.get("components"), "how": f.get("how"), "score": f.get("score")}[mode]
+    if not items:
+        return None
+    tip = {"how": f.get("tip"), "score": f.get("score_tip")}.get(mode)
+    photos = [p for p in f["photos"] if p not in avoid]
+    if not photos:
+        _steps(img, d, items, tip, y, accent, HEADINGS[mode])
+        return img
+    path = (photos or f["photos"])[min(photo_index, len(photos or f["photos"]) - 1)]
+    heading = HEADINGS[mode]
+    probe = ImageDraw.Draw(Image.new("RGB", CAROUSEL))
+    tip_h = len(wrap(probe, tip, font(BOLD, 36), 900)) * 42 + 16 if tip else 0
+    text_h = 78 + _bullets(probe, items, 0) + tip_h + 24
+    card = _photo(path, (960, max(420, min(800, BOTTOM - y - 40 - text_h - 24))))
+    top = y + 20 + max(0, (BOTTOM - y - 20 - card.height - 24 - text_h) // 2)
+    blend(img, card, (CAROUSEL[0] - card.width) // 2, top)
+    py = top + card.height + 24
+    _panel(img, py, py + text_h)
+    d = ImageDraw.Draw(img)
+    d.text((MARGIN, py + 18), heading, font=font(IMPACT, 44), fill=accent)
+    yy = _bullets(d, items, py + 78, accent=accent)
+    if tip:
+        _centered(d, tip, yy + 2, 36, accent, BOLD, width=900)
     return img
 
 
 def info_slide(heading, items, names, panel_index, theme, paths=None):
     """Panel informativo con fotos reales: en el primero se comparan las fotos de cada juego, en los otros la de la última."""
     fs = [facts(n) for n in names]
+    if paths == []:  # sin foto propia: solo el texto, centrado
+        pals, accent = palette(theme)
+        img = gradient(CAROUSEL, *pals[panel_index % 2])
+        _festive(img, heading)
+        d = ImageDraw.Draw(img)
+        logo(img, 36, 280)
+        y = _centered(d, heading.upper(), 118, 62, WARM, stroke=6)
+        _steps(img, d, items, None, y, accent, "EN LA CAJA")
+        return img
     if not paths and not all(f and f.get("photos") for f in fs):
         return None
     paths = paths or ([f["photos"][0] for f in fs] if panel_index == 0 and len(fs) > 1 else
                       [fs[-1]["photos"][min(panel_index, len(fs[-1]["photos"]) - 1)]])
-    c1, c2 = {**THEMES, **BRAND, **XMAS}[theme][panel_index % 2]
+    pals, accent = palette(theme)
+    c1, c2 = pals[panel_index % 2]
     img = gradient(CAROUSEL, c1, c2)
     _festive(img, heading)
     d = ImageDraw.Draw(img)
     logo(img, 36, 280)
     y = _centered(d, heading.upper(), 118, 62, WARM, stroke=6)
     probe = ImageDraw.Draw(Image.new("RGB", CAROUSEL))
-    text_h = _bullets(probe, items, 0, size=38) + 70
-    photo_h = max(380, min(860, 1280 - (y + 20) - text_h - 30))
-    cards = [_photo(p, (920 if len(paths) == 1 else 440, photo_h)) for p in paths]
+    text_h = _bullets(probe, items, 0, size=38) + 60
+    box = (960 if len(paths) == 1 else 460, max(380, min(820, BOTTOM - y - 40 - text_h - 24)))
+    cards = [_photo(p, box) for p in paths]
+    if len(cards) > 1:
+        same = (max(c.width for c in cards) - 28, max(c.height for c in cards) - 28)
+        cards = [_photo(p, box, same) for p in paths]
+    ch = max(c.height for c in cards)
+    top = y + 20 + max(0, (BOTTOM - y - 20 - ch - 24 - text_h) // 2)
     gap = 24
     x = (CAROUSEL[0] - sum(c.width for c in cards) - gap * (len(cards) - 1)) // 2
     for c in cards:
-        blend(img, c, x, y + 20)
+        blend(img, c, x, top + (ch - c.height) // 2)
         x += c.width + gap
-    y += 20 + max(c.height for c in cards) + 20
-    panel = Image.new("RGBA", CAROUSEL, (0, 0, 0, 0))
-    ImageDraw.Draw(panel).rounded_rectangle((44, y, CAROUSEL[0] - 44, 1318), radius=36, fill=(36, 26, 18, 190),
-                                            outline=OLIVE_L, width=3)
-    img.paste(panel, (0, 0), panel)
+    py = top + ch + 24
+    _panel(img, py, py + text_h)
     d = ImageDraw.Draw(img)
-    _bullets(d, items, y + 34, size=38, accent=GOLD)
+    _bullets(d, items, py + 34, size=38, accent=accent)
     return img
