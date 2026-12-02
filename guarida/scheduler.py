@@ -67,7 +67,7 @@ def already_posted(env: dict, caption: str) -> bool:
                       params={"fields": "id,caption", "limit": 30, "access_token": env["IG_ACCESS_TOKEN"].strip()},
                       timeout=HTTP_TIMEOUT)
     r.raise_for_status()
-    head = caption[:80]
+    head = caption.split("\n", 1)[0][:80]  # el gancho; si cambia el cuerpo del caption no se republica
     return any((m.get("caption") or "").startswith(head) for m in r.json().get("data", []))
 
 

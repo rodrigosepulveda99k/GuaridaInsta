@@ -21,7 +21,7 @@ from guarida.config import DATA, ROOT
 
 CAL = DATA / "calendar.json"
 MAX_CAPTION, MAX_TAGS, MAX_BYTES, SIZE = 2200, 30, 8 * 1024 * 1024, (1080, 1350)
-LINE = re.compile(r"🛒 (.+?) – \$([\d.]+): (https?://\S+)")
+LINE = re.compile(r"🛒 (.+?)(?: – \$([\d.]+))?: (https?://\S+)")
 BAD_TEXT = re.compile(r"\bNone\b|\bnan\b|\{|\}|undefined", re.I)
 # Colores que desentonan con la marca (verde/marrón/dorado); ver ERRORES.md
 OFF_PALETTE = {"durazno/rosado #ffb98f": (255, 185, 143)}
@@ -96,7 +96,7 @@ def check_static(entry: dict, calendar: list[dict] | None = None) -> list[tuple[
         if "Ya estamos en Paseo Alta Italia" in cap and before:
             out.append(("aviso", "el caption dice 'ya estamos' antes de la apertura"))
     if entry.get("kind") != "catan" and not LINE.search(cap):
-        out.append(("aviso", "el caption no tiene links de producto con precio"))
+        out.append(("aviso", "el caption no tiene links de producto"))
     if entry.get("kind") != "catan":
         out += check_copy(cap)
     if calendar and any(o.get("date") != entry.get("date") and o.get("caption") == cap for o in calendar):
@@ -118,7 +118,7 @@ def check_live(entry: dict, fetch=None) -> list[tuple[str, str]]:
             continue
         if not p.get("in_stock"):
             out.append(("error", f"«{name}» está sin stock en la tienda ({url})"))
-        if p.get("price"):
+        if p.get("price") and price:
             now = f"{int(float(p['price'])):,}".replace(",", ".")
             if now != price:
                 out.append(("error", f"«{name}» tiene el precio desactualizado: el post dice ${price} y la tienda "

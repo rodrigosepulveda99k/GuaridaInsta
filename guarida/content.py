@@ -227,18 +227,13 @@ def build_slides(entry, opened):
 
 
 def local_line(date):
-    if date.month == 12 and date.day < 12:
-        return "📍 Abrimos local el 12/12 en Paseo Alta Italia, local 12"
-    if date.month == 12 and date.day == 12:
-        return "📍 ¡HOY abrimos! Te esperamos en Paseo Alta Italia, local 12"
-    return "📍 Ya estamos en Paseo Alta Italia, local 12"
+    return "📍 Local 12, Paseo Alta Italia, Maipú"
 
 
 def product_line(p):
-    """Línea de caption por producto: nombre, ficha (jugadores/edad/minutos), precio y link."""
+    """Línea de caption por producto: nombre, ficha (jugadores/edad/minutos) y link. Sin precios en los posts."""
     facts = " · ".join(s.lower() if s.startswith("+") else s.capitalize() for s in specs(p))
-    price = f" – {money(p['price'])}" if p.get("price") else ""
-    line = f"🛒 {p['name']}{price}: {p['url']}"
+    line = f"🛒 {p['name']}: {p['url']}"
     return f"{line}\n   👥 {facts}" if facts else line
 
 

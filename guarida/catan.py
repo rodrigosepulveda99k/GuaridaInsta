@@ -117,7 +117,7 @@ def caption():
         "💸 10% OFF por transferencia o efectivo\n"
         "💳 3 cuotas sin interés con tarjeta de crédito\n"
         "🚚 Envíos a todo el país\n"
-        "📍 Abrimos local el 12/12 en Paseo Alta Italia, local 12\n\n"
+        "📍 Local 12, Paseo Alta Italia, Maipú\n\n"
         "¿Cuál es tu Catan favorito? ¡Los leemos! 👀\n"
         ".\n.\n.\n"
         "#catan #juegosdemesa #boardgames #guaridadeltroll #mendoza"

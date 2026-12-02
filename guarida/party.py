@@ -29,7 +29,7 @@ def caption(games):
         "💸 10% OFF por transferencia o efectivo\n"
         "💳 3 cuotas sin interés con tarjeta de crédito\n"
         "📦 Envíos a todo el país\n"
-        "📍 Abrimos local el 12/12 en Paseo Alta Italia, local 12\n\n"
+        "📍 Local 12, Paseo Alta Italia, Maipú\n\n"
         f"🛒 Todos los party games: {CATEGORY_URL}\n"
         "(Copiá el link o entrá desde la bio)\n\n"
         "¿Cuál es tu favorito? ¡Los leemos! 👀\n"

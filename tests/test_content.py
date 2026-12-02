@@ -11,9 +11,9 @@ def test_price_chip_applies_transfer_discount():
     assert content.price_chip({"price": None}) == ""
 
 
-def test_product_line_includes_price_specs_and_link():
+def test_product_line_has_specs_and_link_without_price():
     p = {"name": "Dixit", "url": "https://x/dixit", "price": "30000",
          "description": "De 3 a 6 jugadores, desde 8 años, 30 min"}
     line = content.product_line(p)
-    assert line.startswith("🛒 Dixit – $30.000: https://x/dixit")
+    assert line.startswith("🛒 Dixit: https://x/dixit") and "$" not in line
     assert "3-6 jugadores" in line and "+8 años" in line and "30 min" in line
