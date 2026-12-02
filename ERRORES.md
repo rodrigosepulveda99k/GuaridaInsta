@@ -17,3 +17,4 @@ Registro de lo que salió mal para no repetirlo. Cuando algo se arregla, se agre
 3. La narración cuenta algo concreto del juego (qué hacés, qué tensión hay) y cierra con una pregunta. Si el feedback del post de Catan es la vara, el resto tiene que llegar a ese nivel.
 4. Un feedback sobre un post ya publicado no se republica: se corrige hacia adelante y se anota acá.
 5. No subir costos, listas de precios mayoristas ni credenciales al repo público.
+6. La apertura del local (12/12) se anuncia solo en Instagram: no mencionarla en Mercado Libre, Cazagangas, mails a proveedores ni otros canales.

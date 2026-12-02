@@ -1,77 +1,87 @@
 {
- "tienda": "Agricola",
- "bgg_name": "Agricola",
- "bgg_id": "31260",
- "imagenes": [
-  {
-   "file": "01.jpg",
-   "url": "https://cf.geekdo-images.com/RgRx-Revr3W95eQtj4rXoA__large/img/ACgq-wXm2TqYZZITjug-w1M3R0I=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic640251.jpg",
-   "imageid": "640251",
-   "caption": "That's where the real Metal Meeples are..",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "02.jpg",
-   "url": "https://cf.geekdo-images.com/R40Cx_J4Lu9nbhUfWfMh1Q__large/img/T9e37ln1koN65ENtSTvsRDJTS44=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic509838.jpg",
-   "imageid": "509838",
-   "caption": "Once again, Seth made a fool out of himself...",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "03.jpg",
-   "url": "https://cf.geekdo-images.com/meeTFGUw586S7luxmEhZDQ__large/img/tJpd6B1-cnhiLmXZEMaWrTtjG10=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic663611.jpg",
-   "imageid": "663611",
-   "caption": "Left: the Tutor from Agricola. Right: Obi-Wan Kenobi from Star Wars.",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "04.jpg",
-   "url": "https://cf.geekdo-images.com/D6ztfQIY5CWd53Ec6fIe4g__large/img/Pl6VhIU0uZWvdasbmgZgHI98bVM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic407450.jpg",
-   "imageid": "407450",
-   "caption": "custom made Score-o-matic for agricola",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "05.jpg",
-   "url": "https://cf.geekdo-images.com/Sd5eXt3EUodbIEcsHNh0qw__large/img/-8OwsLXrNfVvKlzJDgnFPv6k1fc=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic670627.jpg",
-   "imageid": "670627",
-   "caption": "How about a compromise for #1?",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "06.jpg",
-   "url": "https://cf.geekdo-images.com/Dm8VoW1K5_WZPBforwrRLg__large/img/JFdgXzeNOZGmoj-rfMlH_9kwwcg=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic643448.jpg",
-   "imageid": "643448",
-   "caption": "A few drops of Ameritrash in an ocean of Euro...",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "07.jpg",
-   "url": "https://cf.geekdo-images.com/I6HPqZWJzXgsICxahtKxSg__large/img/npziF-9omjz_vNSJmPNfQNf5yv4=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic310399.jpg",
-   "imageid": "310399",
-   "caption": "Agricola board made for play with my 3 years old daughter.",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "08.jpg",
-   "url": "https://cf.geekdo-images.com/sK0v5gmvVwBAHQxgnosacg__large/img/wbpK2Eskj3cwBmsK_dScdesjQSU=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic481463.jpg",
-   "imageid": "481463",
-   "caption": "Choosing the next game in my closet",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "09.jpg",
-   "url": "https://cf.geekdo-images.com/2HMGqQxLOxFjnkYvG-2N1g__large/img/YD-jbxrwZUqOWU9nnzykrHulVfM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic479546.jpg",
-   "imageid": "479546",
-   "caption": "Taking the Family Growth action",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  },
-  {
-   "file": "10.jpg",
-   "url": "https://cf.geekdo-images.com/LLi1ZZwxs_um8wqeWYaWqw__large/img/J6ZDcUcNYlxAUaevzlpDC0jczeE=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic406684.jpg",
-   "imageid": "406684",
-   "caption": "shear panic or the (d)evolution of sheep",
-   "bgg_page": "https://boardgamegeek.com/boardgame/31260"
-  }
- ]
+  "tienda": "Agricola",
+  "bgg_name": "Agricola",
+  "bgg_id": "31260",
+  "imagenes": [
+    {
+      "file": "01.jpg",
+      "url": "https://cf.geekdo-images.com/RgRx-Revr3W95eQtj4rXoA__large/img/ACgq-wXm2TqYZZITjug-w1M3R0I=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic640251.jpg",
+      "imageid": "640251",
+      "caption": "That's where the real Metal Meeples are..",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "02.jpg",
+      "url": "https://cf.geekdo-images.com/R40Cx_J4Lu9nbhUfWfMh1Q__large/img/T9e37ln1koN65ENtSTvsRDJTS44=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic509838.jpg",
+      "imageid": "509838",
+      "caption": "Once again, Seth made a fool out of himself...",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "03.jpg",
+      "url": "https://cf.geekdo-images.com/meeTFGUw586S7luxmEhZDQ__large/img/tJpd6B1-cnhiLmXZEMaWrTtjG10=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic663611.jpg",
+      "imageid": "663611",
+      "caption": "Left: the Tutor from Agricola. Right: Obi-Wan Kenobi from Star Wars.",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "04.jpg",
+      "url": "https://cf.geekdo-images.com/D6ztfQIY5CWd53Ec6fIe4g__large/img/Pl6VhIU0uZWvdasbmgZgHI98bVM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic407450.jpg",
+      "imageid": "407450",
+      "caption": "custom made Score-o-matic for agricola",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "05.jpg",
+      "url": "https://cf.geekdo-images.com/Sd5eXt3EUodbIEcsHNh0qw__large/img/-8OwsLXrNfVvKlzJDgnFPv6k1fc=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic670627.jpg",
+      "imageid": "670627",
+      "caption": "How about a compromise for #1?",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "06.jpg",
+      "url": "https://cf.geekdo-images.com/Dm8VoW1K5_WZPBforwrRLg__large/img/JFdgXzeNOZGmoj-rfMlH_9kwwcg=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic643448.jpg",
+      "imageid": "643448",
+      "caption": "A few drops of Ameritrash in an ocean of Euro...",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "07.jpg",
+      "url": "https://cf.geekdo-images.com/I6HPqZWJzXgsICxahtKxSg__large/img/npziF-9omjz_vNSJmPNfQNf5yv4=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic310399.jpg",
+      "imageid": "310399",
+      "caption": "Agricola board made for play with my 3 years old daughter.",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "08.jpg",
+      "url": "https://cf.geekdo-images.com/sK0v5gmvVwBAHQxgnosacg__large/img/wbpK2Eskj3cwBmsK_dScdesjQSU=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic481463.jpg",
+      "imageid": "481463",
+      "caption": "Choosing the next game in my closet",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "09.jpg",
+      "url": "https://cf.geekdo-images.com/2HMGqQxLOxFjnkYvG-2N1g__large/img/YD-jbxrwZUqOWU9nnzykrHulVfM=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic479546.jpg",
+      "imageid": "479546",
+      "caption": "Taking the Family Growth action",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "10.jpg",
+      "url": "https://cf.geekdo-images.com/LLi1ZZwxs_um8wqeWYaWqw__large/img/J6ZDcUcNYlxAUaevzlpDC0jczeE=/fit-in/1024x1024/filters:no_upscale():strip_icc()/pic406684.jpg",
+      "imageid": "406684",
+      "caption": "shear panic or the (d)evolution of sheep",
+      "bgg_page": "https://boardgamegeek.com/boardgame/31260"
+    },
+    {
+      "file": "11.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Agricola_(4427039965).jpg",
+      "caption": "Agricola en mesa, partida en curso (Wikimedia Commons, CC BY 2.0)"
+    },
+    {
+      "file": "12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Agricola_(7993893541).jpg",
+      "caption": "Agricola: tableros de granja y fichas (Wikimedia Commons, CC BY 2.0)"
+    }
+  ]
 }

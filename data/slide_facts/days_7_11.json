@@ -1,0 +1,226 @@
+{
+  "Flip 7": {
+    "players": "3-18",
+    "minutes": "20",
+    "age": "8",
+    "components": [
+      "79 cartas de número (0 al 12)",
+      "6 cartas de bonus (+2 a +10 y x2)",
+      "9 cartas de acción",
+      "Reglamento"
+    ],
+    "how": [
+      "Robá cartas o plantate para guardar tus puntos",
+      "Si repetís un número, te quemás y perdés la ronda",
+      "7 números distintos = +15 puntos. ¡Gana quien llega a 200!"
+    ],
+    "tip": "Cartas, riesgo y suerte: se explica en 2 minutos.",
+    "photos": ["assets/gallery/flip-7/03.jpg", "assets/gallery/flip-7/07.jpg"],
+    "photo_notes": "03: cartas de número 0-12, cartas de bonus (+10, +8, +6, +4, +2, x2) y cartas de acción en filas sobre una mesa de madera (edición francesa, mismas cartas). 07: mazos de cartas separados por tipo junto a la caja y el reglamento (edición francesa).",
+    "sources": [
+      "https://boardgamegeek.com/boardgame/420087/flip-7",
+      "https://www.asmodee.co.uk/blogs/news/how-to-play-flip-7",
+      "https://officialgamerules.org/game-rules/flip-7-rules/"
+    ]
+  },
+  "Pistas Cruzadas": {
+    "players": "2-6",
+    "minutes": "10",
+    "components": [
+      "50 cartas de palabras clave",
+      "25 cartas de posición",
+      "10 losetas de coordenadas",
+      "1 reloj de arena de 5 minutos"
+    ],
+    "how": [
+      "Armen una cuadrícula con palabras clave",
+      "Dan una sola palabra que una dos de ellas",
+      "El equipo adivina dónde va cada carta"
+    ],
+    "tip": "Cooperativo de palabras: ganan o pierden todos juntos.",
+    "photos": ["assets/products/pistas-cruzadas-1c505/2.webp", "assets/gallery/pistas-cruzadas-1c505/06.jpg"],
+    "photo_notes": "products/2: cuadrícula armada con las palabras en español (torta, seguridad, lento, fuego, caballo...) y las cartas de posición. gallery/06: cartas de posición sobre la mesa con el reloj de arena y la caja abierta (edición en inglés/holandés, mismo juego). Edad: Maldito Games dice 7+, Toys R Us 8+; por eso se omite.",
+    "sources": [
+      "https://quejuegosdemesa.com/pistas-cruzadas/",
+      "https://www.toysrus.es/Pistas-Cruzadas/p/K1099301"
+    ]
+  },
+  "Fantasma Blitz": {
+    "players": "2-8",
+    "minutes": "20",
+    "age": "8",
+    "components": [
+      "60 cartas",
+      "5 figuras de madera",
+      "Fantasma, ratón, botella, libro, sillón"
+    ],
+    "how": [
+      "Se da vuelta una carta",
+      "Si un objeto tiene su color, agarralo",
+      "Si no, agarrá el que no aparece ni en forma ni color"
+    ],
+    "tip": "Reflejos puros: rápido de explicar y muy divertido en grupo.",
+    "photos": ["assets/gallery/fantasma-blitz/08.jpg", "assets/gallery/fantasma-blitz/05.jpg"],
+    "photo_notes": "08: las 5 figuras (sillón rojo, libro azul, fantasma blanco, botella verde, ratón gris) con cartas debajo. 05: cartas amarillas con los objetos en distintos colores.",
+    "sources": [
+      "https://deviramericas.com/fantasma-blitz-mini/",
+      "https://b2b.deviramericas.dev/fantasma-blitz.html"
+    ]
+  },
+  "Amigos de Mierda": {
+    "players": "3-22",
+    "minutes": "20-40",
+    "age": "18",
+    "components": [
+      "100 cartas de preguntas"
+    ],
+    "how": [
+      "Se lee una pregunta tipo «¿quién de nosotros...?»",
+      "Todos votan o señalan a alguien",
+      "Quien junta 5 cartas es el amigo de mierda"
+    ],
+    "tip": "Humor negro para la previa y las juntadas. Solo +18.",
+    "photos": ["assets/products/amigos-de-mierda/2.webp"],
+    "photo_notes": "products/2: la caja con el mazo y tres cartas abiertas con preguntas reales (¿Quién mea en la pileta?, etc.). Solo hay UNA foto real útil; la otra del store es la tapa. No se encontró una segunda foto en la web. La tapa indica que incluye la expansión Cachonda (no verificada la cantidad).",
+    "sources": [
+      "https://www.amazon.es/Bur%C3%B3-Adultos-jugadores-minutos-votaci%C3%B3n/dp/B081RX5KSL",
+      "https://www.hobbyconsolas.com/recomendados/amigos-mierda-con-este-nombre-no-confunde-es-un-juego-cartas-los-mas-divertidos_6967822_0.html"
+    ]
+  },
+  "Amigos de Mierda 2": {
+    "players": "3-22",
+    "minutes": "20-40",
+    "age": "18",
+    "components": [
+      "100 cartas nuevas de preguntas"
+    ],
+    "how": [
+      "Se lee una pregunta tipo «¿quién de nosotros...?»",
+      "Todos votan a quién le cabe",
+      "Quien junta 5 cartas es el amigo de mierda"
+    ],
+    "tip": "Mismas reglas, cartas nuevas. Se puede mezclar con el 1.",
+    "photos": ["assets/products/amigos-de-mierda-2-1rqgj/2.webp", "assets/products/amigos-de-mierda-2-1rqgj/3.webp"],
+    "photo_notes": "products/2: carta real en mano («Uno de nosotros siempre ve la parte negativa de las cosas...¿Quién?»). products/3: carta real («A veces, tengo vergüenza ajena de...») con la caja al costado. Son fotos de la tienda/editorial.",
+    "sources": [
+      "https://www.amazon.es/Bur%C3%B3-de-Juegos-Amigos-Mierda/dp/B092RL9PW8",
+      "https://alijuguetes.es/juguetes/juegos-de-mesa-y-puzzles/juegos-de-mesa/juegos-de-fiesta/amigos-de-mierda-2"
+    ]
+  },
+  "Coffee Rush Invierno": {
+    "players": "2-4",
+    "minutes": "30",
+    "age": "8",
+    "components": [
+      "90 cartas de pedido",
+      "102 fichas de ingrediente",
+      "1 tablero principal modular",
+      "4 tableros individuales",
+      "24 fichas de mejora y 12 tazas"
+    ],
+    "how": [
+      "Movés tu peón y juntás ingredientes",
+      "Con ellos preparás los pedidos y sumás «Me gusta»",
+      "Con los «Me gusta» activás mejoras de barista"
+    ],
+    "tip": "Cafetería navideña con tablero modular, distinto cada partida.",
+    "photos": ["assets/gallery/coffee-rush-invierno-ooluv/05.jpg", "assets/gallery/coffee-rush-invierno-ooluv/08.jpg"],
+    "photo_notes": "05: partida en la mesa con peones de colores, tableros y cartas. 08: primer plano de tazas transparentes con ingredientes y fichas de galleta junto a cartas de pedido (edición coreana, mismo juego).",
+    "sources": [
+      "https://b2b.asmodee.es/coffee-rush-invierno-kbgcrw0101es",
+      "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2026/07/Coffee_Rush_Winter_rulebook_EN_web.pdf"
+    ]
+  },
+  "Hanabi": {
+    "players": "2-5",
+    "minutes": "25",
+    "age": "8",
+    "components": [
+      "50 cartas (5 colores, del 1 al 5)",
+      "8 fichas de pista",
+      "3 fichas de error"
+    ],
+    "how": [
+      "Ves las cartas de los demás, no las tuyas",
+      "Dan pistas de color o número para guiarse",
+      "Armen cada color en orden del 1 al 5"
+    ],
+    "tip": "Cooperativo ganador del Spiel des Jahres: comunicación limitada.",
+    "photos": ["assets/products/hanabi-uc4jo/3.webp", "assets/gallery/hanabi-uc4jo/02.jpg"],
+    "photo_notes": "products/3: filas de cartas de fuegos artificiales numeradas sobre la mesa con fichas, edición Buró. gallery/02: mazo de cartas abierto en abanico en espiral junto a la caja.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hanabi_(juego_de_naipes)",
+      "https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/Hanabi_Que_Expectaculo_Reglamento_ES.pdf",
+      "https://app.cjr.org.ar/reglamentos//H/Hanabi.pdf"
+    ]
+  },
+  "Magic Maze": {
+    "players": "1-8",
+    "minutes": "15",
+    "age": "8",
+    "components": [
+      "24 losetas de centro comercial",
+      "4 peones de héroe",
+      "16 losetas de acción",
+      "12 marcadores de fuera de orden",
+      "1 reloj de arena"
+    ],
+    "how": [
+      "Cada uno mueve a cualquier héroe, pero solo con su acción",
+      "Se juega en silencio y contra el reloj de arena",
+      "Roben un objeto cada uno y escapen"
+    ],
+    "tip": "Cooperativo en tiempo real, tenso y muy divertido.",
+    "photos": ["assets/gallery/magic-maze-t6bbs/08.jpg", "assets/gallery/magic-maze-t6bbs/03.jpg"],
+    "photo_notes": "08: tablero armado con losetas, peones de héroe, reloj de arena y losetas de acción azules. 03: centro comercial armado con peones, losetas de acción y mazo de losetas.",
+    "sources": [
+      "https://boardgamegeek.com/boardgame/209778/magic-maze",
+      "https://kinuma.com/es/juegos-cooperativos/8502-magic-maze-juego-cooperativo-para-1-8-jugadores-3683080182995.html"
+    ]
+  },
+  "The Mind": {
+    "players": "2-4",
+    "minutes": "20",
+    "age": "8",
+    "components": [
+      "100 cartas numeradas (1 al 100)",
+      "12 cartas de nivel",
+      "5 cartas de vida",
+      "3 cartas de estrella ninja"
+    ],
+    "how": [
+      "Cada nivel se reparte más cartas por jugador",
+      "Sin hablar, jueguen las cartas de menor a mayor",
+      "Un error cuesta una vida: ¡sincronicen mentes!"
+    ],
+    "tip": "Sin palabras ni gestos: pura conexión del grupo.",
+    "photos": ["assets/gallery/the-mind-60ssc/09.jpg", "assets/gallery/the-mind-60ssc/08.jpg"],
+    "photo_notes": "09: cartas numeradas jugadas en una mesa oscura junto a una carta de nivel. 08: primer plano de cartas numeradas, una estrella ninja y cartas de nivel.",
+    "sources": [
+      "https://boardgamegeek.com/boardgame/244992/the-mind",
+      "https://officialgamerules.org/game-rules/the-mind/"
+    ]
+  },
+  "Oveja Oveja": {
+    "players": "3-9",
+    "minutes": "20",
+    "age": "12",
+    "components": [
+      "240 cartas con más de 700 temas",
+      "Reglamento"
+    ],
+    "how": [
+      "Se lee una frase incompleta al equipo",
+      "A la cuenta de 3, todos la completan igual",
+      "Si coinciden, suman puntos. Primero a 7 gana"
+    ],
+    "tip": "Party game en equipos: ¿pensás con el grupo o por tu cuenta?",
+    "photos": ["assets/products/oveja-oveja-7bogi/2.webp", "assets/products/oveja-oveja-7bogi/3.webp"],
+    "photo_notes": "products/2: carta real en mano con tres preguntas («¿Es más molesto armar una carpa o guardarla?», «¿Vivir sin celular o sin chocolate?», «La mejor empanada es la de: ___»). products/3: cartas de colores esparcidas sobre una mesa de madera con la caja. Fotos de la tienda/editorial Buró.",
+    "sources": [
+      "https://www.ludogonia.com/productos/oveja-oveja-1r4s7/",
+      "https://quejuegosdemesa.com/holy-sheep/",
+      "https://www.guaridadeltroll.com.ar/productos/oveja-oveja-7bogi/"
+    ]
+  }
+}

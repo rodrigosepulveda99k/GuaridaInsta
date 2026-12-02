@@ -53,3 +53,32 @@ def test_new_products_are_detected_across_versions(tmp_path):
     assert sup["products"]["nuevo"]["first_seen"] is not None
     rows = s.collect_new(state, [], 100000, date(2100, 1, 1))
     assert [r["name"] for r in rows] == ["Nuevo"]
+
+
+def web_product(name, price=None):
+    return {"name": name, "url": f"https://x/{name}", "publisher": "", "category": "", "sku": None, "pvp": price,
+            "cost": None, "flag": "", "currency": "CLP"}
+
+
+def test_web_supplier_baseline_then_new_without_cost():
+    s = suppliers
+    state = {}
+    s.update_web(state, "Web", [web_product("Viejo")], date(2026, 12, 1))
+    s.update_web(state, "Web", [web_product("Viejo"), web_product("Nuevo", 12990)], date(2026, 12, 2))
+    rows = s.collect_new(state, [], 45, date(2026, 12, 3))
+    assert [r["name"] for r in rows] == ["Nuevo"]
+    assert s.costs(rows[0]) == ("-", "CLP $12.990", "-")
+    assert "[Nuevo](https://x/Nuevo)" in s.render(rows, state, 45, date(2026, 12, 3))
+
+
+def test_web_refresh_keeps_enriched_name_and_price():
+    s = suppliers
+    state = {}
+    s.update_web(state, "Web", [web_product("A")], date(2026, 12, 1))
+    s.update_web(state, "Web", [web_product("A"), web_product("Nuevo")], date(2026, 12, 2))
+    p = state["Web"]["products"]["nuevo"]
+    p.update({"name": "Nuevo Real", "pvp": 5000.0, "enriched": True})
+    s.update_web(state, "Web", [web_product("A"), web_product("Nuevo")], date(2026, 12, 3))
+    p = state["Web"]["products"]["nuevo"]
+    assert (p["name"], p["pvp"]) == ("Nuevo Real", 5000.0)
+

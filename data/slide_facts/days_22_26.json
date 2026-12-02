@@ -1,0 +1,283 @@
+{
+  "Evergreen": {
+    "players": "1-4",
+    "minutes": "45",
+    "age": "10",
+    "components": [
+      "4 tableros de planeta",
+      "42 cartas de bioma",
+      "Arbolitos de madera",
+      "20 arbustos y 20 lagos",
+      "4 marcadores de sol"
+    ],
+    "how": [
+      "Elegís una carta de bioma de las que hay en mesa",
+      "Plantás brotes o hacés crecer árboles en esa zona",
+      "Las cartas que sobran vuelven más valiosas sus zonas"
+    ],
+    "tip": "Abstracto y relajado: armá tu bosque solo o hasta con 4",
+    "photos": ["assets/gallery/evergreen/09.jpg", "assets/gallery/evergreen/07.jpg"],
+    "photo_notes": "09: tablero de planeta con árboles de madera plantados en las distintas zonas. 07: piezas de madera (árboles verdes, arbustos y lagos azules) sobre la mesa.",
+    "sources": [
+      "https://board-game-rules.com/boardgames/evergreen-2022/",
+      "https://frogames.it/en/products/evergreen"
+    ]
+  },
+  "Garden Nation": {
+    "players": "2-4",
+    "minutes": "60",
+    "age": "10",
+    "components": [
+      "1 tablero principal",
+      "4 tableros individuales",
+      "80 pisos y 19 techos de plástico",
+      "45 cartas",
+      "1 miniatura de tortugrúa"
+    ],
+    "how": [
+      "Construís y apilás pisos de edificio en el tablero",
+      "Cumplís proyectos y controlás territorios",
+      "Podés invadir los edificios de tus rivales"
+    ],
+    "tip": "Control de zonas con gnomos: cada jugada afecta al que sigue",
+    "photos": ["assets/gallery/garden-nation/03.jpg", "assets/gallery/garden-nation/04.jpg"],
+    "photo_notes": "03: partida en curso, piezas de colores sobre el tablero. 04: tablero principal con los tableros individuales de jugador debajo (armado de la caja).",
+    "sources": [
+      "https://studiobombyx.com/en/produit/garden-nation-en/",
+      "https://misutmeeple.com/2022/04/resena-garden-nation/"
+    ]
+  },
+  "El Jardin de Alicia": {
+    "players": "1-4",
+    "minutes": "45",
+    "age": "8",
+    "components": [
+      "4 tableros de jardín",
+      "6 bolsas de tela",
+      "65 piezas grandes de 4 casillas",
+      "30 piezas bonus de 1 casilla",
+      "Hojas de puntaje"
+    ],
+    "how": [
+      "Sacás una pieza estilo Tetris de la bolsa",
+      "La ubicás en tu tablero de jardín",
+      "Cumplí lo que pide la Reina para sumar puntos"
+    ],
+    "tip": "Puzzle tranquilo para armar tu jardín, fácil de explicar",
+    "photos": ["assets/gallery/el-jardin-de-alicia-13jmn/05.jpg", "assets/gallery/el-jardin-de-alicia-13jmn/08.jpg"],
+    "photo_notes": "05: tablero de jardín casi completo con piezas de flores, hongos y árboles. 08: primer plano de las piezas ilustradas.",
+    "sources": [
+      "https://board-game-rules.com/boardgames/alices-garden/",
+      "https://boardgamegeek.com/boardgame/298635/alices-garden"
+    ]
+  },
+  "Taco, gato, cabra, queso, pizza": {
+    "players": "2-8",
+    "minutes": "10",
+    "age": "8",
+    "components": [
+      "64 cartas",
+      "Taco, gato, cabra, queso y pizza",
+      "Especiales: gorila, marmota y narval"
+    ],
+    "how": [
+      "Dan vuelta cartas diciendo: taco, gato, cabra, queso, pizza",
+      "Si carta y palabra coinciden, todos golpean la pila",
+      "El último en golpear se lleva la pila"
+    ],
+    "tip": "Puro reflejo y risas: se explica en 2 minutos",
+    "photos": ["assets/gallery/taco/08.jpg", "assets/products/taco/2.webp"],
+    "photo_notes": "08: cartas de la edición original en inglés (taco, cat, gorilla, cheese, pizza) bien de cerca. products/taco/2.webp: cartas de la edición en español (pizza, taco, gato, cabra) sobre una mesa de madera.",
+    "sources": [
+      "https://www.tacocatgoatcheesepizza.net/content/Taco-Cat-Goat-Cheese-Pizza-rules",
+      "https://boardgamearchive.com/games/taco-cat-goat-cheese-pizza/"
+    ]
+  },
+  "Zombie Kittens": {
+    "players": "2-5",
+    "minutes": "15",
+    "age": "7",
+    "components": [
+      "61 cartas ilustradas",
+      "Gatitos explosivos y gatitos zombi",
+      "Cartas de acción para sabotear"
+    ],
+    "how": [
+      "Robás una carta por turno y esquivás los gatitos explosivos",
+      "Si explotás, seguís como zombi y molestás a los vivos",
+      "Solo gana quien esté vivo al final"
+    ],
+    "tip": "Explotar no es el final: los zombis siguen molestando",
+    "photos": ["assets/gallery/zombie-kittens-15f9w/03.jpg", "assets/gallery/zombie-kittens-15f9w/06.jpg"],
+    "photo_notes": "03: cartas de ejemplo desplegadas alrededor de la caja (imagen oficial, textos en inglés). 06: todas las cartas distintas del juego ordenadas (imagen oficial).",
+    "sources": [
+      "https://www.explodingkittens.com/products/zombie-kittens",
+      "https://www.explodingkittens.biz/community/recipesfordisaster/2026/05/27/zombie-kittens/"
+    ]
+  },
+  "Exploding Kittens": {
+    "players": "2-5",
+    "minutes": "15",
+    "age": "7",
+    "components": [
+      "56 cartas ilustradas por The Oatmeal",
+      "Gatitos explosivos",
+      "Cartas para desactivarlos",
+      "Acción: saltar, atacar, mezclar"
+    ],
+    "how": [
+      "Robás una carta por turno",
+      "Si sale un gatito explosivo, explotás salvo que lo anules",
+      "El último que queda en pie gana"
+    ],
+    "tip": "Se aprende en 2 minutos y las partidas duran unos 15",
+    "photos": ["assets/gallery/exploding-kittens-muestra/05.jpg", "assets/gallery/exploding-kittens-muestra/01.jpg"],
+    "photo_notes": "05: cartas de la edición original desplegadas sobre una mesa de madera. 01: una mano apoyando el mazo de cartas rojo sobre la mesa (foto genérica del mazo).",
+    "sources": [
+      "https://www.explodingkittens.com/products/exploding-kittens-original-edition",
+      "https://boardgamegeek.com/boardgame/172225/exploding-kittens"
+    ]
+  },
+  "Coffee Rush Invierno": {
+    "players": "2-4",
+    "minutes": "30",
+    "age": "8",
+    "components": [
+      "1 tablero principal modular",
+      "4 tableros individuales",
+      "90 cartas de pedido",
+      "102 fichas de ingrediente",
+      "24 fichas de mejora"
+    ],
+    "how": [
+      "Te movés por el tablero juntando ingredientes",
+      "Preparás los pedidos y sumás «Me gusta»",
+      "Mejorás tus habilidades de barista"
+    ],
+    "tip": "Cafetería invernal con tablero modular: armalo como quieras",
+    "photos": ["assets/gallery/coffee-rush-invierno-ooluv/09.jpg", "assets/gallery/coffee-rush-invierno-ooluv/05.jpg"],
+    "photo_notes": "09: tablero con cartas de menú/receta y peones. 05: peones de colores sobre el tablero con tazas transparentes alrededor. Ambas son de la edición coreana (textos en coreano).",
+    "sources": [
+      "https://b2b.asmodee.es/coffee-rush-invierno-kbgcrw0101es",
+      "https://b2b.asmodee.cl/catalog/13069"
+    ]
+  },
+  "Catan": {
+    "players": "3-4",
+    "minutes": "75",
+    "age": "10",
+    "components": [
+      "19 hexágonos de terreno",
+      "18 fichas numeradas",
+      "95 cartas de materia prima",
+      "25 cartas de desarrollo",
+      "96 figuras de juego y 2 dados"
+    ],
+    "how": [
+      "Tirás los dados: los terrenos con ese número dan recursos",
+      "Comerciás con los demás y construís caminos y poblados",
+      "Gana quien llega primero a 10 puntos de victoria"
+    ],
+    "tip": "El clásico de comerciar y negociar: cada partida es distinta",
+    "photos": ["assets/gallery/catan-4tax5/11.jpg", "assets/gallery/catan-4tax5/12.jpg"],
+    "photo_notes": "11: partida completa vista desde arriba: tablero, cartas de recursos, de desarrollo y fichas de cada color. 12: tablero en partida con poblados, caminos y ladrón (edición anterior). Fotos de Wikimedia Commons (CC BY-SA); créditos en sources.json.",
+    "sources": [
+      "assets/products/catan-4tax5/2.webp (contratapa de la caja, edición Devir/Kosmos 2025)",
+      "https://boardgamegeek.com/boardgame/13/catan"
+    ]
+  },
+  "Aventureros al Tren": {
+    "players": "2-5",
+    "minutes": "30-60",
+    "age": "8",
+    "components": [
+      "1 tablero con mapa de Norteamérica",
+      "240 vagones de colores",
+      "110 cartas de vagón",
+      "30 billetes de destino",
+      "5 marcadores de puntuación"
+    ],
+    "how": [
+      "Juntás cartas de vagón del mismo color",
+      "Con ellas ocupás rutas entre ciudades",
+      "Cumplí tus billetes de destino y armá la ruta más larga"
+    ],
+    "tip": "Fácil de explicar: ideal para familias y para empezar",
+    "photos": ["assets/products/aventureros-america-90ivq/2.webp", "assets/gallery/aventureros-america-90ivq/09.jpg"],
+    "photo_notes": "products 2.webp: tablero con cartas, vagones y fichas desplegados junto a la caja (foto de tienda). 09: primer plano de vagones sobre el mapa (edición en inglés, Ticket to Ride).",
+    "sources": [
+      "https://b2b.asmodee.es/aventureros-al-tren-dw7281",
+      "https://www.amazon.com.mx/Asmodee-Juego-Espa%C3%B1ol-Aventureros-Tren/dp/B008EK6NHM"
+    ]
+  },
+  "Say my name": {
+    "players": "4-12",
+    "minutes": "45-90",
+    "age": "15",
+    "components": [
+      "242 tarjetas (más de 700 ítems)",
+      "3 pistas + palabra clave por tarjeta",
+      "Reglamento y anotador de puntos"
+    ],
+    "how": [
+      "Elegís categoría y tu equipo adivina en 30 segundos",
+      "Cada ronda con más límites: hablar, una palabra, mímica",
+      "Ronda relámpago: todos los equipos juegan a la vez"
+    ],
+    "tip": "Mímica, pistas y mucha risa para juntadas de 4 a 12",
+    "photos": ["assets/gallery/say-my-name/06.jpg", "assets/gallery/say-my-name/07.jpg"],
+    "photo_notes": "06: una tarjeta real en mano con tres títulos/personajes y la palabra clave (imagen oficial de Buró). 07: caja y tarjetas esparcidas sobre una mesa (imagen oficial de Buró). Las dos se descargaron de burogames.com.",
+    "sources": [
+      "https://www.burogames.com/productos/say-my-name/",
+      "https://boardgamegeek.com/boardgame/197786/say-my-name",
+      "https://www.mercadolibre.com.ar/say-my-name-juego-cartas-buro-bureau-ideal-previas-manias/up/MLAU232524912"
+    ]
+  },
+  "Cover Your Assets": {
+    "players": "2-6",
+    "minutes": "20-40",
+    "age": "7",
+    "components": [
+      "10 tipos de bienes, con distinto valor",
+      "Comodines de oro y plata",
+      "Cartas extra para reglas avanzadas"
+    ],
+    "how": [
+      "Juntá pares de bienes y armá tu pila",
+      "Robá la pila de otro con una carta igual o comodín",
+      "El primero en llegar al millón gana"
+    ],
+    "tip": "Rápido y pícaro: robales las pilas a los demás",
+    "photos": ["assets/gallery/cover-your-assets/05.jpg", "assets/gallery/cover-your-assets/10.jpg"],
+    "photo_notes": "05: cartas de la edición actual desplegadas (joyas, alcancía, cabaña, auto clásico, piano, oro, plata, etc.). 10: cartas en grilla con un billete del juego en el centro.",
+    "sources": [
+      "https://cdn.1j1ju.com/medias/55/96/c1-cover-your-assets-rulebook.pdf",
+      "https://manuals.plus/m/af303417c139b9f6525aa45e091a1e8a39e0dc32f9cfb7afb1d75b9674319708",
+      "assets/products/cover-your-assets/2.webp (infografía de la tienda: 2-6 jugadores, 7+, 20-40 min)"
+    ]
+  },
+  "Hues and Cues": {
+    "players": "3-10",
+    "minutes": "30",
+    "age": "8",
+    "components": [
+      "Tablero de 480 colores (30x16)",
+      "100 cartas con 4 colores cada una",
+      "30 marcadores en forma de cono",
+      "1 marco para puntuar",
+      "Reglamento"
+    ],
+    "how": [
+      "Elegís un color de tu carta en secreto",
+      "Das una pista de una palabra y luego otra de dos",
+      "Los demás ponen su marcador: cuanto más cerca, más puntos"
+    ],
+    "tip": "Adivinar colores con palabras: no hace falta ser artista",
+    "photos": ["assets/gallery/hues-and-cues-193f4/10.jpg", "assets/gallery/hues-and-cues-193f4/06.jpg"],
+    "photo_notes": "10: primer plano de conos de colores dentro del marco de puntuación sobre el tablero. 06: el tablero completo de colores armado sobre una mesa.",
+    "sources": [
+      "https://www.asmodee.co.uk/blogs/news/how-to-play-hues-and-cues",
+      "https://thehuesandcues.com/hues-and-cues-board-game-official-product-page/"
+    ]
+  }
+}

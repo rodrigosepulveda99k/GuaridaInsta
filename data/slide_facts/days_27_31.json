@@ -1,0 +1,218 @@
+{
+  "Salem": {
+    "players": "2-12",
+    "minutes": "20-40",
+    "age": "14",
+    "components": [
+      "Caja con forma de libro antiguo",
+      "39 cartas de Tryal (juicio)",
+      "15 cartas de Ayuntamiento",
+      "15 cartas de Muerte (Kill)",
+      "Reloj de arena y mazo de madera"
+    ],
+    "how": [
+      "Cada uno recibe cartas de Tryal: ahí se esconde si es bruja.",
+      "De noche las brujas eligen a quién acusar y matar.",
+      "De día jugás cartas, acusás y tratás de pasar por inocente."
+    ],
+    "tip": "Ideal para grupos grandes que disfrutan de mentir y deducir.",
+    "photos": ["assets/gallery/salem/04.jpg", "assets/gallery/salem/09.jpg"],
+    "photo_notes": "04: cartas de Tryal, Ayuntamiento y Muerte desplegadas sobre la mesa junto a fichas. 09: primer plano de cartas de personajes y de la caja del juego. Fotos de la edición original en inglés (Facade Games); la edición de tienda puede variar en idioma.",
+    "sources": [
+      "https://www.facadegames.com/products/salem-1692",
+      "https://ap-south-1.ultraboardgames.com/salem/game-rules.php"
+    ]
+  },
+  "One Night Ultimate Werewolf": {
+    "players": "3-10",
+    "minutes": "10",
+    "age": "8",
+    "components": [
+      "16 cartas de personaje (12 roles)",
+      "16 fichas de personaje",
+      "Reglamento"
+    ],
+    "how": [
+      "Cada uno recibe un rol secreto; 3 cartas quedan al centro.",
+      "Una sola noche: cada rol actúa con los ojos cerrados.",
+      "Todos debaten y votan: ¿hay un lobo entre ustedes?"
+    ],
+    "tip": "Partidas de 10 minutos: perfecto para jugar varias rondas seguidas.",
+    "photos": ["assets/products/one-night-ultimate-werewolf/2.webp", "assets/gallery/one-night-ultimate-werewolf/10.jpg"],
+    "photo_notes": "products/2: todas las cartas de personaje y fichas ordenadas (foto de la tienda). gallery/10: caja, cartas y fichas desplegadas sobre una mesa de madera.",
+    "sources": [
+      "https://cdn.ultraboardgames.com/one-night-ultimate-werewolf/game-rules.php",
+      "https://officialgamerules.org/game-rules/one-night-ultimate-werewolf/"
+    ]
+  },
+  "Experimento 626": {
+    "players": "2-5",
+    "minutes": "10",
+    "age": "8",
+    "components": [
+      "17 cartas de personaje",
+      "5 cartas de referencia",
+      "12 fichas de victoria",
+      "1 ficha doble faz de Stitch",
+      "Bolsa de peluche de Stitch"
+    ],
+    "how": [
+      "Cada personaje tiene un valor y un efecto propio.",
+      "En tu turno jugás una carta y aplicás su efecto.",
+      "Gana la ronda quien termina con la carta más alta."
+    ],
+    "tip": "Rápido y fácil de aprender: ideal para fans de Lilo & Stitch.",
+    "photos": ["assets/gallery/experimento-626-un-juego-de-travesuras-alienigenas-19xuh/02.jpg", "assets/gallery/experimento-626-un-juego-de-travesuras-alienigenas-19xuh/09.jpg"],
+    "photo_notes": "02: todas las cartas de personaje ordenadas, en español, con la ficha de Stitch. 09: la bolsa de peluche de Stitch sobre las cartas desplegadas.",
+    "sources": [
+      "https://manuals.plus/m/e4ea03d1f6d125e9ac9def82d302cd5904b66b68dea145558063709976c177e4",
+      "https://www.nobleknight.com/P/2148352407/Disney-Stitch---The-Fix-for-626"
+    ]
+  },
+  "Taco vs Burrito": {
+    "players": "2-4",
+    "minutes": "15",
+    "age": "7",
+    "components": [
+      "24 cartas de comida",
+      "32 cartas de acción",
+      "4 cartas de inicio rápido",
+      "4 soportes de taco y burrito",
+      "Reglamento"
+    ],
+    "how": [
+      "Cada uno arma su taco o burrito sumando ingredientes.",
+      "Con cartas de acción robás, saboteás o cambiás platos.",
+      "Gana quien arma la comida más valiosa."
+    ],
+    "tip": "Partidas cortas y divertidas, para jugar en familia o con amigos.",
+    "photos": ["assets/gallery/taco-vs-burrito-11joh/03.jpg", "assets/gallery/taco-vs-burrito-11joh/08.jpg"],
+    "photo_notes": "03: una mano con cartas de acción y el soporte de burrito en la mesa. 08: caja, soportes y todas las cartas desplegadas (cartas en otro idioma; no mostrar el texto de las cartas).",
+    "sources": [
+      "https://cdn.ultraboardgames.com/taco-vs-burrito/game-rules.php",
+      "https://officialgamerules.org/game-rules/taco-vs-burrito/",
+      "assets/gallery/taco-vs-burrito-11joh/01.jpg (dorso de la caja)"
+    ]
+  },
+  "Unmatched: Robin Hood vs Bigfoot": {
+    "players": "2",
+    "minutes": "20",
+    "age": "9",
+    "components": [
+      "2 miniaturas: Robin Hood y Bigfoot",
+      "2 mazos de 30 cartas de acción",
+      "2 cartas de personaje",
+      "1 tablero doble faz",
+      "3 diales de vida"
+    ],
+    "how": [
+      "Cada jugador elige un héroe con su mazo y su miniatura.",
+      "En tu turno hacés 2 acciones: mover, atacar, jugar cartas.",
+      "El combate se resuelve con cartas, sin dados."
+    ],
+    "tip": "Dos héroes muy distintos: Robin ataca a distancia, Bigfoot embiste.",
+    "photos": ["assets/gallery/unmatched-robin-hood-vs-bigfoot-1137w/06.jpg", "assets/gallery/unmatched-robin-hood-vs-bigfoot-1137w/09.jpg"],
+    "photo_notes": "06: miniaturas pintadas de Robin Hood y Bigfoot sobre el tablero con fichas. 09: caja abierta con mazos y componentes.",
+    "sources": [
+      "https://restorationgames.com/shop/robin-hood-vs-bigfoot-unmatched/",
+      "https://boardgamegeek.com/boardgame/274638/unmatched-robin-hood-vs-bigfoot",
+      "https://cdn.1j1ju.com/medias/b5/ad/ee-unmatched-robin-hood-vs-bigfoot-rulebook.pdf"
+    ]
+  },
+  "Brass": {
+    "players": "2-4",
+    "minutes": "60-120",
+    "age": "14",
+    "components": [
+      "Tablero de Inglaterra con ciudades",
+      "Fichas de industria",
+      "Fichas de canales y ferrocarriles",
+      "Cartas de ubicación e industria",
+      "Cubos de carbón, hierro y cerveza"
+    ],
+    "how": [
+      "Cada turno hacés 2 acciones, usando una carta en cada una.",
+      "Construís industrias y enlaces para conectar ciudades.",
+      "Hay dos épocas: canales y después ferrocarriles."
+    ],
+    "tip": "Estrategia y economía en la Revolución Industrial.",
+    "photos": ["assets/gallery/brass/09.jpg", "assets/products/brass/2.webp"],
+    "photo_notes": "09: tablero de Brass: Birmingham con ciudades, fichas de industria y trenes. products/2: foto de la tienda con monedas y pista de ingresos. ATENCION: la foto de portada de la tienda muestra Brass: Lancashire; el plan dice Birmingham. No se verificaron conteos de piezas para la edición exacta de la tienda.",
+    "sources": [
+      "https://boardgamegeek.com/boardgame/224517/brass-birmingham",
+      "https://roxley.com/products/brass-birmingham"
+    ]
+  },
+  "Agricola": {
+    "players": "1-4",
+    "minutes": "30 por jugador",
+    "age": "12",
+    "components": [
+      "Tableros de granja y de acciones",
+      "Cartas de oficio y de mejora",
+      "Familia, establos y vallas de madera",
+      "Madera, arcilla, junco y piedra",
+      "Cereal, hortalizas y animales"
+    ],
+    "how": [
+      "Cada jugador tiene una familia que coloca en acciones.",
+      "Cada ronda recogés recursos y ampliás tu granja.",
+      "Al final de ciertas rondas hay que alimentar a la familia."
+    ],
+    "tip": "Un clásico de colocación de trabajadores: criar, sembrar y construir.",
+    "photos": ["assets/gallery/agricola/11.jpg", "assets/gallery/agricola/12.jpg"],
+    "photo_notes": "11: partida de Agricola en mesa, con tableros de granja, cartas y fichas. 12: tableros de granja con cartas y recursos. Ambas son fotos de Wikimedia Commons (CC BY 2.0); la store photo products/agricola/2.webp muestra los componentes aislados. La galeria previa no tenia fotos reales utiles.",
+    "sources": [
+      "https://cdn.ultraboardgames.com/agricola/game-rules.php",
+      "https://lehi-innovation.github.io/boardgame-rules/rules/agricola/"
+    ]
+  },
+  "La Guerra del Anillo": {
+    "players": "2-4",
+    "minutes": "150-240",
+    "age": "13",
+    "components": [
+      "Tablero en dos secciones plegables",
+      "205 figuras de plástico",
+      "96 cartas de evento",
+      "Dados de acción y de combate",
+      "76 fichas e indicadores de cartón"
+    ],
+    "how": [
+      "Los Pueblos Libres y la Sombra tiran dados de acción.",
+      "Mueven ejércitos, juegan cartas de evento y combaten.",
+      "Ganás conquistando o destruyendo el Anillo."
+    ],
+    "tip": "Un juego épico para dos, pensado para una tarde entera.",
+    "photos": ["assets/products/guerra-del-anillo-z2dvf/2.webp", "assets/gallery/guerra-del-anillo-z2dvf/04.jpg"],
+    "photo_notes": "products/2: tablero, cartas y miniaturas de la edición en castellano (foto de la tienda). gallery/04: los dados de combate y de acción azules y rojos.",
+    "sources": [
+      "https://www.game.es/juego-de-mesa-la-guerra-del-anillo/113322",
+      "https://monteronin.com/producto/la-guerra-del-anillo-segunda-edicion/"
+    ]
+  },
+  "Catan": {
+    "players": "3-4",
+    "minutes": "60-120",
+    "age": "10",
+    "components": [
+      "19 hexágonos de terreno",
+      "6 piezas de marco de mar",
+      "95 cartas de recurso",
+      "25 cartas de desarrollo",
+      "Casas, ciudades, caminos y dados"
+    ],
+    "how": [
+      "Armás la isla y ubicás tus primeros poblados.",
+      "Tirás los dados: recibís recursos de los terrenos vecinos.",
+      "Construís y comerciás. Gana quien llega a 10 puntos."
+    ],
+    "tip": "El clásico para empezar: comerciar y negociar con todos.",
+    "photos": ["assets/gallery/catan-4tax5/11.jpg", "assets/gallery/catan-4tax5/08.jpg"],
+    "photo_notes": "11: tablero base de Catan en partida, con cartas y piezas alrededor. 08: primer plano de las piezas de madera (casa, camino y ladrón sobre el tablero). Las fotos de 02/03/06 de la galeria son tableros caseros pintados: evitar.",
+    "sources": [
+      "https://boardgamegeek.com/boardgame/13/catan",
+      "https://www.catan.com/sites/default/files/2025-03/CN3081%20CATAN%E2%80%93The%20Game%20Rulebook%20secure%20%281%29.pdf"
+    ]
+  }
+}

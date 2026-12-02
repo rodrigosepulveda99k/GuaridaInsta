@@ -7,3 +7,6 @@ __pycache__/
 
 # costos mayoristas: el repo es público
 proveedores/
+
+# datos verificados de las láminas
+!data/slide_facts/

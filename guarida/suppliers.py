@@ -82,8 +82,30 @@ def read_file(path: Path, cfg: dict) -> list[dict]:
     return cfg["parse"](list(ws.iter_rows(values_only=True)))
 
 
+def merge(sup: dict, current: dict[str, dict], day: str, stamp: str, label: str, novelty=lambda p: False) -> None:
+    """Suma una versión de la lista de un proveedor y registra cuándo apareció cada producto."""
+    first_version = not sup["files"]
+    for key, p in current.items():
+        old = sup["products"].get(key)
+        if old is None:
+            # En la primera versión no sabemos qué es nuevo, salvo que el proveedor lo marque como novedad
+            p["first_seen"] = day if (not first_version or novelty(p)) else None
+            p["baseline"] = first_version
+            sup["products"][key] = p
+        else:
+            p["first_seen"], p["baseline"] = old.get("first_seen"), old.get("baseline", False)
+            if novelty(p) and not p["first_seen"]:
+                p["first_seen"] = day
+            fresh = {k: v for k, v in p.items() if v is not None and not (k == "name" and old.get("enriched"))}
+            sup["products"][key] = {**old, **fresh}
+    for key, old in sup["products"].items():
+        old["available"] = key in current
+    sup["files"].append(stamp)
+    sup["last_file"], sup["last_date"] = label, day
+
+
 def update(state: dict, supplier: str, cfg: dict, folder: Path) -> dict:
-    """Procesa las versiones del Excel de más vieja a más nueva y registra cuándo apareció cada producto."""
+    """Procesa las versiones del Excel de más vieja a más nueva."""
     files = sorted(folder.glob(cfg["glob"]), key=lambda f: f.stat().st_mtime)
     sup = state.setdefault(supplier, {"products": {}, "files": []})
     seen_files = set(sup["files"])
@@ -92,25 +114,79 @@ def update(state: dict, supplier: str, cfg: dict, folder: Path) -> dict:
         if stamp in seen_files:
             continue
         day = datetime.fromtimestamp(f.stat().st_mtime).date().isoformat()
-        first_version = not sup["files"]
         current = {norm(p["name"]): p for p in read_file(f, cfg)}
-        for key, p in current.items():
-            old = sup["products"].get(key)
-            if old is None:
-                # En la primera versión no sabemos qué es nuevo, salvo que el proveedor lo marque como novedad
-                p["first_seen"] = day if (not first_version or cfg["novelty"](p)) else None
-                p["baseline"] = first_version
-                sup["products"][key] = p
-            else:
-                p["first_seen"], p["baseline"] = old.get("first_seen"), old.get("baseline", False)
-                if cfg["novelty"](p) and not p["first_seen"]:
-                    p["first_seen"] = day
-                sup["products"][key] = {**old, **p}
-        for key, old in sup["products"].items():
-            old["available"] = key in current
-        sup["files"].append(stamp)
-        sup["last_file"], sup["last_date"] = f.name, day
+        merge(sup, current, day, stamp, f.name, cfg["novelty"])
     return sup
+
+
+def fetch_tiendanube(base: str) -> list[dict]:
+    """Productos publicados según sitemap.xml (nombre sacado del link; el precio se completa si el producto es nuevo)."""
+    from guarida.common import session
+    r = session().get(f"{base}/sitemap.xml", timeout=30)
+    r.raise_for_status()
+    urls = sorted(set(re.findall(r"<loc>\s*(https?://[^<\s]+/productos/[^<\s/?]+/?)\s*</loc>", r.text)))
+    return [{"name": u.rstrip("/").rsplit("/", 1)[1].replace("-", " ").title(), "url": u, "publisher": "",
+             "category": "", "sku": None, "pvp": None, "cost": None, "flag": "", "currency": "ARS"} for u in urls]
+
+
+def fetch_woocommerce(base: str) -> list[dict]:
+    """Catálogo vía la API pública de WooCommerce (precios en la moneda de la tienda)."""
+    import html
+    from guarida.common import session
+    out, page = [], 1
+    while page <= 40:
+        r = session().get(f"{base}/wp-json/wc/store/v1/products", params={"per_page": 100, "page": page}, timeout=60)
+        r.raise_for_status()
+        batch = r.json()
+        for it in batch:
+            prices = it.get("prices") or {}
+            minor = int(prices.get("currency_minor_unit", 0))
+            price = float(prices.get("price") or 0) / 10 ** minor
+            cats = it.get("categories") or []
+            out.append({"name": html.unescape(it["name"]).strip(), "url": it.get("permalink"), "publisher": "",
+                        "category": html.unescape(cats[0]["name"]) if cats else "", "sku": it.get("sku"),
+                        "pvp": price or None, "cost": None, "currency": prices.get("currency_code", ""),
+                        "flag": "" if it.get("is_in_stock", True) else "SIN STOCK"})
+        if len(batch) < 100:
+            break
+        page += 1
+    return out
+
+
+WEB_SUPPLIERS = {
+    "Bureau de Juegos": lambda: fetch_tiendanube("https://www.bureaudejuegos.com"),
+    "Arken Games": lambda: fetch_tiendanube("https://tienda.arkengames.com.ar"),
+    "Gato Arcano": lambda: fetch_woocommerce("https://gatoarcano.cl"),
+}
+
+
+def update_web(state: dict, supplier: str, products: list[dict], today: date) -> dict:
+    """Una versión por día; la primera es la base y lo que aparezca después cuenta como nuevo."""
+    sup = state.setdefault(supplier, {"products": {}, "files": []})
+    stamp = f"web|{today.isoformat()}"
+    if stamp in sup["files"] or not products:
+        return sup
+    current = {norm(p["name"]): p for p in products}
+    merge(sup, current, today.isoformat(), stamp, "web", lambda p: False)
+    return sup
+
+
+def enrich_new(sup: dict, since: str) -> None:
+    """Completa precio y nombre real de los productos nuevos de Tienda Nube (una sola vez por producto)."""
+    from guarida.catalog import parse_product
+    for p in sup["products"].values():
+        if p.get("first_seen") and p["first_seen"] >= since and not p.get("enriched") and p.get("url") and p.get("pvp") is None:
+            try:
+                d = parse_product(p["url"])
+            except Exception as e:
+                print("sin detalle:", p["url"], e)
+                continue
+            p["pvp"] = float(d["price"]) if d.get("price") else None
+            p["image"] = d.get("image")
+            p["flag"] = "" if d.get("in_stock") else "SIN STOCK"
+            if d.get("name"):
+                p["name"] = d["name"]
+            p["enriched"] = True
 
 
 def in_store(name: str, store_names: list[str]) -> str | None:
@@ -123,12 +199,22 @@ def in_store(name: str, store_names: list[str]) -> str | None:
     return None
 
 
-def margin(p: dict) -> float:
-    return 1 - p["cost"] * IVA / p["pvp"] if p["pvp"] else 0.0
+def margin(p: dict) -> float | None:
+    return 1 - p["cost"] * IVA / p["pvp"] if p.get("cost") and p.get("pvp") else None
 
 
-def money(v: float) -> str:
-    return "$" + f"{v:,.0f}".replace(",", ".")
+def money(v: float, currency: str = "ARS") -> str:
+    s = "$" + f"{v:,.0f}".replace(",", ".")
+    return s if currency in ("", "ARS") else f"{currency} {s}"
+
+
+def costs(r: dict) -> tuple[str, str, str]:
+    """Costo, PVP y margen para la tabla; los proveedores web solo tienen precio público."""
+    cur = r.get("currency", "ARS")
+    cost = money(r["cost"] * IVA) if r.get("cost") else "-"
+    pvp = money(r["pvp"], cur) if r.get("pvp") else "-"
+    m = margin(r)
+    return cost, pvp, f"{m:.0%}" if m is not None else "-"
 
 
 def collect_new(state: dict, store_names: list[str], days: int, today: date) -> list[dict]:
@@ -162,8 +248,9 @@ def render(rows: list[dict], state: dict, days: int, today: date) -> str:
             "| Proveedor | Juego | Categoría | Costo c/IVA | PVP lista | Margen s/PVP | Visto | Aviso |",
             "|---|---|---|---:|---:|---:|---|---|"]
     for r in missing:
-        out.append(f"| {r['supplier']} | {r['name']} | {r['category']} | {money(r['cost'] * IVA)} | {money(r['pvp'])} | "
-                   f"{margin(r):.0%} | {r['first_seen']} | {r['flag']} |")
+        cost, pvp, mg = costs(r)
+        name = f"[{r['name']}]({r['url']})" if r.get("url") else r["name"]
+        out.append(f"| {r['supplier']} | {name} | {r['category']} | {cost} | {pvp} | {mg} | {r['first_seen']} | {r['flag']} |")
     out += ["", "## Ideas de posts", ""]
     groups: dict[str, list[dict]] = {}
     for r in missing:
@@ -188,16 +275,26 @@ def render(rows: list[dict], state: dict, days: int, today: date) -> str:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=45)
+    ap.add_argument("--no-web", action="store_true", help="no consultar las tiendas web")
     args = ap.parse_args(argv)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     folder = downloads()
     for name, cfg in SUPPLIERS.items():
         update(state, name, cfg, folder)
+    today = date.today()
+    if not args.no_web:
+        since = (today - timedelta(days=args.days)).isoformat()
+        for name, fetch in WEB_SUPPLIERS.items():
+            try:
+                update_web(state, name, fetch(), today)
+                enrich_new(state[name], since)
+            except Exception as e:
+                print(f"{name}: no se pudo leer la tienda ({e})")
     write_json_atomic(STATE, state)
     catalog = DATA / "catalog.json"
     store = [p["name"] for p in json.loads(catalog.read_text(encoding="utf-8"))] if catalog.exists() else []
-    rows = collect_new(state, store, args.days, date.today())
-    write_text_atomic(REPORT, render(rows, state, args.days, date.today()))
+    rows = collect_new(state, store, args.days, today)
+    write_text_atomic(REPORT, render(rows, state, args.days, today))
     print(f"{len(rows)} productos nuevos -> {REPORT}")
     return 0
 

@@ -1,0 +1,41 @@
+{
+ "tienda": "Don't Get Stabbed!",
+ "fuente": "Amazon (B07Y9DT3SQ)",
+ "imagenes": [
+  {
+   "file": "01.jpg",
+   "url": "https://m.media-amazon.com/images/I/71PXDTaZU3L._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "02.jpg",
+   "url": "https://m.media-amazon.com/images/I/716u4zNJ0lL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "03.jpg",
+   "url": "https://m.media-amazon.com/images/I/81rAG3IzDiL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "04.jpg",
+   "url": "https://m.media-amazon.com/images/I/81ZRbmowNvL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "05.jpg",
+   "url": "https://m.media-amazon.com/images/I/71oZI-DlqAL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "06.jpg",
+   "url": "https://m.media-amazon.com/images/I/81ajfPnmUOL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  },
+  {
+   "file": "07.jpg",
+   "url": "https://m.media-amazon.com/images/I/71XIGtPbdbL._AC_SL1500_.jpg",
+   "amazon_page": "https://www.amazon.co.za/dp/B07Y9DT3SQ"
+  }
+ ]
+}

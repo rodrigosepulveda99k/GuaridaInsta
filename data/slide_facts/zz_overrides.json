@@ -1,0 +1,14 @@
+{
+ "Coffee Rush": {
+  "photos": [
+   "assets/products/coffee-rush/3.webp",
+   "assets/products/coffee-rush/2.webp"
+  ]
+ },
+ "Coffee Rush Invierno": {
+  "photos": [
+   "assets/products/coffee-rush/3.webp",
+   "assets/products/coffee-rush-invierno-ooluv/1.webp"
+  ]
+ }
+}

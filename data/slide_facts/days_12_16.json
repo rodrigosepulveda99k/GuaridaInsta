@@ -1,0 +1,92 @@
+{
+  "Azul Duel": {
+    "players": "2", "minutes": "45", "age": "10",
+    "components": ["2 tableros de jugador", "75 azulejos acrílicos", "5 fábricas y 18 placas cúpula", "20 fichas de bonificación", "1 bolsa y 1 torre"],
+    "how": ["Tomás azulejos de un mismo color de una fábrica.", "Los ubicás en tu tablero armando patrones.", "Sumás por filas, columnas y colores completos."],
+    "tip": "Ideal para dos: lo que dejás le sirve (o no) a tu rival.",
+    "photos": ["assets/gallery/azul-duel0-1a639/02.jpg", "assets/gallery/azul-duel0-1a639/08.jpg"],
+    "photo_notes": "02: tableros, fábricas y azulejos acrílicos sobre la mesa (foto de una presentación, prototipo previo a la edición final). 08: primer plano de los azulejos acrílicos sobre las placas.",
+    "sources": ["https://www.nextmove-games.com/en/azul/azul-duel/", "https://boardgamegeek.com/boardgame/431038/azul-duel", "https://www.miniaturemarket.com/azul-duel-nmg60160en.html"]
+  },
+  "Patchwork": {
+    "players": "2", "minutes": "15-30", "age": "8",
+    "components": ["33 parches de tela", "2 tableros de colcha de 9x9", "5 parches especiales", "50 botones", "1 tablero de tiempo"],
+    "how": ["Elegís un parche y lo pagás con botones.", "Lo encajás en tu tablero, sin dejar huecos.", "Avanzás en el tiempo; ganás con más botones."],
+    "tip": "Un abstracto relajado y rápido, perfecto para jugar en pareja.",
+    "photos": ["assets/gallery/patchwork-79891/07.jpg", "assets/gallery/patchwork-79891/10.jpg"],
+    "photo_notes": "07: caja, tablero de tiempo, tableros de colcha, parches y botones desplegados sobre la mesa. 10: tablero de colcha casi completo con parches y botones.",
+    "sources": ["https://www.lookout-spiele.de/en/games/patchwork.html", "https://www.skiptherulebook.com/games/patchwork"]
+  },
+  "7 Wonders Duel": {
+    "players": "2", "minutes": "30", "age": "10",
+    "components": ["66 cartas de edades (I, II y III)", "7 cartas de gremio", "12 cartas de maravilla", "10 fichas de progreso", "31 monedas y 1 tablero"],
+    "how": ["Elegís cartas de edificios de la pirámide.", "Construís maravillas y desarrollás tu ciudad.", "Ganás por puntos, ciencia o poder militar."],
+    "tip": "Tres caminos a la victoria en solo 30 minutos y para dos.",
+    "photos": ["assets/gallery/7-wonders-duel/02.jpg", "assets/products/7-wonders-duel/2.webp"],
+    "photo_notes": "02: mesa armada con todo el juego desplegado (tablero, cartas, fichas). products/2: caja y componentes (cartas de maravilla, edificios y fichas de progreso) en foto de tienda.",
+    "sources": ["https://www.ultraboardgames.com/7wonders/duel.php", "https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/7wonders-duel/en/7du-rules-us-15990558193s5I6.pdf"]
+  },
+  "Wingspan": {
+    "players": "1-5", "minutes": "40-70", "age": "10",
+    "components": ["170 cartas de aves", "103 fichas de comida", "75 huevos en miniatura", "5 tableros de jugador", "1 torre de dados comedero"],
+    "how": ["En tu turno: jugás un ave, comida, huevos o robás.", "Cada hábitat activa los poderes de tus aves.", "Tras 4 rondas gana quien sume más puntos."],
+    "tip": "Para quienes disfrutan armar un motor tranquilo y mirar cartas bellas.",
+    "photos": ["assets/gallery/wingspan/07.jpg", "assets/gallery/wingspan/10.jpg"],
+    "photo_notes": "07: cartas de aves en primer plano. 10: partida de varios jugadores sobre la mesa con tableros, cartas y torre de dados.",
+    "sources": ["https://europe.stonemaiergames.com/collections/wingspan/products/wingspan", "https://cdn.ultraboardgames.com/wingspan/game-rules.php"]
+  },
+  "Pradera": {
+    "players": "1-4", "minutes": "60-90", "age": "10",
+    "components": ["184 cartas", "1 tablero principal", "2 tableros de hoguera", "28 fichas de sendero", "5 sobres con cartas extra"],
+    "how": ["Colocás una ficha en el tablero para tomar cartas.", "Jugás terrenos, observaciones y paisajes.", "Sumás puntos por tus conjuntos de cartas."],
+    "tip": "Un viaje por la naturaleza para quien disfruta combinar cartas.",
+    "photos": ["assets/gallery/pradera/07.jpg", "assets/gallery/pradera/09.jpg"],
+    "photo_notes": "07: partida sobre la mesa con tablero central y cartas (caja en inglés: Meadow). 09: vista de la mesa con tablero, tablero de hoguera y filas de cartas.",
+    "sources": ["https://www.rebelstudio.eu/games/meadow-1414.html", "https://b2b.asmodee.es/pradera-rbme01es", "https://misutmeeple.com/2021/05/resena-pradera/"]
+  },
+  "Sagrada": {
+    "players": "1-4", "minutes": "30", "age": "10",
+    "components": ["90 dados translúcidos de 5 colores", "4 tableros de jugador", "12 cartas de patrón de vitral", "12 cartas de herramienta", "24 fichas de favor"],
+    "how": ["Cada ronda se tiran dados y se eligen por turnos.", "Los ubicás en tu vitral según color y número.", "Sumás puntos por objetivos y fichas de favor."],
+    "tip": "Muy lindo de ver y fácil de aprender; ideal para sentarse a pensar.",
+    "photos": ["assets/products/sagrada-1yw0s/2.webp", "assets/gallery/sagrada-1yw0s/04.jpg"],
+    "photo_notes": "products/2: tablero de vitral con dados, cartas de patrón y de objetivo (foto de tienda). gallery/04: partida terminada de 4 jugadores con dados y tableros.",
+    "sources": ["https://floodgate.games/products/sagrada-classic", "https://manuals.plus/m/60483344e3d77c8017e8b088be50b33e7b33b2ebae5a79295e4544154570071d"]
+  },
+  "Odin": {
+    "players": "2-6", "minutes": "15", "age": "7",
+    "components": ["54 cartas numeradas del 1 al 9", "6 colores, 6 cartas por número"],
+    "how": ["Repartí 9 cartas a cada jugador.", "Jugás cartas del mismo número o color que superen la mesa.", "Vaciá tu mano primero; ganás con menos puntos."],
+    "tip": "Rápido y fácil de explicar, pero con más cabeza de la que parece.",
+    "photos": ["assets/products/odin-rsqf9/2.webp", "assets/gallery/odin-rsqf9/02.jpg"],
+    "photo_notes": "products/2: cartas en mano y una carta jugada junto a la caja (foto de tienda). gallery/02: todas las cartas del mazo ordenadas sobre una mesa, con el librito.",
+    "sources": ["https://fractaljuegos.com/wp-content/uploads/2025/12/Odin.pdf", "https://misutmeeple.com/2025/07/resena-odin/", "https://www.meeplemountain.com/boardgame/odin/"]
+  },
+  "Dnup": {
+    "players": "2-5", "minutes": "15-20", "age": "8",
+    "components": ["36 cartas numeradas reversibles", "4 cartas de modo para 2 jugadores", "5 cartas de ayuda"],
+    "how": ["Repartís todo el mazo y no podés girar tus cartas.", "Jugás cartas del mismo valor; si superás, el rival recoge.", "Las cartas vuelven giradas 180°: ¡cambian de valor!"],
+    "tip": "Rápido y cambiante: tu mano nunca queda quieta.",
+    "photos": ["assets/gallery/dnup-1tv34/02.jpg", "assets/gallery/dnup-1tv34/10.jpg"],
+    "photo_notes": "02: mano de cartas numeradas de colores con la caja al fondo. 10: caja abierta con cartas y las letras del juego sobre una mesa de madera.",
+    "sources": ["https://misutmeeple.com/2026/07/resena-dnup/", "https://boardgamegeek.com/boardgame/432456/dnup"]
+  },
+  "Magical Athlete": {
+    "players": "2-6", "minutes": "30", "age": "6",
+    "components": ["36 corredores con ficha de madera", "1 tablero de pista doble faz", "6 dados", "Fichas de oro, plata y bronce"],
+    "how": ["Armás tu equipo de 4 corredores eligiendo por turnos.", "Tirás el dado y movés; cada corredor tiene su poder.", "Tras 4 carreras, gana quien tenga más puntos."],
+    "tip": "Puro caos divertido: para reírse, no para planear.",
+    "photos": ["assets/gallery/magical-athlete-13m3h/02.jpg", "assets/products/magical-athlete-13m3h/4.webp"],
+    "photo_notes": "gallery/02: todos los corredores de madera y los dados sobre la mesa. products/4: dos corredores sobre la pista del tablero (foto de tienda).",
+    "sources": ["https://boardgamegeek.com/boardgame/454103/magical-athlete", "https://gamerules.com/rules/magical-athlete/", "https://cunlema.cn/en/game/magical-athlete"]
+  },
+  "Ark Nova": {
+    "players": "1-4", "minutes": "90-150", "age": "14",
+    "components": ["255 cartas de animales y proyectos", "129 piezas de madera", "307 piezas de cartón", "Tablero principal con fila de cartas"],
+    "how": ["Tenés 5 cartas de acción; su posición define su fuerza.", "Construís recintos y sumás animales a tu zoológico.", "Sumás puntos de atractivo y de conservación."],
+    "tip": "Para quienes disfrutan la estrategia profunda y las partidas largas.",
+    "photos": ["assets/products/ark-nova-1t99d/3.webp", "assets/products/ark-nova-1t99d/2.webp"],
+    "photo_notes": "products/3: primer plano de cartas de animales y sponsors en español (foto de tienda). products/2: mapa del zoológico con recintos hexagonales y tableros (foto de tienda).",
+    "sources": ["https://www.boardgame.store/juego/ark-nova", "https://warmusgames.com/ark-nova/"]
+  }
+}

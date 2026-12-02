@@ -1,0 +1,223 @@
+{
+ "Coffee Rush": {
+  "players": "2-4",
+  "minutes": "30",
+  "age": "8",
+  "components": [
+   "80 cartas de pedido",
+   "102 fichas de ingredientes",
+   "12 tazas",
+   "4 tableros de jugador",
+   "Tablero de ingredientes"
+  ],
+  "how": [
+   "Movés tu meeple y juntás los ingredientes del camino",
+   "Llenás tus tazas con lo que pide cada receta",
+   "Entregá pedidos exactos para subir tu puntaje"
+  ],
+  "tip": "Una carrera de barista rápida y simpática, ideal en pareja o familia",
+  "photos": [
+   "assets/products/coffee-rush/2.webp",
+   "assets/products/coffee-rush/3.webp"
+  ],
+  "photo_notes": "Originales de la tienda: dorso de la caja con componentes y cartas en español.",
+  "sources": [
+   "https://www.asmodee.ca/en/product/coffee-rush/",
+   "https://www.guaridadeltroll.com.ar/productos/coffee-rush/",
+   "https://www.asmodee.fr/product/coffee-rush-winter/"
+  ]
+ },
+ "Coffee Rush Invierno": {
+  "players": "2-4",
+  "minutes": "40",
+  "age": "8",
+  "components": [
+   "90 cartas de pedido",
+   "102 fichas de ingredientes",
+   "24 fichas de mejora (6 por color)",
+   "16 fichas de ingrediente modulares",
+   "15 galletitas y 12 tazas"
+  ],
+  "how": [
+   "Movés tu meeple y juntás ingredientes de cada casilla",
+   "Preparás las bebidas de temporada en tus tazas",
+   "Elegí 4 de las 6 mejoras y entregá pedidos para sumar"
+  ],
+  "tip": "Tablero modular distinto cada vez, con bebidas y galletas de invierno",
+  "photos": [
+   "assets/products/coffee-rush-invierno-ooluv/1.webp",
+   "assets/products/coffee-rush/3.webp"
+  ],
+  "photo_notes": "Originales de la tienda: caja de Invierno y cartas del juego base en español.",
+  "sources": [
+   "https://www.asmodee.fr/product/coffee-rush-winter/",
+   "https://store.asmodee.com/products/coffee-rush-winter",
+   "https://www.guaridadeltroll.com.ar/productos/coffee-rush-invierno-ooluv/"
+  ]
+ },
+ "Harmonies": {
+  "players": "1-4",
+  "minutes": "30",
+  "age": "10",
+  "components": [
+   "120 fichas de madera de 6 colores",
+   "32 cartas de animales",
+   "10 cartas Espíritu de la Naturaleza",
+   "4 tableros personales",
+   "1 tablero central"
+  ],
+  "how": [
+   "Tomá 3 fichas del tablero central y ubicalas en el tuyo",
+   "Armá paisajes: ríos, bosques, montañas y campos",
+   "Cumplí cartas de animales con cubos para sumar puntos"
+  ],
+  "tip": "Un puzzle tranquilo y lindo de armar, para jugar solo o en grupo",
+  "photos": [
+   "assets/gallery/harmonies/06.jpg",
+   "assets/gallery/harmonies/01.jpg"
+  ],
+  "photo_notes": "06: cartas de animales alineadas arriba de un tablero personal con las fichas apiladas. 01: partida avanzada con tablero personal lleno de fichas y cartas de animales a los costados (foto de usuario de BGG).",
+  "sources": [
+   "https://www.libellud.com/game/harmonies/",
+   "https://manuals.plus/asin/B0CVNPHPZY",
+   "https://www.guaridadeltroll.com.ar/productos/harmonies/"
+  ]
+ },
+ "H.D.P": {
+  "players": "4-12",
+  "minutes": "30-90",
+  "age": "18",
+  "components": [
+   "442 cartas",
+   "Cartas negras con preguntas",
+   "Cartas blancas con respuestas",
+   "Reglamento"
+  ],
+  "how": [
+   "Uno es el HDP y lee una carta negra",
+   "Los demás responden con su carta blanca más zarpada",
+   "El HDP elige la mejor y esa persona se lleva el punto"
+  ],
+  "tip": "Humor negro y sin filtro, solo para mayores de 18 y con amigos",
+  "photos": [
+   "assets/products/h-d-p-itylu/2.webp"
+  ],
+  "photo_notes": "No se encontró ninguna foto real de las cartas. 2.webp es foto de tienda de la caja (frente y dorso con el texto de la caja); no muestra cartas.",
+  "sources": [
+   "https://boardgamegeek.com/boardgame/256640/hdp-hasta-donde-puedas",
+   "https://www.mercadolibre.com.ar/juego-de-mesa-hdp-hasta-donde-puedas-buro/up/MLAU207142156",
+   "https://www.guaridadeltroll.com.ar/productos/h-d-p-itylu/"
+  ]
+ },
+ "HDP Dibujame": {
+  "players": "4-8",
+  "minutes": "30-45",
+  "age": "18",
+  "components": [
+   "100 cartas con 300 consignas",
+   "10 cartas de premio",
+   "56 hojas para dibujar",
+   "8 tableros y 8 ganchos",
+   "8 marcadores"
+  ],
+  "how": [
+   "Elegí una consigna y dibujala",
+   "Pasás el dibujo: el de al lado escribe qué cree que es",
+   "Al final se vota para repartir premios"
+  ],
+  "tip": "Como el teléfono descompuesto, pero con dibujos y humor negro",
+  "photos": [
+   "assets/products/hdp-dibujame-1tz9b/2.webp",
+   "assets/products/hdp-dibujame-1tz9b/4.webp"
+  ],
+  "photo_notes": "2: caja con cartas de consignas, tarjeta de premio y lata sobre una mesa de madera. 4: hojas con dibujos hechos a mano (super lombriz, ramo de flores, etc.) y cartas sobre la mesa. Ambas son fotos de tienda.",
+  "sources": [
+   "https://www.mercadolibre.com.ar/juego-de-cartas-hdp-dibujame-buro/up/MLAU377635952",
+   "https://www.mercadolibre.com.ar/hdp-dibujame-juego-con-cartas-para-dibujar-original-buro/up/MLAU239400654",
+   "https://www.guaridadeltroll.com.ar/productos/hdp-dibujame-1tz9b/"
+  ]
+ },
+ "Dixit": {
+  "players": "3-8",
+  "minutes": "30",
+  "age": "8",
+  "components": [
+   "84 cartas ilustradas sin texto",
+   "Tablero de puntaje",
+   "Conejitos de madera",
+   "Fichas de votación"
+  ],
+  "how": [
+   "El narrador elige una carta y da una pista",
+   "Los demás eligen una carta que encaje con la pista",
+   "Todos votan cuál era la original"
+  ],
+  "tip": "Ganó el Spiel des Jahres 2010: imaginación y creatividad para todos",
+  "photos": [
+   "assets/gallery/dixit/12.jpg",
+   "assets/gallery/dixit/11.jpg"
+  ],
+  "photo_notes": "12: caja, mazo, tablero de puntaje, conejitos y cartas ilustradas sobre una mesa de madera (foto de la editorial Libellud). 11: partida con tablero, conejitos y cartas, con manos de jugadores (foto de la editorial; se ven manos, no caras).",
+  "sources": [
+   "https://www.libellud.com/game/dixit/",
+   "https://cdn.svc.asmodee.net/production-libellud/uploads/2022/08/DIXIT_ODYSSEY_RULES_EN_BD.pdf",
+   "https://www.guaridadeltroll.com.ar/productos/dixit/"
+  ]
+ },
+ "Skull King": {
+  "players": "2-8",
+  "minutes": "30",
+  "age": "8",
+  "components": [
+   "4 palos de 14 cartas",
+   "5 cartas de Pirata",
+   "5 cartas de Escape",
+   "Skull King y Tigresa",
+   "Sirenas y cartas especiales"
+  ],
+  "how": [
+   "Apostá cuántas bazas vas a ganar en la ronda",
+   "Jugá cartas: gana la más alta o una especial",
+   "Acertar suma muchos puntos; fallar los resta"
+  ],
+  "tip": "Bazas piratas fáciles de aprender y muy buenas para grupos grandes",
+  "photos": [
+   "assets/gallery/skull-king-3n6pi/01.jpg",
+   "assets/gallery/skull-king-3n6pi/10.jpg"
+  ],
+  "photo_notes": "01: cartas especiales (piratas, sirena, Skull King, etc.) de la edición Schmidt, no la renovada de la tienda. 10: cartas especiales Escape, Kraken, Skull King y Sirena con arte de otra edición (no confirmada). El arte de la edición que vende la tienda es nuevo, así que aclarar que es referencia.",
+  "sources": [
+   "https://devir.es/skull-king-2da-edicion",
+   "https://boardgamegeek.com/boardgame/150145/skull-king",
+   "https://www.grandpabecksgames.com/products/skull-king%C2%AE"
+  ]
+ },
+ "Sushi Go!": {
+  "players": "2-5",
+  "minutes": "15",
+  "age": "8",
+  "components": [
+   "108 cartas",
+   "14 sashimi y 14 dumplings",
+   "26 makis (de 1, 2 y 3 rollos)",
+   "20 nigiris: salmón, calamar y huevo",
+   "Tempura, pudín, wasabi y palillos"
+  ],
+  "how": [
+   "Elegís una carta de tu mano y pasás el resto",
+   "Todos revelan a la vez y armás tu combinación",
+   "Después de 3 rondas, gana quien sume más puntos"
+  ],
+  "tip": "Rápido, simple y simpático: ideal para empezar con juegos de cartas",
+  "photos": [
+   "assets/gallery/sushi-go-muestra/04.jpg",
+   "assets/gallery/sushi-go-muestra/08.jpg"
+  ],
+  "photo_notes": "04: cartas de sushi desplegadas junto a la lata de la edición Gamewright (foto de la editorial). 08: cartas de sushi (nigiri, maki, tempura, pudín, wasabi, palillos, etc.) de la edición alemana Zoch, con textos en alemán.",
+  "sources": [
+   "https://card-games.nz/sushi-go-rules/",
+   "https://en.boardgamearena.com/gamepanel?game=sushigo",
+   "https://www.guaridadeltroll.com.ar/productos/sushi-go-muestra/"
+  ]
+ }
+}

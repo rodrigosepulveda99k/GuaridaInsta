@@ -152,9 +152,6 @@ def detail(product, idx, number=None):
     chips = specs(product)
     if chips:
         y = outlined(d, "  ·  ".join(chips), y + 6, 38, PEACH, 6, BOLD, 1000)
-    chip = price_chip(product)
-    if chip:
-        y = outlined(d, chip, y + 6, 40, CREAM, 6, BOLD, 1000)
     extra = extra_photo(product)
     if extra is not None:
         card = rounded_card(extra, (940, 800))
@@ -205,19 +202,28 @@ def end(kind, question, opened):
     return img
 
 
+def _inner(name, p, mode, idx, number=None):
+    """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda."""
+    from guarida import slides
+    return slides.game_slide(name, mode, _theme, number, 1 if mode == "how" else 0, p) or detail(p, idx, number)
+
+
 def build_slides(entry, opened):
     global _theme
     _theme = entry.get("theme", "clasico")
     kind = entry["kind"]
-    prods = [find(n) for n in entry["products"]]
+    names = entry["products"]
+    prods = [find(n) for n in names]
     last = end(entry.get("end", "cta"), entry["question"], opened)
     if kind == "producto":
-        return [cover(entry["hook"], prods, 0), detail(prods[0], 0), last]
+        return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], "box", 0),
+                _inner(names[0], prods[0], "how", 0), last]
     if kind == "lista":
-        singles = [detail(p, i, i + 1) for i, p in enumerate(prods[:3])]
+        singles = [_inner(n, p, "box", i, i + 1) for i, (n, p) in enumerate(zip(names[:3], prods[:3]))]
         return [cover(entry["hook"], prods, 0), *singles, last]
     if kind == "versus":
-        return [cover(entry["hook"], prods, 0), detail(prods[0], 0), detail(prods[1], 1), last]
+        return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], "box", 0),
+                _inner(names[1], prods[1], "box", 1), last]
     if kind == "info":
         panels = [info(h, b, prods[-1], i) for i, (h, b) in enumerate(entry["panels"])]
         return [cover(entry["hook"], prods, 0), *panels, last]
@@ -227,7 +233,7 @@ def build_slides(entry, opened):
 
 
 def local_line(date):
-    return "📍 Local 12, Paseo Alta Italia, Maipú"
+    return "📍 Local 12, Paseo Alta Italia, Maipú\n🕕 Lunes a jueves de 18 a 21 h · Viernes hasta las 23 h · Sábados de 10 a 23 h · Domingo cerrado"
 
 
 def product_line(p):
