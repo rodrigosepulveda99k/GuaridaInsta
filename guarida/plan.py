@@ -22,6 +22,7 @@ ENTRIES = [
     E(1, "catan", [], "", "", ""),
     E(2, "info", ["Coffee Rush", "Coffee Rush Invierno"], "Coffee Rush vs Invierno: ¿en qué se diferencian?",
       "Mismo café a contrarreloj, pero la versión de invierno cambia bastante. ☕❄️\n\n🔹 Tablero: en el original el armado es fijo; en Invierno es modular y lo armás al azar.\n🔹 Menú: Invierno suma bebidas de temporada.\n🔹 Ingredientes: aparecen las naranjas y los hielos con forma de muñeco de nieve.\n🔹 Mejoras: elegís 4 de 6 en cada partida.\n🔹 Puntaje: +2 por cada carta de 'me gusta', +5 por cada mejora activada y -1 por cada 'no me gusta'.\n\nDeslizá y mirá la comparación.", "¿CUÁL ELEGÍS?",
+      labels=["EL ORIGINAL", "EDICIÓN INVIERNO"],
       panels=[("Original vs Invierno", ["Tablero: fijo en el original, modular en Invierno",
                                         "Menú: bebidas de temporada solo en Invierno",
                                         "Ingredientes: Invierno suma naranjas y hielos de muñeco de nieve"]),

@@ -33,3 +33,5 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
 - Cuidado con duplicados: el post del 2/12 ya está publicado; si cambia el hook de un día ya publicado, podría republicarse.
 - Canva (MCP) no tiene planner ni programación; solo diseños y exportación (límites de cuota y de pedidos).
 - Coffee Rush y Coffee Rush Invierno: usar siempre las fotos originales de la tienda (`assets\products`); las de galería son de la edición coreana y se ven raras.
+
+- Canva: create-design con referencias rehace los textos y deforma el logo. Armar cada diseño con update_fill (lamina como fondo) + crop_media (0,0,1080,1350) y borrar con delete_element los elementos que Canva inventa; guardar con edit-design finalize=commit.

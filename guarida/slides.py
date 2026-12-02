@@ -36,7 +36,13 @@ def facts(name):
 
 
 def _photo(path, box):
-    im = Image.open(ROOT / path).convert("RGB")
+    im = Image.open(ROOT / path)
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        bg = Image.new("RGBA", im.size, "white")
+        bg.alpha_composite(im)
+        im = bg
+    im = im.convert("RGB")
     im.thumbnail(box, Image.LANCZOS)
     mask = Image.new("L", im.size, 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, *im.size), radius=30, fill=255)
@@ -152,4 +158,36 @@ def game_slide(name, mode, theme, number=None, photo_index=0, product=None):
     y = _bullets(d, items, y + 78, accent=accent)
     if mode == "how" and f.get("tip"):
         _centered(d, f["tip"], y + 2, 36, WARM, BOLD, width=900)
+    return img
+
+
+def info_slide(heading, items, names, panel_index, theme, paths=None):
+    """Panel informativo con fotos reales: en el primero se comparan las fotos de cada juego, en los otros la de la última."""
+    fs = [facts(n) for n in names]
+    if not paths and not all(f and f.get("photos") for f in fs):
+        return None
+    paths = paths or ([f["photos"][0] for f in fs] if panel_index == 0 and len(fs) > 1 else
+                      [fs[-1]["photos"][min(panel_index, len(fs[-1]["photos"]) - 1)]])
+    c1, c2 = {**THEMES, **BRAND, **XMAS}[theme][panel_index % 2]
+    img = gradient(CAROUSEL, c1, c2)
+    _festive(img, heading)
+    d = ImageDraw.Draw(img)
+    logo(img, 36, 280)
+    y = _centered(d, heading.upper(), 118, 62, WARM, stroke=6)
+    probe = ImageDraw.Draw(Image.new("RGB", CAROUSEL))
+    text_h = _bullets(probe, items, 0, size=38) + 70
+    photo_h = max(380, min(860, 1280 - (y + 20) - text_h - 30))
+    cards = [_photo(p, (920 if len(paths) == 1 else 440, photo_h)) for p in paths]
+    gap = 24
+    x = (CAROUSEL[0] - sum(c.width for c in cards) - gap * (len(cards) - 1)) // 2
+    for c in cards:
+        blend(img, c, x, y + 20)
+        x += c.width + gap
+    y += 20 + max(c.height for c in cards) + 20
+    panel = Image.new("RGBA", CAROUSEL, (0, 0, 0, 0))
+    ImageDraw.Draw(panel).rounded_rectangle((44, y, CAROUSEL[0] - 44, 1318), radius=36, fill=(36, 26, 18, 190),
+                                            outline=OLIVE_L, width=3)
+    img.paste(panel, (0, 0), panel)
+    d = ImageDraw.Draw(img)
+    _bullets(d, items, y + 34, size=38, accent=GOLD)
     return img

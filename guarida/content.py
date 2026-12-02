@@ -109,7 +109,7 @@ def rounded_card(photo, box=(900, 640)):
     return card
 
 
-def cover(hook, products, idx):
+def cover(hook, products, idx, labels=None):
     img = bg(idx)
     d = ImageDraw.Draw(img)
     logo(img, 40, 360)
@@ -123,8 +123,20 @@ def cover(hook, products, idx):
         blend(img, tile(photos[0], s), (CAROUSEL[0] - s) // 2, y + (area - s) // 2)
     elif n == 2:
         s = min(area, 540)
+        top = y + (area - s) // 2 - (50 if labels else 0)
         for i, ph in enumerate(photos):
-            blend(img, tile(ph, s), 10 + i * 530, y + (area - s) // 2)
+            blend(img, tile(ph, s), 10 + i * 530, top)
+        if labels:
+            cx = CAROUSEL[0] // 2
+            d.ellipse((cx - 62, top + s // 2 - 62, cx + 62, top + s // 2 + 62), fill=ORANGE, outline=INK, width=7)
+            fnt = font(IMPACT, 66)
+            d.text((cx - d.textlength("VS", font=fnt) / 2, top + s // 2 - 44), "VS", font=fnt, fill=CREAM)
+            for i, lab in enumerate(labels):
+                fnt = font(IMPACT, 46)
+                tw = d.textlength(lab, font=fnt)
+                mx = 10 + i * 530 + s / 2
+                d.rounded_rectangle((mx - tw / 2 - 28, top + s + 6, mx + tw / 2 + 28, top + s + 78), radius=36, fill=CREAM, outline=INK, width=5)
+                d.text((mx - tw / 2, top + s + 10), lab, font=fnt, fill=INK)
     elif n == 3:
         s = min((area - 10) // 2, 440)
         top = y + (area - (2 * s - 10)) // 2
@@ -202,6 +214,13 @@ def end(kind, question, opened):
     return img
 
 
+INFO_PHOTOS = {
+    "Original vs Invierno": ["assets/products/coffee-rush/1.webp", "assets/products/coffee-rush-invierno-ooluv/1.webp"],
+    "Lo nuevo de Invierno": ["assets/products/coffee-rush-invierno-ooluv/1.webp"],
+    "Qué trae la caja de Invierno": ["assets/products/coffee-rush/3.webp"],
+}
+
+
 def _inner(name, p, mode, idx, number=None):
     """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda."""
     from guarida import slides
@@ -225,8 +244,10 @@ def build_slides(entry, opened):
         return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], "box", 0),
                 _inner(names[1], prods[1], "box", 1), last]
     if kind == "info":
-        panels = [info(h, b, prods[-1], i) for i, (h, b) in enumerate(entry["panels"])]
-        return [cover(entry["hook"], prods, 0), *panels, last]
+        from guarida import slides
+        panels = [slides.info_slide(h, b, names, i, _theme, INFO_PHOTOS.get(h)) or info(h, b, prods[-1], i)
+                  for i, (h, b) in enumerate(entry["panels"])]
+        return [cover(entry["hook"], prods, 0, entry.get("labels")), *panels, last]
     if kind == "cierre":
         return [cover(entry["hook"], prods, 0), last]
     raise ValueError(kind)
