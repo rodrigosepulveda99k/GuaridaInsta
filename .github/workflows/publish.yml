@@ -2,8 +2,13 @@ name: Publicar en Instagram
 
 on:
   schedule:
-    - cron: "0 16 * * *"   # 13:00 Argentina (UTC-3)
-    - cron: "30 17 * * *"  # reintento: el scheduler detecta si ya se publicó y no duplica
+    # GitHub demora o saltea los cron en hora en punto (el 1/12 llegaron ~21 h tarde, el 3/12 no llegó).
+    # Varios intentos fuera de la hora en punto: el scheduler revisa Instagram y no duplica.
+    - cron: "7 16 * * *"   # 13:07 Argentina (UTC-3)
+    - cron: "37 16 * * *"  # 13:37
+    - cron: "13 17 * * *"  # 14:13
+    - cron: "43 17 * * *"  # 14:43
+    - cron: "23 18 * * *"  # 15:23
   workflow_dispatch:
     inputs:
       date:
