@@ -829,6 +829,66 @@
    "ars": 45000.0,
    "usd": 28.39,
    "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-el-duelo-1hh1c/": {
+   "name": "Catan: El Duelo",
+   "ars": 59500.0,
+   "usd": 37.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-expansion-navegantes-10cxd/": {
+   "name": "Catan: expansión Navegantes",
+   "ars": 102000.0,
+   "usd": 63.75,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/catan-piratas-y-exploradores-expansion-v2m96/": {
+   "name": "Catan: Piratas y Exploradores",
+   "ars": 102000.0,
+   "usd": 63.75,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dragon-shield-card-codex-160-iron-grey-al5s1/": {
+   "name": "Dragon Shield Card Codex 160 - Iron Grey",
+   "ars": 56000.0,
+   "usd": 35.0,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/el-taller-de-papa-noel-1y0j6/": {
+   "name": "El Taller de Papá Noel",
+   "ars": 57800.0,
+   "usd": 36.12,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/fm-tic-tac-trek-8c250/": {
+   "name": "FM Tic Tac Trek",
+   "ars": 29500.0,
+   "usd": 18.44,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pokemon-tcg-dominio-delta-blister-3-sobres-espanol-idzsi/": {
+   "name": "Pokémon TCG: Dominio Delta - Blíster 3 Sobres (español)",
+   "ars": 46600.0,
+   "usd": 29.12,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pokemon-tcg-poke-ball-tin-2024-1b09v/": {
+   "name": "Pokémon TCG: Poké Ball Tin 2024",
+   "ars": 54900.0,
+   "usd": 34.31,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pokemon-tcg-trainers-toolkit-2024-ingles-ew5xf/": {
+   "name": "Pokémon TCG: Trainer's Toolkit 2024 (inglés)",
+   "ars": 124800.0,
+   "usd": 78.0,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/ultra-pro-protector-eclipse-blanco-x50-1hmr7/": {
+   "name": "Ultra Pro Protector Eclipse Blanco x50",
+   "ars": 13832.0,
+   "usd": 8.64,
+   "in_stock": true
   }
  }
 }
