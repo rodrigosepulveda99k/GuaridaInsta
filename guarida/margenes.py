@@ -230,6 +230,8 @@ def build(blue: float, clp: float) -> str:
         transf = float(p["price"]) * 0.9
         rows.append(((transf - cost) / transf * 100, name, sup, float(p["price"]), transf, cost, transf - cost,
                      p.get("in_stock")))
+    ludoteca = set(data.get("ludoteca", []))  # juegos de la ludoteca: no están a la venta
+    rows = [r for r in rows if r[1] not in ludoteca]
     rows.sort()
     costed = {r[1] for r in rows}
     ref = []
