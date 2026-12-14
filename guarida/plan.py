@@ -19,6 +19,13 @@ XMAS_DAYS = {7, 9, 17, 24, 25}
 def E(day, kind, products, hook, intro, question, **kw):
     return {"day": day, "kind": kind, "products": products, "hook": hook, "intro": intro, "question": question, **kw}
 
+P2000 = ["Rompecabezas The Starry Night - 2000 piezas", "Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas",
+         "Rompecabezas Bear Village - 2000 piezas", "Rompecabezas Disney - 2000 piezas"]
+P1000 = ["Rompecabezas Eibsee Lake - 1000 piezas", "Rompecabezas Tree of Life - 1000 piezas",
+         "Rompecabezas Mosaic Tree of Life - 1000 piezas", "Rompecabezas Emerald Peacock - 1000 piezas",
+         "Rompecabezas Color Cactus - 1000 piezas", "Rompecabezas Petals & Pages - 1000 piezas",
+         "Rompecabezas Poppies Panorama - 1000 piezas"]
+
 
 ENTRIES = [
     E(1, "catan", [], "", "", ""),
@@ -83,10 +90,12 @@ ENTRIES = [
     E(19, "producto", ["Aventureros al Tren"], "Aventureros al Tren: conectá ciudades",
       "Te falta un solo tramo para unir tus ciudades... y alguien te lo acaba de ocupar. 🚂\n🔹 Juntás cartas de vagón del mismo color.\n🔹 Con ellas reclamás rutas en el mapa.\n🔹 Cumplís tus billetes de destino y armás la ruta más larga.\nGanó el Spiel des Jahres 2004. De 2 a 5 jugadores, desde 8 años, 30-60 min.",
       "¿YA LO JUGASTE?", tags=["#aventurerosaltren"]),
-    E(20, "lista", ["Rompecabezas The Starry Night", "Rompecabezas Eibsee Lake", "Rompecabezas Tree of Life"],
-      "Desconectá con un buen rompecabezas",
-      "Mate, música tranquila y un montón de piezas por armar. 🧩\n🔹 The Starry Night: 2000 piezas con la noche estrellada de Van Gogh, para un desafío largo.\n🔹 Eibsee Lake: 1000 piezas de un lago de montaña en Alemania, con reflejos que engañan.\n🔹 Tree of Life: 1000 piezas con un árbol de la vida en estilo vitral, lleno de color.",
-      "¿CUÁL ARMARÍAS?", tags=["#rompecabezas", "#puzzles"]),
+    E(20, "galeria", [P2000[0], P2000[1], P2000[2], P2000[3], *P1000],
+      "Rompecabezas disponibles en La Guarida",
+      "Mate, música tranquila y un montón de piezas por armar. 🧩 Estos son los rompecabezas que tenemos en el local:\n🔹 De 2000 piezas, para un desafío largo: La noche estrellada de Van Gogh, Tarde de domingo en la Grande Jatte, Bear Village y Disney.\n🔹 De 1000 piezas: Eibsee Lake, Tree of Life, Mosaic Tree of Life, Emerald Peacock, Color Cactus, Petals & Pages y Poppies Panorama.\nDeslizá y elegí el tuyo.",
+      "¿CUÁL ARMARÍAS?", tags=["#rompecabezas", "#puzzles"],
+      groups=[("2000 piezas", P2000), ("1000 piezas", P1000[:4]), ("1000 piezas", P1000[4:])],
+      cover=[P2000[0], P1000[0], P2000[2], P1000[3], P1000[1]]),
     E(21, "producto", ["King of Tokyo"], "King of Tokyo: ¿quién se queda con Tokio?",
       "Monstruos gigantes, dados y una sola ciudad para todos. 🦖\n🔹 Tirás los dados hasta 3 veces y elegís cuáles repetir.\n🔹 Atacás, te curás, juntás energía o sumás puntos.\n🔹 Quedarte en Tokio da puntos, pero recibís los golpes de todos.\nDe 2 a 6 jugadores, desde 8 años, 30 minutos.",
       "¿QUÉ MONSTRUO SOS?", tags=["#kingoftokyo"]),

@@ -255,6 +255,41 @@ INFO_PHOTOS = {
 }
 
 
+def short_name(name):
+    """'Rompecabezas Eibsee Lake - 1000 piezas' -> 'Eibsee Lake'."""
+    n = re.sub(r"(?i)^rompecabezas\s*-?\s*", "", name)
+    n = re.sub(r"\s*[-–]\s*\d+\s*piezas$", "", n).strip()
+    return SHORT.get(n.lower(), n)
+
+
+SHORT = {"a sunday afternoon on the island of la grand jatte": "La Grande Jatte (Seurat)"}
+
+
+def showcase(heading, prods, idx):
+    """Vidriera: hasta 4 productos por lámina con su foto y su nombre (sin explicar cómo se juega)."""
+    from guarida.slides import _festive
+    img = bg(idx + 1)
+    _festive(img, heading)
+    d = ImageDraw.Draw(img)
+    logo(img, 36, 300)
+    y = outlined(d, heading.upper(), 120, 76, width=980) + 20
+    s, label_h, gap = 440, 96, 24
+    rows = [prods[i:i + 2] for i in range(0, len(prods), 2)]
+    top = y + max(0, (1300 - y - len(rows) * (s + label_h) - gap * (len(rows) - 1)) // 2)
+    fnt = font(BOLD, 38)
+    for r, row in enumerate(rows):
+        ry = top + r * (s + label_h + gap)
+        x0 = (CAROUSEL[0] - len(row) * s - (len(row) - 1) * 40) // 2
+        for c, p in enumerate(row):
+            x = x0 + c * (s + 40)
+            blend(img, tile(load_photo(p), s), x, ry)
+            d = ImageDraw.Draw(img)
+            for k, line in enumerate(wrap(d, short_name(p["name"]), fnt, s)[:2]):
+                tw = d.textlength(line, font=fnt)
+                d.text((x + (s - tw) / 2, ry + s + 4 + k * 44), line, font=fnt, fill=CREAM, stroke_width=4, stroke_fill=INK)
+    return img
+
+
 def _inner(name, p, mode, idx, number=None, used=None):
     """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda.
     used: fotos ya mostradas en el carrusel (portada incluida); se suma la que use esta lámina."""
@@ -297,6 +332,10 @@ def build_slides(entry, opened):
         panels = [slides.info_slide(h, b, names, i, _theme, INFO_PHOTOS.get(h)) or info(h, b, prods[-1], i)
                   for i, (h, b) in enumerate(entry["panels"])]
         return [cover(entry["hook"], prods, 0, entry.get("labels")), *panels, last]
+    if kind == "galeria":
+        by = {n: p for n, p in zip(names, prods)}
+        panels = [showcase(h, [by[n] for n in group], i) for i, (h, group) in enumerate(entry["groups"])]
+        return [cover(entry["hook"], [by[n] for n in entry["cover"]], 0), *panels, last]
     if kind == "cierre":
         return [cover(entry["hook"], prods, 0), last]
     raise ValueError(kind)
@@ -315,7 +354,8 @@ def product_line(p):
 
 def caption(entry, date):
     prods = [find(n) for n in entry["products"]]
-    links = "\n".join(product_line(p) for p in prods[:4])
+    links = "\n".join(product_line(p) for p in prods[:4]) if entry["kind"] != "galeria" else \
+        "\n".join(f"🛒 {short_name(p['name'])}: {p['url']}" for p in prods)
     tags = " ".join(["#juegosdemesa", "#guaridadeltroll", *entry.get("tags", [])])
     return (
         f"{entry['hook']}\n\n{entry['intro']}\n\n{links}\n\n"

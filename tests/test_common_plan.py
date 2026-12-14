@@ -42,7 +42,7 @@ def test_calendar_covers_every_day_of_december_once():
 
 def test_calendar_entries_have_required_fields():
     for e in plan.ENTRIES:
-        assert e["kind"] in {"catan", "info", "versus", "producto", "lista", "cierre"}
+        assert e["kind"] in {"catan", "info", "versus", "producto", "lista", "cierre", "galeria"}
         if e["kind"] != "catan":
             assert e["hook"] and e["intro"] and e["products"], e["day"]
 
