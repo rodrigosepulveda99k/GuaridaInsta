@@ -256,7 +256,7 @@ def build(blue: float, clp: float) -> str:
            "|---|---|---:|---:|---:|---:|---:|---|"]
     for pct, name, sup, price, transf, cost, gain, stock in rows:
         # Amazon fue una compra puntual (ya hay distribuidor en Argentina): ahí solo importa no perder plata.
-        flag = "🔴" if gain < 0 else "⚠️" if pct < LOW and sup != "Amazon EE.UU." else ""
+        flag = "🔴" if gain < 0 else "⚠️" if pct < LOW and not sup.startswith("Amazon") else ""
         out.append(f"| {name}{'' if stock else ' (sin stock)'} | {sup} | {money(price)} | {money(transf)} | "
                    f"{money(cost)} | {money(gain)} | {pct:.0f}% | {flag} |")
     if ref:
