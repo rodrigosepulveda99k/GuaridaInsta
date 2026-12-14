@@ -119,7 +119,8 @@ def check_live(entry: dict, fetch=None) -> list[tuple[str, str]]:
             out.append(("aviso", f"no pude consultar «{name}» ({url}): {e}"))
             continue
         if not p.get("in_stock"):
-            out.append(("error", f"«{name}» está sin stock en la tienda ({url})"))
+            # Sin stock igual se puede promocionar (se encarga o se repone): solo se avisa.
+            out.append(("aviso", f"«{name}» está sin stock en la tienda ({url})"))
         if p.get("price") and price:
             now = f"{int(float(p['price'])):,}".replace(",", ".")
             if now != price:

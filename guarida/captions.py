@@ -45,7 +45,7 @@ def main():
     kind = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in TEMPLATES else None
     count = int(sys.argv[-1]) if sys.argv[-1].isdigit() else 7
     catalog = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
-    stock = [p for p in catalog if p["in_stock"] and p["price"] and p["image"]]
+    stock = [p for p in catalog if p["price"] and p["image"]]  # sin stock también se promociona
     rng = random.Random()
     posts = [
         build(p, kind or rng.choice(list(TEMPLATES)), rng)

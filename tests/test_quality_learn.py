@@ -40,8 +40,10 @@ def test_detects_blocking_problems(entry, tmp_path):
 
 def test_live_check_flags_price_and_stock(entry):
     fetch = lambda url: {"name": "Juego", "price": "25000", "in_stock": False}
-    msgs = [m for lv, m in quality.check_live(entry, fetch) if lv == "error"]
-    assert any("«Juego» está sin stock" in m for m in msgs)
+    issues = quality.check_live(entry, fetch)
+    msgs = [m for lv, m in issues if lv == "error"]
+    assert any(lv == "aviso" and "«Juego» está sin stock" in m for lv, m in issues)  # sin stock se puede promocionar
+    assert not any("sin stock" in m for m in msgs)
     assert any("«Juego» tiene el precio desactualizado: el post dice $20.000 y la tienda $25.000" in m for m in msgs)
     assert quality.check_live(entry, lambda u: {"name": "Juego", "price": "20000", "in_stock": True}) == []
 
