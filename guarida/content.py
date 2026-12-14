@@ -290,6 +290,22 @@ def showcase(heading, prods, idx):
     return img
 
 
+def single_showcase(p, idx):
+    """Una lámina, una foto: nombre, cantidad de piezas y la foto grande en tarjeta (sin mezclar estilos)."""
+    from guarida.slides import _festive, _photo
+    img = bg(idx + 1)
+    _festive(img, p["name"])
+    d = ImageDraw.Draw(img)
+    logo(img, 36, 300)
+    y = outlined(d, short_name(p["name"]).upper(), 120, 76, width=980)
+    m = re.search(r"(\d+)\s*piezas", p["name"], re.I)
+    if m:
+        y = outlined(d, f"{m.group(1)} PIEZAS", y + 6, 46, _accent, 6, BOLD)
+    card = _photo(cover_file(p), (900, min(900, 1290 - y - 60)), grow=True)
+    blend(img, card, (CAROUSEL[0] - card.width) // 2, y + 20 + max(0, (1290 - y - 20 - card.height) // 2))
+    return img
+
+
 def _inner(name, p, mode, idx, number=None, used=None):
     """Lámina con fotos reales y datos verificados; si faltan datos usa la ficha de la tienda.
     used: fotos ya mostradas en el carrusel (portada incluida); se suma la que use esta lámina."""
@@ -334,7 +350,7 @@ def build_slides(entry, opened):
         return [cover(entry["hook"], prods, 0, entry.get("labels")), *panels, last]
     if kind == "galeria":
         by = {n: p for n, p in zip(names, prods)}
-        panels = [showcase(h, [by[n] for n in group], i) for i, (h, group) in enumerate(entry["groups"])]
+        panels = [single_showcase(by[n], i) for i, n in enumerate(entry["singles"])]
         return [cover(entry["hook"], [by[n] for n in entry["cover"]], 0), *panels, last]
     if kind == "cierre":
         return [cover(entry["hook"], prods, 0), last]

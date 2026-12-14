@@ -152,6 +152,31 @@ def foreign_photos() -> list[str]:
     return out
 
 
+def photo_style(product) -> str:
+    """'recorte' si la foto tiene fondo liso (caja sola) o 'escena' si es una foto con fondo (arte suelto, ambiente)."""
+    from guarida import images
+    ph = images.load_photo(product)
+    alpha = images._white_to_alpha(ph, 3 if ph.getchannel("A").getextrema()[0] < 250 else 5).getchannel("A")
+    removed = sum(alpha.point(lambda v: 255 if v < 128 else 0).histogram()[255:]) / (alpha.width * alpha.height)
+    return "recorte" if removed >= 0.02 else "escena"
+
+
+def mixed_covers(dates: set[str]) -> list[str]:
+    """Portadas con varias fotos que mezclan cajas recortadas con fotos con fondo: se ven desprolijas (ERRORES.md)."""
+    from guarida import content, plan
+    out = []
+    for e in plan.ENTRIES:
+        d = f"{plan.YEAR}-12-{e['day']:02d}"
+        names = e.get("cover") or e["products"]
+        if d not in dates or e["kind"] == "catan" or len(names) < 2:
+            continue
+        styles = {n: photo_style(content.find(n)) for n in names}
+        if len(set(styles.values())) > 1:
+            odd = [n for n, st in styles.items() if st == "escena"]
+            out.append(f"{d}: la portada mezcla cajas recortadas con fotos con fondo ({', '.join(odd)})")
+    return out
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
@@ -163,6 +188,9 @@ def main(argv: list[str] | None = None) -> int:
     errors = 0
     for msg in foreign_photos():
         print(f"fichas [error] {msg}")
+        errors += 1
+    for msg in mixed_covers({e["date"] for e in entries}):
+        print(f"portada [error] {msg}")
         errors += 1
     for e in entries:
         for level, msg in validate(e, cal, args.live):

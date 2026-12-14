@@ -94,8 +94,8 @@ ENTRIES = [
       "Rompecabezas disponibles en La Guarida",
       "Mate, música tranquila y un montón de piezas por armar. 🧩 Estos son los rompecabezas que tenemos en el local:\n🔹 De 2000 piezas, para un desafío largo: La noche estrellada de Van Gogh, Tarde de domingo en la Grande Jatte, Bear Village y Disney.\n🔹 De 1000 piezas: Eibsee Lake, Tree of Life, Mosaic Tree of Life, Emerald Peacock, Color Cactus, Petals & Pages y Poppies Panorama.\nDeslizá y elegí el tuyo.",
       "¿CUÁL ARMARÍAS?", tags=["#rompecabezas", "#puzzles"],
-      groups=[("2000 piezas", P2000), ("1000 piezas", P1000[:4]), ("1000 piezas", P1000[4:])],
-      cover=[P2000[0], P2000[3], P2000[2], P1000[3], P1000[1]]),
+      # Una lámina, una foto (máx. 10 láminas): portada con The Starry Night y 8 rompecabezas más; todos van en el caption.
+      cover=[P2000[0]], singles=[P2000[1], P2000[2], P2000[3], P1000[0], P1000[1], P1000[3], P1000[4], P1000[6]]),
     E(21, "producto", ["King of Tokyo"], "King of Tokyo: ¿quién se queda con Tokio?",
       "Monstruos gigantes, dados y una sola ciudad para todos. 🦖\n🔹 Tirás los dados hasta 3 veces y elegís cuáles repetir.\n🔹 Atacás, te curás, juntás energía o sumás puntos.\n🔹 Quedarte en Tokio da puntos, pero recibís los golpes de todos.\nDe 2 a 6 jugadores, desde 8 años, 30 minutos.",
       "¿QUÉ MONSTRUO SOS?", tags=["#kingoftokyo"]),

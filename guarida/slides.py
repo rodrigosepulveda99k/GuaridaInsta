@@ -56,7 +56,7 @@ def _trim_white(im, pad=0.05):
     return im.crop((max(0, x0 - m), max(0, y0 - m), min(im.width, x1 + m), min(im.height, y1 + m)))
 
 
-def _photo(path, box, canvas=None):
+def _photo(path, box, canvas=None, grow=False):
     im = Image.open(ROOT / path)
     if im.mode in ("RGBA", "LA", "P"):
         im = im.convert("RGBA")
@@ -65,7 +65,7 @@ def _photo(path, box, canvas=None):
         im = bg
     im = _trim_white(im.convert("RGB"))
     k = min(box[0] / im.width, box[1] / im.height)
-    if canvas or k < 1:  # en comparaciones también se agranda, así las cajas quedan del mismo tamaño
+    if canvas or grow or k < 1:  # en comparaciones también se agranda, así las cajas quedan del mismo tamaño
         im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
     if canvas:  # misma medida para todas las fotos de una comparación
         bg = Image.new("RGB", canvas, "white")
