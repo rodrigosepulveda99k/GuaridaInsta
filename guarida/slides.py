@@ -165,7 +165,9 @@ def _header(img, name, theme, number, f, accent):
 
 
 BOTTOM = 1300
-HEADINGS = {"box": "QUÉ TRAE LA CAJA", "how": "CÓMO SE JUEGA", "score": "CÓMO SE GANAN PUNTOS"}
+HEADINGS = {"box": "QUÉ TRAE LA CAJA", "how": "CÓMO SE JUEGA", "play": "CÓMO SE JUEGA", "score": "CÓMO SE GANAN PUNTOS",
+            "wow": "LO MÁS LLAMATIVO"}
+WOW_LABEL = "LO MÁS LLAMATIVO"
 
 
 def _steps(img, d, items, tip, y, accent, heading="CÓMO SE JUEGA"):
@@ -195,31 +197,38 @@ def _steps(img, d, items, tip, y, accent, heading="CÓMO SE JUEGA"):
 
 
 def game_slide(name, mode, theme, number=None, photo_index=0, product=None, avoid=()):
-    """mode 'box' = qué trae la caja; mode 'how' = cómo se juega. Devuelve None si faltan datos verificados.
+    """mode 'play' = cómo se juega + lo más llamativo (foto del juego armado en la mesa); 'wow' = lo más llamativo;
+    'how' = cómo se juega; 'score' = puntaje; 'box' = qué trae la caja (ya no se usa). Devuelve None si faltan datos.
     avoid: fotos ya usadas en el carrusel (portada incluida); si no queda otra, la lámina va sin foto."""
     f = facts(name)
     if not f or not f.get("photos"):
         return None
     pals, accent = palette(theme, product)
-    c1, c2 = pals[0 if mode == "box" else 1]
+    c1, c2 = pals[0 if mode in ("box", "play") else 1]
     img = gradient(CAROUSEL, c1, c2)
     _festive(img, name)
     y = _header(img, name, theme, number, f, accent)
     d = ImageDraw.Draw(img)
-    items = {"box": f.get("components"), "how": f.get("how"), "score": f.get("score")}[mode]
+    items = {"box": f.get("components"), "how": f.get("how"), "play": f.get("how"), "score": f.get("score"),
+             "wow": f.get("highlights")}[mode]
     if not items:
         return None
-    tip = {"how": f.get("tip"), "score": f.get("score_tip")}.get(mode)
+    tip = {"how": f.get("tip"), "score": f.get("score_tip"), "wow": f.get("wow_tip"),
+           "play": f.get("highlight") or f.get("tip")}.get(mode)
+    label = WOW_LABEL if mode == "play" and f.get("highlight") else None
+    puzzle = name.lower().startswith("rompecabezas")
     photos = [p for p in f["photos"] if p not in avoid]
     if not photos:
-        _steps(img, d, items, tip, y, accent, HEADINGS[mode])
+        _steps(img, d, items, tip, y, accent, "CÓMO SE ARMA" if puzzle and mode == "play" else HEADINGS[mode])
         return img
     path = (photos or f["photos"])[min(photo_index, len(photos or f["photos"]) - 1)]
-    heading = HEADINGS[mode]
+    heading = "CÓMO SE ARMA" if puzzle and mode == "play" else HEADINGS[mode]
     probe = ImageDraw.Draw(Image.new("RGB", CAROUSEL))
     tip_h = len(wrap(probe, tip, font(BOLD, 36), 900)) * 42 + 16 if tip else 0
+    if label:
+        tip_h += 60
     text_h = 78 + _bullets(probe, items, 0) + tip_h + 24
-    card = _photo(path, (960, max(420, min(800, BOTTOM - y - 40 - text_h - 24))))
+    card = _photo(path, (960, max(300, min(800, BOTTOM - y - 40 - text_h - 24))))
     top = y + 20 + max(0, (BOTTOM - y - 20 - card.height - 24 - text_h) // 2)
     blend(img, card, (CAROUSEL[0] - card.width) // 2, top)
     py = top + card.height + 24
@@ -227,6 +236,10 @@ def game_slide(name, mode, theme, number=None, photo_index=0, product=None, avoi
     d = ImageDraw.Draw(img)
     d.text((MARGIN, py + 18), heading, font=font(IMPACT, 44), fill=accent)
     yy = _bullets(d, items, py + 78, accent=accent)
+    if label:
+        d.line((MARGIN + 40, yy + 4, CAROUSEL[0] - MARGIN - 40, yy + 4), fill=OLIVE_L, width=3)
+        _centered(d, label, yy + 14, 34, WARM, IMPACT, width=900)
+        yy += 60
     if tip:
         _centered(d, tip, yy + 2, 36, accent, BOLD, width=900)
     return img

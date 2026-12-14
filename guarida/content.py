@@ -280,9 +280,9 @@ def build_slides(entry, opened):
     slides.FESTIVE = bool(entry.get("xmas"))
     used = {cover_file(p) for p in prods}
     last = end(entry.get("end", "cta"), entry["question"], opened)
-    modes = entry.get("modes", ["box"] * len(names))
+    modes = entry.get("modes", ["play"] * len(names))
     if kind == "producto":
-        m1, m2 = entry.get("modes", ["box", "how"])
+        m1, m2 = entry.get("modes", ["play", "wow"])
         return [cover(entry["hook"], prods, 0), _inner(names[0], prods[0], m1, 0, used=used),
                 _inner(names[0], prods[0], m2, 0, used=used), last]
     if kind == "lista":
