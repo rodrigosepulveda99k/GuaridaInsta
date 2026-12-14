@@ -78,7 +78,7 @@
  "7 Wonders edición Estándar": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Agricola": {
   "slug": "agricola",
@@ -95,6 +95,11 @@
   "slug": "akropolis",
   "offers": [
    {
+    "store": "Cáliz Board Games",
+    "price": 69000,
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/caliz-board-games/496388"
+   },
+   {
     "store": "Fun Games",
     "price": 69500,
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/fun-games/490790"
@@ -105,24 +110,9 @@
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/jugandera/472290"
    },
    {
-    "store": "Casa Zanzi",
+    "store": "Adventurama",
     "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/casa-zanzi/206570"
-   },
-   {
-    "store": "Soldado Heroico",
-    "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/soldado-heroico/485566"
-   },
-   {
-    "store": "El Bosque Lúdico",
-    "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/el-bosque-ludico/483951"
-   },
-   {
-    "store": "Michi Games",
-    "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/michi-games/224415"
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/adventurama/319669"
    },
    {
     "store": "Tienda Lúdica",
@@ -135,6 +125,11 @@
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/maldon/493135"
    },
    {
+    "store": "Michi Games",
+    "price": 69900,
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/michi-games/224415"
+   },
+   {
     "store": "El Perro Verde",
     "price": 69900,
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/el-perro-verde/208404"
@@ -145,14 +140,9 @@
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/crossover/489705"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "Casa Zanzi",
     "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/aqui-hay-dragones/493324"
-   },
-   {
-    "store": "Adventurama",
-    "price": 69900,
-    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/adventurama/319669"
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/casa-zanzi/206570"
    },
    {
     "store": "TukiGames",
@@ -163,6 +153,11 @@
     "store": "Pésima Jugada",
     "price": 69900,
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/pesima-jugada/205417"
+   },
+   {
+    "store": "Soldado Heroico",
+    "price": 69900,
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/soldado-heroico/485566"
    },
    {
     "store": "Entelequia",
@@ -183,6 +178,11 @@
     "store": "La Batikueva",
     "price": 69955,
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/la-batikueva/488083"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 70000,
+    "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/la-guarida-del-troll/493733"
    },
    {
     "store": "Dados y Dragones",
@@ -215,17 +215,23 @@
     "url": "https://www.cazagangas.com.ar/juego/akropolis/tienda/la-mesa-rectangular/409779"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Alce Agrupa Caos - Una Aventura Salvaje": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Alhambra": {
   "slug": "alhambra",
-  "offers": [],
-  "date": "2026-12-01"
+  "offers": [
+   {
+    "store": "La Guarida del Troll",
+    "price": 60000,
+    "url": "https://www.cazagangas.com.ar/juego/alhambra/tienda/la-guarida-del-troll/493735"
+   }
+  ],
+  "date": "2026-12-14"
  },
  "Amigos de Mierda 2": {
   "slug": "amigos-de-mierda-2",
@@ -236,9 +242,9 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/primera-ronda/225388"
    },
    {
-    "store": "BoardBuster",
-    "price": 17990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/boardbuster/486067"
+    "store": "Bureau De Juegos",
+    "price": 17991,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/bureau-de-juegos/498402"
    },
    {
     "store": "El Perro Verde",
@@ -248,7 +254,7 @@
    {
     "store": "TukiGames",
     "price": 18990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/tuki-games/455037"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/tuki-games/497482"
    },
    {
     "store": "Jugandera",
@@ -271,19 +277,39 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/entelequia/455757"
    },
    {
-    "store": "Michi Games",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/michi-games/455510"
-   },
-   {
     "store": "Hadouken",
     "price": 19990,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/hadouken/475182"
    },
    {
+    "store": "La Colmena",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/la-colmena/496894"
+   },
+   {
+    "store": "BoardBuster",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/boardbuster/495688"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/el-bosque-ludico/454734"
+   },
+   {
     "store": "Fun Games",
     "price": 19990,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/fun-games/461736"
+   },
+   {
+    "store": "Michi Games",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/michi-games/455510"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/aqui-hay-dragones/454469"
    },
    {
     "store": "Elfo Oscuro",
@@ -296,24 +322,9 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/crossover/486191"
    },
    {
-    "store": "Bureau De Juegos",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/bureau-de-juegos/490162"
-   },
-   {
-    "store": "El Bosque Lúdico",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/el-bosque-ludico/454734"
-   },
-   {
-    "store": "Aquí Hay Dragones",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/aqui-hay-dragones/454469"
-   },
-   {
-    "store": "DODA",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/doda/454694"
+    "store": "Tienda Lúdica",
+    "price": 20000,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/tienda-ludica/487986"
    },
    {
     "store": "Cáliz Board Games",
@@ -321,14 +332,19 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/caliz-board-games/468550"
    },
    {
-    "store": "Tienda Lúdica",
+    "store": "La Guarida del Troll",
     "price": 20000,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/tienda-ludica/487986"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/la-guarida-del-troll/493737"
    },
    {
     "store": "Cofrecito",
     "price": 20045,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/cofrecito/479727"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 20800,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/casa-zanzi/495797"
    },
    {
     "store": "La Mesa Rectangular",
@@ -347,8 +363,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 21670,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/adventurama/455627"
+    "price": 21990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/adventurama/494726"
    },
    {
     "store": "GG Juegos",
@@ -369,13 +385,23 @@
     "store": "Ludogonia Juegos Patagónicos",
     "price": 23900,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/ludogonia/458232"
+   },
+   {
+    "store": "Storyboard",
+    "price": 24000,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda-2/tienda/storyboard/497075"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Amigos de Mierda": {
   "slug": "amigos-de-mierda",
   "offers": [
+   {
+    "store": "Diego E.",
+    "price": 17000,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/publicacion/UPU7ZW2J"
+   },
    {
     "store": "Primera Ronda",
     "price": 16990,
@@ -387,19 +413,24 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/payana-juegos/478603"
    },
    {
-    "store": "BoardBuster",
-    "price": 17990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/boardbuster/486066"
-   },
-   {
     "store": "Toti Juegos",
     "price": 17991,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/toti-juegos/486337"
    },
    {
+    "store": "Bureau De Juegos",
+    "price": 17991,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/bureau-de-juegos/498401"
+   },
+   {
     "store": "El Perro Verde",
     "price": 17991,
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/el-perro-verde/456224"
+   },
+   {
+    "store": "TukiGames",
+    "price": 18990,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/tuki-games/497481"
    },
    {
     "store": "Jugandera",
@@ -422,9 +453,9 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/entelequia/455756"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "Crossover",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/aqui-hay-dragones/491803"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/crossover/486190"
    },
    {
     "store": "Michi Games",
@@ -447,24 +478,29 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/elfo-oscuro/454338"
    },
    {
-    "store": "Crossover",
+    "store": "BoardBuster",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/crossover/486190"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/boardbuster/495687"
    },
    {
-    "store": "Bureau De Juegos",
+    "store": "La Colmena",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/bureau-de-juegos/490161"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/la-colmena/496893"
    },
    {
-    "store": "DODA",
+    "store": "Aquí Hay Dragones",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/doda/471653"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/aqui-hay-dragones/491803"
    },
    {
-    "store": "Pésima Jugada",
+    "store": "La Guarida del Troll",
     "price": 20000,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/pesima-jugada/458470"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/la-guarida-del-troll/493736"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 20000,
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/caliz-board-games/468549"
    },
    {
     "store": "Tienda Lúdica",
@@ -472,9 +508,9 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/tienda-ludica/488016"
    },
    {
-    "store": "Cáliz Board Games",
+    "store": "Pésima Jugada",
     "price": 20000,
-    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/caliz-board-games/468549"
+    "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/pesima-jugada/458470"
    },
    {
     "store": "Cofrecito",
@@ -517,7 +553,7 @@
     "url": "https://www.cazagangas.com.ar/juego/amigos-de-mierda/tienda/ludogonia/458231"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Ark Nova": {
   "slug": "ark-nova",
@@ -634,9 +670,14 @@
   "slug": "-aventureros-al-tren-",
   "offers": [
    {
+    "store": "La Guarida del Troll",
+    "price": 100000,
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/la-guarida-del-troll/496680"
+   },
+   {
     "store": "Toti Juegos",
-    "price": 102173,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/toti-juegos/491658"
+    "price": 107550,
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/toti-juegos/493509"
    },
    {
     "store": "Entelequia",
@@ -644,19 +685,9 @@
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/entelequia/489256"
    },
    {
-    "store": "Michi Games",
-    "price": 112000,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/michi-games/435706"
-   },
-   {
     "store": "Cáliz Board Games",
     "price": 112500,
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/caliz-board-games/483398"
-   },
-   {
-    "store": "La Mesa Rectangular",
-    "price": 114100,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/la-mesa-rectangular/490959"
    },
    {
     "store": "Jugandera",
@@ -664,19 +695,19 @@
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/jugandera/483377"
    },
    {
-    "store": "Soldado Heroico",
-    "price": 119000,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/soldado-heroico/485576"
-   },
-   {
     "store": "Pésima Jugada",
     "price": 119000,
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/pesima-jugada/473738"
    },
    {
-    "store": "Crossover",
+    "store": "Soldado Heroico",
+    "price": 119000,
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/soldado-heroico/485576"
+   },
+   {
+    "store": "El Perro Verde",
     "price": 119500,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/crossover/489707"
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/el-perro-verde/451378"
    },
    {
     "store": "Tienda Lúdica",
@@ -689,14 +720,14 @@
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/maldon/493139"
    },
    {
-    "store": "El Perro Verde",
-    "price": 119500,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/el-perro-verde/451378"
-   },
-   {
     "store": "Dados en Mano",
     "price": 119500,
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/dados-en-mano/455099"
+   },
+   {
+    "store": "Crossover",
+    "price": 119500,
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/crossover/489707"
    },
    {
     "store": "Adventurama",
@@ -707,11 +738,6 @@
     "store": "TukiGames",
     "price": 119500,
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/tuki-games/483656"
-   },
-   {
-    "store": "DODA",
-    "price": 119500,
-    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/doda/434818"
    },
    {
     "store": "Dados y Dragones",
@@ -732,9 +758,14 @@
     "store": "Acadia Juegos",
     "price": 133900,
     "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/acadia-juegos/443100"
+   },
+   {
+    "store": "Storyboard",
+    "price": 145000,
+    "url": "https://www.cazagangas.com.ar/juego/-aventureros-al-tren-/tienda/storyboard/497076"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Aventureros al Tren EUROPA": {
   "slug": "-aventureros-al-tren-europa",
@@ -871,29 +902,19 @@
   "slug": "azul-duel",
   "offers": [
    {
-    "store": "Dados en Mano",
-    "price": 67000,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/dados-en-mano/407761"
-   },
-   {
-    "store": "Adventurama",
-    "price": 67500,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/adventurama/200274"
-   },
-   {
     "store": "Magia Nerda",
     "price": 69990,
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/magia-nerda/463690"
    },
    {
-    "store": "El Bosque Lúdico",
-    "price": 71100,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/el-bosque-ludico/474102"
-   },
-   {
     "store": "El Punto de Victoria",
     "price": 71250,
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/el-punto-de-victoria/474198"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 72000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/caliz-board-games/497632"
    },
    {
     "store": "Akataka",
@@ -911,9 +932,24 @@
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/la-batikueva/469815"
    },
    {
-    "store": "Fun Games",
-    "price": 78900,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/fun-games/490336"
+    "store": "DODA",
+    "price": 79000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/doda/478915"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 79000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/el-bosque-ludico/494462"
+   },
+   {
+    "store": "Michi Games",
+    "price": 79000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/michi-games/457219"
+   },
+   {
+    "store": "Estratagema",
+    "price": 79000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/estratagema/477070"
    },
    {
     "store": "TukiGames",
@@ -931,19 +967,9 @@
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/invictvs/390355"
    },
    {
-    "store": "Estratagema",
+    "store": "Dados en Mano",
     "price": 79000,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/estratagema/477070"
-   },
-   {
-    "store": "Michi Games",
-    "price": 79000,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/michi-games/457219"
-   },
-   {
-    "store": "DODA",
-    "price": 79000,
-    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/doda/478915"
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/dados-en-mano/496577"
    },
    {
     "store": "El Perro Verde",
@@ -951,12 +977,22 @@
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/el-perro-verde/479184"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 80000,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/la-guarida-del-troll/493741"
+   },
+   {
     "store": "Geek House",
     "price": 82500,
     "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/geek-house/420331"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 88480,
+    "url": "https://www.cazagangas.com.ar/juego/azul-duel/tienda/acadia-juegos/497825"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Azul Mini": {
   "slug": "azul-mini",
@@ -1097,9 +1133,115 @@
   "date": "2026-12-01"
  },
  "Carrera Loca": {
-  "slug": null,
-  "offers": [],
-  "date": "2026-12-01"
+  "slug": "hot-streak",
+  "offers": [
+   {
+    "store": "La Colmena",
+    "price": 124990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/la-colmena/493273"
+   },
+   {
+    "store": "Toti Juegos",
+    "price": 125910,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/toti-juegos/486342"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 129000,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/la-guarida-del-troll/496685"
+   },
+   {
+    "store": "Magia Nerda",
+    "price": 129990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/magia-nerda/496834"
+   },
+   {
+    "store": "La Buhardilla",
+    "price": 135000,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/la-buhardilla/489491"
+   },
+   {
+    "store": "Aznarel",
+    "price": 136000,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/aznarel/486643"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 136000,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/caliz-board-games/491399"
+   },
+   {
+    "store": "Jugandera",
+    "price": 139230,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/jugandera/492012"
+   },
+   {
+    "store": "Entelequia",
+    "price": 139989,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/entelequia/478727"
+   },
+   {
+    "store": "Dados y Dragones",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/dados-y-dragones/494652"
+   },
+   {
+    "store": "BoardBuster",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/boardbuster/495663"
+   },
+   {
+    "store": "Primera Ronda",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/primera-ronda/480825"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/el-bosque-ludico/495858"
+   },
+   {
+    "store": "Michi Games",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/michi-games/478640"
+   },
+   {
+    "store": "Hadouken",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/hadouken/478670"
+   },
+   {
+    "store": "El Perro Verde",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/el-perro-verde/480390"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/madboard-rpg/491935"
+   },
+   {
+    "store": "DODA",
+    "price": 139990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/doda/476707"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 140000,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/tienda-ludica/496475"
+   },
+   {
+    "store": "Ludogonia Juegos Patagónicos",
+    "price": 149900,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/ludogonia/479691"
+   },
+   {
+    "store": "Estratagema",
+    "price": 153990,
+    "url": "https://www.cazagangas.com.ar/juego/hot-streak/tienda/estratagema/492746"
+   }
+  ],
+  "date": "2026-12-14"
  },
  "Catan": {
   "slug": "catan",
@@ -1120,16 +1262,6 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/max-lvl/441705"
    },
    {
-    "store": "Okami TCG",
-    "price": 99000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/okami-tcg/457308"
-   },
-   {
-    "store": "Cofrecito",
-    "price": 100035,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/cofrecito/486171"
-   },
-   {
     "store": "Michi Games",
     "price": 101500,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/michi-games/462506"
@@ -1145,19 +1277,24 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/entelequia/479342"
    },
    {
-    "store": "La Batikueva",
+    "store": "La Guarida del Troll",
     "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/la-batikueva/458556"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/la-guarida-del-troll/497010"
    },
    {
-    "store": "DODA",
+    "store": "Aquí Hay Dragones",
     "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/doda/480758"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/aqui-hay-dragones/475683"
    },
    {
-    "store": "Hadouken",
+    "store": "Soldado Heroico",
     "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/hadouken/475218"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/soldado-heroico/485593"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/el-bosque-ludico/476534"
    },
    {
     "store": "Cáliz Board Games",
@@ -1165,14 +1302,19 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/caliz-board-games/454613"
    },
    {
+    "store": "Tienda Lúdica",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/tienda-ludica/496422"
+   },
+   {
+    "store": "La Batikueva",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/la-batikueva/458556"
+   },
+   {
     "store": "Crossover",
     "price": 102000,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/crossover/482066"
-   },
-   {
-    "store": "Aquí Hay Dragones",
-    "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/aqui-hay-dragones/475683"
    },
    {
     "store": "TukiGames",
@@ -1185,19 +1327,9 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/pesima-jugada/478748"
    },
    {
-    "store": "El Bosque Lúdico",
-    "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/el-bosque-ludico/476534"
-   },
-   {
     "store": "Dig Games",
     "price": 102000,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/dig-games/489369"
-   },
-   {
-    "store": "Jugandera",
-    "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/jugandera/484991"
    },
    {
     "store": "Invictvs",
@@ -1205,9 +1337,9 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/invictvs/407284"
    },
    {
-    "store": "Soldado Heroico",
+    "store": "Jugandera",
     "price": 102000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/soldado-heroico/485593"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/jugandera/484991"
    },
    {
     "store": "Casa Zanzi",
@@ -1215,19 +1347,19 @@
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/casa-zanzi/333929"
    },
    {
+    "store": "La Mesa Rectangular",
+    "price": 109000,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/la-mesa-rectangular/497668"
+   },
+   {
     "store": "Akataka",
     "price": 110400,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/akataka/492329"
    },
    {
-    "store": "Aznarel",
-    "price": 112000,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/aznarel/490701"
-   },
-   {
     "store": "Estratagema",
     "price": 112200,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/estratagema/479316"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/estratagema/498844"
    },
    {
     "store": "Elfo Oscuro",
@@ -1237,17 +1369,17 @@
    {
     "store": "Acadia Juegos",
     "price": 114240,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/acadia-juegos/448898"
-   },
-   {
-    "store": "Madboard RPG",
-    "price": 120360,
-    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/madboard-rpg/381663"
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/acadia-juegos/497022"
    },
    {
     "store": "La Buhardilla",
     "price": 120360,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/la-buhardilla/381291"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 120360,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/madboard-rpg/381663"
    },
    {
     "store": "Geek House",
@@ -1263,14 +1395,19 @@
     "store": "MonteMeeple",
     "price": 122900,
     "url": "https://www.cazagangas.com.ar/juego/catan/tienda/monte-meeple/479546"
+   },
+   {
+    "store": "Storyboard",
+    "price": 123000,
+    "url": "https://www.cazagangas.com.ar/juego/catan/tienda/storyboard/497090"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "CATAN AMP. 5-6 JUG.": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Catan El Duelo: Eras Oscuras, Eras Doradas": {
   "slug": "catan-el-duelo-eras-oscuras-eras-doradas",
@@ -1296,11 +1433,6 @@
     "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/jugandera/471985"
    },
    {
-    "store": "Entelequia",
-    "price": 51999,
-    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/entelequia/465637"
-   },
-   {
     "store": "La Mesa Rectangular",
     "price": 52000,
     "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/la-mesa-rectangular/356558"
@@ -1321,6 +1453,11 @@
     "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/la-batikueva/488214"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 55000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/la-guarida-del-troll/493753"
+   },
+   {
     "store": "Akataka",
     "price": 56300,
     "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/akataka/350968"
@@ -1336,20 +1473,20 @@
     "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo-eras-oscuras-eras-doradas/tienda/acadia-juegos/449287"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Catan: expansión Mercaderes y Barbaros": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Citadels Duel": {
   "slug": "citadels-duel",
   "offers": [
    {
-    "store": "La Mesa Rectangular",
-    "price": 69000,
-    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/la-mesa-rectangular/466718"
+    "store": "La Guarida del Troll",
+    "price": 74500,
+    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/la-guarida-del-troll/496686"
    },
    {
     "store": "Dados en Mano",
@@ -1357,14 +1494,14 @@
     "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/dados-en-mano/490937"
    },
    {
-    "store": "Invictvs",
-    "price": 75000,
-    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/invictvs/491442"
-   },
-   {
     "store": "Michi Games",
     "price": 75000,
     "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/michi-games/490807"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/caliz-board-games/498067"
    },
    {
     "store": "El Bosque Lúdico",
@@ -1372,12 +1509,22 @@
     "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/el-bosque-ludico/491835"
    },
    {
+    "store": "Primera Ronda",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/primera-ronda/494642"
+   },
+   {
+    "store": "La Mesa Rectangular",
+    "price": 79900,
+    "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/la-mesa-rectangular/494599"
+   },
+   {
     "store": "Akataka",
     "price": 80300,
     "url": "https://www.cazagangas.com.ar/juego/citadels-duel/tienda/akataka/492512"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Código Secreto: Regreso a Hogwarts": {
   "slug": "codenames-back-to-hogwarts",
@@ -1418,16 +1565,6 @@
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/michi-games/330079"
    },
    {
-    "store": "Dados y Dragones",
-    "price": 75500,
-    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/dados-y-dragones/489218"
-   },
-   {
-    "store": "TukiGames",
-    "price": 75500,
-    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/tuki-games/365470"
-   },
-   {
     "store": "Crossover",
     "price": 75500,
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/crossover/492582"
@@ -1438,9 +1575,19 @@
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/hadouken/474812"
    },
    {
+    "store": "TukiGames",
+    "price": 75500,
+    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/tuki-games/365470"
+   },
+   {
     "store": "Cofrecito",
     "price": 75620,
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/cofrecito/486173"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 77500,
+    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/la-guarida-del-troll/493757"
    },
    {
     "store": "La Mesa Rectangular",
@@ -1453,14 +1600,19 @@
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/elfo-oscuro/351619"
    },
    {
+    "store": "Adventurama",
+    "price": 83990,
+    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/adventurama/495416"
+   },
+   {
     "store": "Acadia Juegos",
     "price": 84560,
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/acadia-juegos/369781"
    },
    {
-    "store": "Adventurama",
-    "price": 84860,
-    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/adventurama/456593"
+    "store": "Storyboard",
+    "price": 86000,
+    "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/storyboard/497094"
    },
    {
     "store": "Madboard RPG",
@@ -1473,7 +1625,7 @@
     "url": "https://www.cazagangas.com.ar/juego/codenames-back-to-hogwarts/tienda/la-buhardilla/381568"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Código Secreto": {
   "slug": "codigo-secreto",
@@ -1494,21 +1646,6 @@
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/dados-en-mano/461632"
    },
    {
-    "store": "Entelequia",
-    "price": 59499,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/entelequia/475540"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 59500,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/dados-y-dragones/489223"
-   },
-   {
-    "store": "Dig Games",
-    "price": 59500,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/dig-games/471015"
-   },
-   {
     "store": "Invictvs",
     "price": 59500,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/invictvs/407285"
@@ -1519,24 +1656,24 @@
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/jugandera/483464"
    },
    {
-    "store": "El Bosque Lúdico",
-    "price": 59500,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/el-bosque-ludico/481037"
-   },
-   {
     "store": "Pésima Jugada",
     "price": 59500,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/pesima-jugada/481196"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "Crossover",
     "price": 59500,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/aqui-hay-dragones/464570"
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/crossover/497035"
    },
    {
     "store": "Michi Games",
     "price": 59500,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/michi-games/349268"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/tienda-ludica/496421"
    },
    {
     "store": "Hadouken",
@@ -1549,6 +1686,11 @@
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/cofrecito/486172"
    },
    {
+    "store": "La Mesa Rectangular",
+    "price": 59900,
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/la-mesa-rectangular/498048"
+   },
+   {
     "store": "Casa Zanzi",
     "price": 60400,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/casa-zanzi/378581"
@@ -1557,6 +1699,11 @@
     "store": "Akataka",
     "price": 64400,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/akataka/492333"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 65000,
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/la-guarida-del-troll/493756"
    },
    {
     "store": "Estratagema",
@@ -1580,8 +1727,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 66830,
-    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/adventurama/473302"
+    "price": 66990,
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/adventurama/494945"
    },
    {
     "store": "Aznarel",
@@ -1592,9 +1739,14 @@
     "store": "Ludogonia Juegos Patagónicos",
     "price": 69900,
     "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/ludogonia/484148"
+   },
+   {
+    "store": "Storyboard",
+    "price": 71500,
+    "url": "https://www.cazagangas.com.ar/juego/codigo-secreto/tienda/storyboard/497093"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Coffee Rush Invierno": {
   "slug": "coffee-rush-invierno",
@@ -1748,6 +1900,11 @@
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/michi-games/476417"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 99900,
+    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/la-guarida-del-troll/496690"
+   },
+   {
     "store": "La Mesa Rectangular",
     "price": 99900,
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/la-mesa-rectangular/478552"
@@ -1783,6 +1940,21 @@
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/dados-en-mano/355961"
    },
    {
+    "store": "Pésima Jugada",
+    "price": 132000,
+    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/pesima-jugada/333021"
+   },
+   {
+    "store": "Hadouken",
+    "price": 132000,
+    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/hadouken/475009"
+   },
+   {
+    "store": "Invictvs",
+    "price": 132000,
+    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/invictvs/331042"
+   },
+   {
     "store": "El Bosque Lúdico",
     "price": 132000,
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/el-bosque-ludico/483496"
@@ -1791,21 +1963,6 @@
     "store": "Aquí Hay Dragones",
     "price": 132000,
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/aqui-hay-dragones/484651"
-   },
-   {
-    "store": "Hadouken",
-    "price": 132000,
-    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/hadouken/475009"
-   },
-   {
-    "store": "Pésima Jugada",
-    "price": 132000,
-    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/pesima-jugada/333021"
-   },
-   {
-    "store": "Invictvs",
-    "price": 132000,
-    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/invictvs/331042"
    },
    {
     "store": "La Batikueva",
@@ -1824,8 +1981,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 143620,
-    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/adventurama/330330"
+    "price": 143900,
+    "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/adventurama/495425"
    },
    {
     "store": "Estratagema",
@@ -1843,7 +2000,7 @@
     "url": "https://www.cazagangas.com.ar/juego/daitoshi/tienda/la-buhardilla/482185"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Decisiones de Mierda": {
   "slug": "decisiones-de-mierda",
@@ -1864,9 +2021,9 @@
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/payana-juegos/478605"
    },
    {
-    "store": "BoardBuster",
-    "price": 17990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/boardbuster/486068"
+    "store": "Bureau De Juegos",
+    "price": 17991,
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/bureau-de-juegos/498422"
    },
    {
     "store": "El Perro Verde",
@@ -1874,39 +2031,24 @@
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/el-perro-verde/456214"
    },
    {
-    "store": "TukiGames",
-    "price": 18990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/tuki-games/457543"
-   },
-   {
-    "store": "Jugandera",
-    "price": 19890,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/jugandera/475248"
-   },
-   {
     "store": "La Batikueva",
     "price": 19975,
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/la-batikueva/488282"
    },
    {
-    "store": "Entelequia",
-    "price": 19989,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/entelequia/462302"
-   },
-   {
-    "store": "Aquí Hay Dragones",
+    "store": "El Bosque Lúdico",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/aqui-hay-dragones/454479"
-   },
-   {
-    "store": "Hadouken",
-    "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/hadouken/475123"
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/el-bosque-ludico/454752"
    },
    {
     "store": "Michi Games",
     "price": 19990,
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/michi-games/455516"
+   },
+   {
+    "store": "Hadouken",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/hadouken/475123"
    },
    {
     "store": "Elfo Oscuro",
@@ -1916,22 +2058,27 @@
    {
     "store": "Crossover",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/crossover/486192"
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/crossover/498072"
    },
    {
-    "store": "Bureau De Juegos",
+    "store": "BoardBuster",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/bureau-de-juegos/490181"
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/boardbuster/493536"
    },
    {
-    "store": "El Bosque Lúdico",
+    "store": "La Colmena",
     "price": 19990,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/el-bosque-ludico/454752"
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/la-colmena/496899"
    },
    {
-    "store": "Cáliz Board Games",
+    "store": "Aquí Hay Dragones",
+    "price": 19990,
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/aqui-hay-dragones/454479"
+   },
+   {
+    "store": "La Guarida del Troll",
     "price": 20000,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/caliz-board-games/468565"
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/la-guarida-del-troll/493764"
    },
    {
     "store": "Tienda Lúdica",
@@ -1939,9 +2086,9 @@
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/tienda-ludica/487828"
    },
    {
-    "store": "Cofrecito",
-    "price": 20045,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/cofrecito/484069"
+    "store": "Casa Zanzi",
+    "price": 20800,
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/casa-zanzi/495804"
    },
    {
     "store": "La Mesa Rectangular",
@@ -1960,8 +2107,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 21670,
-    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/adventurama/455639"
+    "price": 21990,
+    "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/adventurama/494740"
    },
    {
     "store": "Acadia Juegos",
@@ -1979,7 +2126,7 @@
     "url": "https://www.cazagangas.com.ar/juego/decisiones-de-mierda/tienda/ludogonia/458233"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "DIXIT Disney": {
   "slug": "dixit-disney",
@@ -2076,24 +2223,9 @@
     "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/jugandera/472288"
    },
    {
-    "store": "Dados en Mano",
-    "price": 93500,
-    "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/dados-en-mano/457922"
-   },
-   {
-    "store": "Crossover",
-    "price": 93500,
-    "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/crossover/442350"
-   },
-   {
     "store": "Michi Games",
     "price": 93500,
     "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/michi-games/435779"
-   },
-   {
-    "store": "El Bosque Lúdico",
-    "price": 93500,
-    "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/el-bosque-ludico/478988"
    },
    {
     "store": "Soldado Heroico",
@@ -2101,25 +2233,25 @@
     "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/soldado-heroico/485605"
    },
    {
-    "store": "Melee Juegos",
-    "price": 95000,
-    "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/melee-juegos/443331"
+    "store": "Storyboard",
+    "price": 113000,
+    "url": "https://www.cazagangas.com.ar/juego/dixit/tienda/storyboard/497106"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Dnup": {
   "slug": "dnup",
   "offers": [
    {
-    "store": "BoardBuster",
-    "price": 35900,
-    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/boardbuster/462850"
+    "store": "La Guarida del Troll",
+    "price": 36000,
+    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/la-guarida-del-troll/493767"
    },
    {
     "store": "Cáliz Board Games",
     "price": 36000,
-    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/caliz-board-games/469305"
+    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/caliz-board-games/496491"
    },
    {
     "store": "La Batikueva",
@@ -2132,6 +2264,11 @@
     "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/magia-nerda/467241"
    },
    {
+    "store": "BoardBuster",
+    "price": 39000,
+    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/boardbuster/495678"
+   },
+   {
     "store": "Invictvs",
     "price": 39000,
     "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/invictvs/491456"
@@ -2139,7 +2276,7 @@
    {
     "store": "El Bosque Lúdico",
     "price": 39000,
-    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/el-bosque-ludico/491836"
+    "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/el-bosque-ludico/495741"
    },
    {
     "store": "Dados en Mano",
@@ -2197,7 +2334,7 @@
     "url": "https://www.cazagangas.com.ar/juego/dnup/tienda/la-buhardilla/420068"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Don't Get Stabbed!": {
   "slug": null,
@@ -2365,9 +2502,14 @@
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/dados-en-mano/355579"
    },
    {
-    "store": "Crossover",
+    "store": "Entelequia",
+    "price": 70999,
+    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/entelequia/493639"
+   },
+   {
+    "store": "Dados y Dragones",
     "price": 71000,
-    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/crossover/402569"
+    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/dados-y-dragones/365906"
    },
    {
     "store": "Fun Games",
@@ -2380,24 +2522,19 @@
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/michi-games/329414"
    },
    {
-    "store": "Hadouken",
-    "price": 71000,
-    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/hadouken/475186"
-   },
-   {
     "store": "Aquí Hay Dragones",
     "price": 71000,
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/aqui-hay-dragones/417250"
    },
    {
-    "store": "Dados y Dragones",
+    "store": "Crossover",
     "price": 71000,
-    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/dados-y-dragones/365906"
+    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/crossover/402569"
    },
    {
-    "store": "Cofrecito",
-    "price": 71155,
-    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/cofrecito/486176"
+    "store": "Hadouken",
+    "price": 71000,
+    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/hadouken/475186"
    },
    {
     "store": "Casa Zanzi",
@@ -2405,14 +2542,14 @@
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/casa-zanzi/334041"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/la-guarida-del-troll/493773"
+   },
+   {
     "store": "Akataka",
     "price": 76800,
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/akataka/351003"
-   },
-   {
-    "store": "Estratagema",
-    "price": 78100,
-    "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/estratagema/477208"
    },
    {
     "store": "Madboard RPG",
@@ -2430,7 +2567,7 @@
     "url": "https://www.cazagangas.com.ar/juego/el-monstruo-de-colores/tienda/ludogonia/479643"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "El Señor de los Anillos: El destino de la Comunidad": {
   "slug": "the-lord-of-the-rings-fate-of-the-fellowship",
@@ -2476,7 +2613,7 @@
  "Ese juego de los sonidos": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Everdell (Muestra)": {
   "slug": null,
@@ -2512,7 +2649,7 @@
  "Experimento 626: un juego de travesuras alienígenas": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Exploding Kittens": {
   "slug": "exploding-kittens",
@@ -2785,24 +2922,14 @@
   "slug": "flip-7",
   "offers": [
    {
-    "store": "Hadouken",
-    "price": 33900,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/hadouken/482117"
-   },
-   {
     "store": "Morgana Store",
     "price": 41000,
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/morgana-store/483949"
    },
    {
-    "store": "BoardBuster",
-    "price": 42000,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/boardbuster/468467"
-   },
-   {
     "store": "Fun Games",
-    "price": 42200,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/fun-games/490338"
+    "price": 44000,
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/fun-games/497650"
    },
    {
     "store": "Jugandera",
@@ -2813,6 +2940,11 @@
     "store": "Dados y Dragones",
     "price": 45000,
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/dados-y-dragones/470813"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/caliz-board-games/497836"
    },
    {
     "store": "Tienda Lúdica",
@@ -2830,14 +2962,19 @@
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/dados-en-mano/468036"
    },
    {
-    "store": "DODA",
+    "store": "TukiGames",
     "price": 49900,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/doda/476706"
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/tuki-games/475891"
    },
    {
-    "store": "Invictvs",
+    "store": "BoardBuster",
     "price": 49900,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/invictvs/478797"
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/boardbuster/494305"
+   },
+   {
+    "store": "Elfo Oscuro",
+    "price": 49900,
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/elfo-oscuro/495815"
    },
    {
     "store": "La Mesa Rectangular",
@@ -2845,29 +2982,24 @@
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/la-mesa-rectangular/468502"
    },
    {
-    "store": "TukiGames",
+    "store": "Invictvs",
     "price": 49900,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/tuki-games/475891"
-   },
-   {
-    "store": "Adventurama",
-    "price": 49900,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/adventurama/479381"
-   },
-   {
-    "store": "Aznarel",
-    "price": 49990,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/aznarel/489867"
-   },
-   {
-    "store": "Estratagema",
-    "price": 49990,
-    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/estratagema/477251"
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/invictvs/478797"
    },
    {
     "store": "Aquí Hay Dragones",
     "price": 49990,
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/aqui-hay-dragones/469065"
+   },
+   {
+    "store": "GG Juegos",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/gg-juegos/493938"
+   },
+   {
+    "store": "Aznarel",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/aznarel/489867"
    },
    {
     "store": "Ludogonia Juegos Patagónicos",
@@ -2880,7 +3012,7 @@
     "url": "https://www.cazagangas.com.ar/juego/flip-7/tienda/geek-house/446136"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Flores Escarchadas": {
   "slug": "flores-escarchadas",
@@ -2891,6 +3023,11 @@
     "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/fun-games/491423"
    },
    {
+    "store": "Toti Juegos",
+    "price": 93941,
+    "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/toti-juegos/498286"
+   },
+   {
     "store": "Dados en Mano",
     "price": 94890,
     "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/dados-en-mano/490935"
@@ -2899,9 +3036,29 @@
     "store": "Invictvs",
     "price": 94900,
     "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/invictvs/491476"
+   },
+   {
+    "store": "Primera Ronda",
+    "price": 94900,
+    "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/primera-ronda/494645"
+   },
+   {
+    "store": "Soldado Heroico",
+    "price": 94900,
+    "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/soldado-heroico/495876"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 94900,
+    "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/la-guarida-del-troll/496694"
+   },
+   {
+    "store": "La Mesa Rectangular",
+    "price": 99900,
+    "url": "https://www.cazagangas.com.ar/juego/flores-escarchadas/tienda/la-mesa-rectangular/494291"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Garden Nation": {
   "slug": "garden-nation",
@@ -2924,7 +3081,7 @@
    {
     "store": "Dados en Mano",
     "price": 75490,
-    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/dados-en-mano/480753"
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/dados-en-mano/497550"
    },
    {
     "store": "Crossover",
@@ -2937,6 +3094,11 @@
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/invictvs/485002"
    },
    {
+    "store": "TukiGames",
+    "price": 75500,
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/tuki-games/497724"
+   },
+   {
     "store": "Soldado Heroico",
     "price": 75500,
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/soldado-heroico/485631"
@@ -2947,14 +3109,14 @@
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/caliz-board-games/478689"
    },
    {
-    "store": "Tienda Lúdica",
-    "price": 75500,
-    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/tienda-ludica/481869"
-   },
-   {
     "store": "Cofrecito",
     "price": 75525,
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/cofrecito/490663"
+   },
+   {
+    "store": "Jugandera",
+    "price": 75650,
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/jugandera/497980"
    },
    {
     "store": "Michi Games",
@@ -2967,14 +3129,29 @@
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/la-mesa-rectangular/478674"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 80000,
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/la-guarida-del-troll/493786"
+   },
+   {
     "store": "Aznarel",
     "price": 81000,
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/aznarel/490705"
    },
    {
+    "store": "Estratagema",
+    "price": 82900,
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/estratagema/494906"
+   },
+   {
     "store": "Elfo Oscuro",
     "price": 82900,
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/elfo-oscuro/479366"
+   },
+   {
+    "store": "Adventurama",
+    "price": 83990,
+    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/adventurama/495459"
    },
    {
     "store": "La Buhardilla",
@@ -2985,19 +3162,9 @@
     "store": "Acadia Juegos",
     "price": 84560,
     "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/acadia-juegos/490886"
-   },
-   {
-    "store": "Adventurama",
-    "price": 84900,
-    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/adventurama/479220"
-   },
-   {
-    "store": "Madboard RPG",
-    "price": 89090,
-    "url": "https://www.cazagangas.com.ar/juego/gaudi-2026/tienda/madboard-rpg/480683"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Got Five!": {
   "slug": null,
@@ -3007,7 +3174,7 @@
  "La Guerra del Anillo": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "H.D.P": {
   "slug": null,
@@ -3237,9 +3404,115 @@
   "date": "2026-12-01"
  },
  "HDP Dibujame": {
-  "slug": null,
-  "offers": [],
-  "date": "2026-12-01"
+  "slug": "hdp-hasta-donde-puedas-dibujame",
+  "offers": [
+   {
+    "store": "El Perro Verde",
+    "price": 44991,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/el-perro-verde/456211"
+   },
+   {
+    "store": "Bureau De Juegos",
+    "price": 44991,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/bureau-de-juegos/498437"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/la-guarida-del-troll/493791"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/tienda-ludica/487771"
+   },
+   {
+    "store": "La Colmena",
+    "price": 46990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/la-colmena/493308"
+   },
+   {
+    "store": "Jugandera",
+    "price": 49725,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/jugandera/472407"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 49980,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/dados-en-mano/454642"
+   },
+   {
+    "store": "Entelequia",
+    "price": 49989,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/entelequia/455776"
+   },
+   {
+    "store": "Elfo Oscuro",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/elfo-oscuro/454331"
+   },
+   {
+    "store": "Hadouken",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/hadouken/475071"
+   },
+   {
+    "store": "Michi Games",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/michi-games/455525"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/el-bosque-ludico/454758"
+   },
+   {
+    "store": "BoardBuster",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/boardbuster/495702"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 49990,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/aqui-hay-dragones/480537"
+   },
+   {
+    "store": "Pésima Jugada",
+    "price": 50000,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/pesima-jugada/458461"
+   },
+   {
+    "store": "Cofrecito",
+    "price": 50065,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/cofrecito/494078"
+   },
+   {
+    "store": "La Mesa Rectangular",
+    "price": 52490,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/la-mesa-rectangular/456242"
+   },
+   {
+    "store": "Akataka",
+    "price": 53500,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/akataka/454560"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 56000,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/acadia-juegos/494154"
+   },
+   {
+    "store": "Ludogonia Juegos Patagónicos",
+    "price": 59900,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/ludogonia/480268"
+   },
+   {
+    "store": "Storyboard",
+    "price": 60000,
+    "url": "https://www.cazagangas.com.ar/juego/hdp-hasta-donde-puedas-dibujame/tienda/storyboard/497126"
+   }
+  ],
+  "date": "2026-12-14"
  },
  "HEAT: Pedal to the Metal": {
   "slug": null,
@@ -3249,7 +3522,7 @@
  "Hive Pocket Ultimate": {
   "slug": null,
   "offers": [],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Hues and Cues": {
   "slug": null,
@@ -3310,19 +3583,24 @@
     "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/soldado-heroico/485640"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 55000,
+    "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/la-guarida-del-troll/493795"
+   },
+   {
     "store": "Akataka",
     "price": 58500,
     "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/akataka/351913"
    },
    {
-    "store": "Adventurama",
-    "price": 60340,
-    "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/adventurama/330386"
-   },
-   {
     "store": "Acadia Juegos",
     "price": 60480,
     "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/acadia-juegos/448910"
+   },
+   {
+    "store": "Adventurama",
+    "price": 60990,
+    "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/adventurama/495469"
    },
    {
     "store": "La Buhardilla",
@@ -3335,7 +3613,7 @@
     "url": "https://www.cazagangas.com.ar/juego/iceberg/tienda/madboard-rpg/381745"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Jinxo": {
   "slug": "jinxo",
@@ -3351,11 +3629,6 @@
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/boardbuster/473454"
    },
    {
-    "store": "Cáliz Board Games",
-    "price": 65000,
-    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/caliz-board-games/482266"
-   },
-   {
     "store": "Okami TCG",
     "price": 65000,
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/okami-tcg/464528"
@@ -3366,11 +3639,6 @@
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/fun-games/490509"
    },
    {
-    "store": "La Batikueva",
-    "price": 68935,
-    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/la-batikueva/488515"
-   },
-   {
     "store": "Invictvs",
     "price": 69000,
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/invictvs/491452"
@@ -3378,12 +3646,7 @@
    {
     "store": "La Mesa Rectangular",
     "price": 69000,
-    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/la-mesa-rectangular/450351"
-   },
-   {
-    "store": "TukiGames",
-    "price": 69000,
-    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/tuki-games/458472"
+    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/la-mesa-rectangular/494650"
    },
    {
     "store": "Michi Games",
@@ -3391,14 +3654,19 @@
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/michi-games/451414"
    },
    {
-    "store": "El Bosque Lúdico",
-    "price": 69000,
-    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/el-bosque-ludico/434974"
-   },
-   {
     "store": "Magia Nerda",
     "price": 69990,
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/magia-nerda/463677"
+   },
+   {
+    "store": "MAX LVL",
+    "price": 70000,
+    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/max-lvl/497782"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 70000,
+    "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/la-guarida-del-troll/493796"
    },
    {
     "store": "Dig Games",
@@ -3431,20 +3699,20 @@
     "url": "https://www.cazagangas.com.ar/juego/jinxo/tienda/la-buhardilla/420074"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "KiénParaKé": {
   "slug": "kienparake",
   "offers": [
    {
-    "store": "Federico P.",
-    "price": 24000,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/publicacion/QPFMRFWK"
-   },
-   {
     "store": "Primera Ronda",
     "price": 40491,
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/primera-ronda/456270"
+   },
+   {
+    "store": "Bureau De Juegos",
+    "price": 40491,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/bureau-de-juegos/498446"
    },
    {
     "store": "El Perro Verde",
@@ -3482,39 +3750,14 @@
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/entelequia/455778"
    },
    {
-    "store": "Adventurama",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/adventurama/455648"
-   },
-   {
-    "store": "Bureau De Juegos",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/bureau-de-juegos/490208"
-   },
-   {
     "store": "Crossover",
     "price": 44990,
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/crossover/455697"
    },
    {
-    "store": "Hadouken",
+    "store": "La Colmena",
     "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/hadouken/475013"
-   },
-   {
-    "store": "Michi Games",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/michi-games/455504"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/dados-y-dragones/455160"
-   },
-   {
-    "store": "Fun Games",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/fun-games/461807"
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/la-colmena/497665"
    },
    {
     "store": "El Bosque Lúdico",
@@ -3522,9 +3765,44 @@
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/el-bosque-ludico/454782"
    },
    {
+    "store": "Fun Games",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/fun-games/461807"
+   },
+   {
+    "store": "Michi Games",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/michi-games/455504"
+   },
+   {
+    "store": "Hadouken",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/hadouken/475013"
+   },
+   {
     "store": "Aquí Hay Dragones",
     "price": 44990,
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/aqui-hay-dragones/466739"
+   },
+   {
+    "store": "Adventurama",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/adventurama/455648"
+   },
+   {
+    "store": "Dados y Dragones",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/dados-y-dragones/455160"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/la-guarida-del-troll/493797"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 46900,
+    "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/casa-zanzi/495852"
    },
    {
     "store": "Melee Juegos",
@@ -3552,7 +3830,7 @@
     "url": "https://www.cazagangas.com.ar/juego/kienparake/tienda/acadia-juegos/456919"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "King of Tokio - Duel": {
   "slug": "king-of-tokyo-duel",
@@ -3716,9 +3994,14 @@
     "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/aqui-hay-dragones/479042"
    },
    {
-    "store": "Hadouken",
+    "store": "Soldado Heroico",
     "price": 109000,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/hadouken/474935"
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/soldado-heroico/485647"
+   },
+   {
+    "store": "TukiGames",
+    "price": 109000,
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/tuki-games/497725"
    },
    {
     "store": "Cáliz Board Games",
@@ -3726,14 +4009,9 @@
     "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/caliz-board-games/483679"
    },
    {
-    "store": "El Bosque Lúdico",
+    "store": "Hadouken",
     "price": 109000,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/el-bosque-ludico/472755"
-   },
-   {
-    "store": "Soldado Heroico",
-    "price": 109000,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/soldado-heroico/485647"
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/hadouken/474935"
    },
    {
     "store": "La Batikueva",
@@ -3751,9 +4029,14 @@
     "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/michi-games/404365"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 110000,
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/la-guarida-del-troll/493804"
+   },
+   {
     "store": "Casa Zanzi",
     "price": 110700,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/casa-zanzi/486239"
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/casa-zanzi/498027"
    },
    {
     "store": "Dados en Mano",
@@ -3766,22 +4049,22 @@
     "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/entelequia/418429"
    },
    {
-    "store": "La Buhardilla",
-    "price": 128620,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/la-buhardilla/462318"
-   },
-   {
     "store": "Madboard RPG",
     "price": 128620,
     "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/madboard-rpg/407299"
    },
    {
+    "store": "La Buhardilla",
+    "price": 128620,
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/la-buhardilla/462318"
+   },
+   {
     "store": "Adventurama",
-    "price": 129500,
-    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/adventurama/330395"
+    "price": 129900,
+    "url": "https://www.cazagangas.com.ar/juego/la-isla-de-los-gatos/tienda/adventurama/495474"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "La Escalera Encantada": {
   "slug": "la-escalera-encantada",
@@ -3799,7 +4082,7 @@
    {
     "store": "Entelequia",
     "price": 64499,
-    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/entelequia/406757"
+    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/entelequia/498138"
    },
    {
     "store": "Invictvs",
@@ -3827,19 +4110,14 @@
     "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/michi-games/454419"
    },
    {
-    "store": "Tienda Lúdica",
-    "price": 64500,
-    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/tienda-ludica/487872"
-   },
-   {
     "store": "Hadouken",
     "price": 64500,
     "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/hadouken/475145"
    },
    {
-    "store": "Cofrecito",
-    "price": 64505,
-    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/cofrecito/491563"
+    "store": "Tienda Lúdica",
+    "price": 64500,
+    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/tienda-ludica/487872"
    },
    {
     "store": "La Batikueva",
@@ -3857,9 +4135,19 @@
     "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/caliz-board-games/398554"
    },
    {
+    "store": "Casa Zanzi",
+    "price": 65500,
+    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/casa-zanzi/497283"
+   },
+   {
     "store": "Akataka",
     "price": 69800,
     "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/akataka/492372"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 69900,
+    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/la-guarida-del-troll/496696"
    },
    {
     "store": "Elfo Oscuro",
@@ -3878,8 +4166,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 72530,
-    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/adventurama/469837"
+    "price": 72990,
+    "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/adventurama/494973"
    },
    {
     "store": "Madboard RPG",
@@ -3892,20 +4180,30 @@
     "url": "https://www.cazagangas.com.ar/juego/la-escalera-encantada/tienda/la-buhardilla/381310"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Las Mansiones de la Locura 2ª Edición": {
   "slug": "las-mansiones-de-la-locura-segunda-edicion",
   "offers": [
    {
-    "store": "Andres M.",
-    "price": 340000,
-    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/publicacion/UFMQRVT7"
+    "store": "Jennifer M.",
+    "price": 335000,
+    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/publicacion/X77FTA3Y"
+   },
+   {
+    "store": "Emiliano P.",
+    "price": 347000,
+    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/publicacion/FNPAWT46"
    },
    {
     "store": "Dados en Mano",
     "price": 349000,
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/dados-en-mano/490925"
+   },
+   {
+    "store": "DODA",
+    "price": 349000,
+    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/doda/498316"
    },
    {
     "store": "Hadouken",
@@ -3916,6 +4214,11 @@
     "store": "El Bosque Lúdico",
     "price": 349000,
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/el-bosque-ludico/491840"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 350000,
+    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/la-guarida-del-troll/493805"
    },
    {
     "store": "BoardBuster",
@@ -3933,6 +4236,11 @@
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/la-mesa-rectangular/473330"
    },
    {
+    "store": "Dados y Dragones",
+    "price": 380000,
+    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/dados-y-dragones/496664"
+   },
+   {
     "store": "Michi Games",
     "price": 384499,
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/michi-games/411011"
@@ -3941,16 +4249,6 @@
     "store": "Cáliz Board Games",
     "price": 385000,
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/caliz-board-games/407744"
-   },
-   {
-    "store": "DODA",
-    "price": 406000,
-    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/doda/491414"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 430000,
-    "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/dados-y-dragones/491186"
    },
    {
     "store": "Madboard RPG",
@@ -3963,7 +4261,7 @@
     "url": "https://www.cazagangas.com.ar/juego/las-mansiones-de-la-locura-segunda-edicion/tienda/la-buhardilla/420023"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Llamagedón": {
   "slug": "llamagedon",
@@ -3974,14 +4272,9 @@
   "slug": "magic-maze",
   "offers": [
    {
-    "store": "Invictvs",
-    "price": 85425,
-    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/invictvs/475941"
-   },
-   {
-    "store": "Jugandera",
-    "price": 87040,
-    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/jugandera/471934"
+    "store": "La Guarida del Troll",
+    "price": 88900,
+    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/la-guarida-del-troll/496698"
    },
    {
     "store": "Toti Juegos",
@@ -4029,19 +4322,19 @@
     "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/doda/478900"
    },
    {
+    "store": "Crossover",
+    "price": 102990,
+    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/crossover/496308"
+   },
+   {
     "store": "Michi Games",
     "price": 103000,
     "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/michi-games/323521"
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 108690,
-    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/aqui-hay-dragones/482928"
-   },
-   {
-    "store": "Crossover",
-    "price": 109990,
-    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/crossover/492637"
+    "price": 108602,
+    "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/aqui-hay-dragones/497615"
    },
    {
     "store": "Acadia Juegos",
@@ -4049,25 +4342,20 @@
     "url": "https://www.cazagangas.com.ar/juego/magic-maze/tienda/acadia-juegos/378094"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Magical Athlete": {
   "slug": "magical-athlete-2025",
   "offers": [
    {
-    "store": "Toti Juegos",
-    "price": 76410,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/toti-juegos/493129"
+    "store": "Bureau De Juegos",
+    "price": 76491,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/bureau-de-juegos/498452"
    },
    {
-    "store": "Magia Nerda",
-    "price": 76490,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/magia-nerda/476516"
-   },
-   {
-    "store": "La Colmena",
-    "price": 80500,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/la-colmena/479595"
+    "store": "Cáliz Board Games",
+    "price": 77000,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/caliz-board-games/494306"
    },
    {
     "store": "Aznarel",
@@ -4080,19 +4368,14 @@
     "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/jugandera/479016"
    },
    {
-    "store": "Elfo Oscuro",
-    "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/elfo-oscuro/469349"
+    "store": "Hadouken",
+    "price": 84900,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/hadouken/498163"
    },
    {
-    "store": "Aquí Hay Dragones",
-    "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/aqui-hay-dragones/493236"
-   },
-   {
-    "store": "BoardBuster",
-    "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/boardbuster/476529"
+    "store": "Dados en Mano",
+    "price": 84980,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/dados-en-mano/497950"
    },
    {
     "store": "Dados y Dragones",
@@ -4100,9 +4383,29 @@
     "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/dados-y-dragones/483454"
    },
    {
+    "store": "DODA",
+    "price": 84990,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/doda/497052"
+   },
+   {
+    "store": "Magia Nerda",
+    "price": 84990,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/magia-nerda/496555"
+   },
+   {
     "store": "Primera Ronda",
     "price": 84990,
     "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/primera-ronda/493224"
+   },
+   {
+    "store": "Crossover",
+    "price": 84990,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/crossover/498077"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 84990,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/el-bosque-ludico/495864"
    },
    {
     "store": "Fun Games",
@@ -4110,39 +4413,19 @@
     "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/fun-games/480837"
    },
    {
-    "store": "El Perro Verde",
+    "store": "Michi Games",
     "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/el-perro-verde/480391"
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/michi-games/494629"
    },
    {
-    "store": "Bureau De Juegos",
-    "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/bureau-de-juegos/490214"
-   },
-   {
-    "store": "La Mesa Rectangular",
-    "price": 84990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/la-mesa-rectangular/491729"
-   },
-   {
-    "store": "La Batikueva",
-    "price": 85000,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/la-batikueva/488591"
-   },
-   {
-    "store": "Tienda Lúdica",
-    "price": 85000,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/tienda-ludica/487426"
-   },
-   {
-    "store": "La Buhardilla",
-    "price": 89990,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/la-buhardilla/484754"
+    "store": "La Guarida del Troll",
+    "price": 86000,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/la-guarida-del-troll/493808"
    },
    {
     "store": "Madboard RPG",
     "price": 90000,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/madboard-rpg/492460"
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/madboard-rpg/496562"
    },
    {
     "store": "Akataka",
@@ -4155,25 +4438,30 @@
     "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/estratagema/492748"
    },
    {
-    "store": "Ludogonia Juegos Patagónicos",
-    "price": 102900,
-    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/ludogonia/479692"
+    "store": "El Abismo de Helm",
+    "price": 93500,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/el-abismo-de-helm/496409"
+   },
+   {
+    "store": "Storyboard",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/magical-athlete-2025/tienda/storyboard/497145"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Mal Trago": {
   "slug": "mal-trago",
   "offers": [
    {
-    "store": "Jugandera",
-    "price": 31620,
-    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/jugandera/471944"
-   },
-   {
     "store": "MAX LVL",
     "price": 35000,
     "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/max-lvl/223732"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 35000,
+    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/la-guarida-del-troll/493809"
    },
    {
     "store": "El Perro Verde",
@@ -4181,14 +4469,14 @@
     "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/el-perro-verde/323788"
    },
    {
-    "store": "Entelequia",
-    "price": 38999,
-    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/entelequia/383497"
-   },
-   {
     "store": "Michi Games",
     "price": 40000,
     "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/michi-games/479494"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 40000,
+    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/caliz-board-games/498758"
    },
    {
     "store": "Acadia Juegos",
@@ -4227,11 +4515,11 @@
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 44690,
-    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/aqui-hay-dragones/481814"
+    "price": 44696,
+    "url": "https://www.cazagangas.com.ar/juego/mal-trago/tienda/aqui-hay-dragones/497616"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Odin": {
   "slug": "odin",
@@ -4475,24 +4763,19 @@
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/el-punto-de-victoria/482292"
    },
    {
-    "store": "Cáliz Board Games",
-    "price": 40000,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/caliz-board-games/469072"
-   },
-   {
-    "store": "El Perro Verde",
-    "price": 40491,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/el-perro-verde/470883"
-   },
-   {
     "store": "Toti Juegos",
     "price": 40491,
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/toti-juegos/491670"
    },
    {
-    "store": "TukiGames",
-    "price": 42740,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/tuki-games/473600"
+    "store": "Bureau De Juegos",
+    "price": 40491,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/bureau-de-juegos/498463"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 42000,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/caliz-board-games/496207"
    },
    {
     "store": "Jugandera",
@@ -4505,14 +4788,14 @@
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/la-batikueva/488669"
    },
    {
-    "store": "Bureau De Juegos",
-    "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/bureau-de-juegos/490226"
+    "store": "Dados en Mano",
+    "price": 44980,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/dados-en-mano/494094"
    },
    {
-    "store": "Michi Games",
+    "store": "Elfo Oscuro",
     "price": 44990,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/michi-games/468928"
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/elfo-oscuro/494897"
    },
    {
     "store": "Fun Games",
@@ -4520,14 +4803,29 @@
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/fun-games/479260"
    },
    {
+    "store": "La Colmena",
+    "price": 44990,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/la-colmena/496909"
+   },
+   {
     "store": "Tienda Lúdica",
     "price": 45000,
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/tienda-ludica/487429"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/la-guarida-del-troll/493813"
+   },
+   {
     "store": "Cofrecito",
     "price": 45030,
-    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/cofrecito/484074"
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/cofrecito/494083"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 46800,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/casa-zanzi/495920"
    },
    {
     "store": "Akataka",
@@ -4535,12 +4833,27 @@
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/akataka/473914"
    },
    {
+    "store": "Adventurama",
+    "price": 48990,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/adventurama/494784"
+   },
+   {
+    "store": "El Abismo de Helm",
+    "price": 49500,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/el-abismo-de-helm/496410"
+   },
+   {
     "store": "Estratagema",
     "price": 49990,
     "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/estratagema/477352"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 50400,
+    "url": "https://www.cazagangas.com.ar/juego/oveja-oveja/tienda/acadia-juegos/494445"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Patchwork": {
   "slug": "patchwork",
@@ -4549,11 +4862,6 @@
     "store": "Fun Games",
     "price": 88900,
     "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/fun-games/490754"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 89000,
-    "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/dados-y-dragones/484490"
    },
    {
     "store": "Geek House",
@@ -4579,6 +4887,11 @@
     "store": "Invictvs",
     "price": 107685,
     "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/invictvs/476499"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 110000,
+    "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/la-guarida-del-troll/493814"
    },
    {
     "store": "Michi Games",
@@ -4627,8 +4940,8 @@
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 125890,
-    "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/aqui-hay-dragones/482939"
+    "price": 125840,
+    "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/aqui-hay-dragones/497618"
    },
    {
     "store": "Ludogonia Juegos Patagónicos",
@@ -4639,14 +4952,9 @@
     "store": "La Batikueva",
     "price": 130985,
     "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/la-batikueva/488689"
-   },
-   {
-    "store": "DODA",
-    "price": 131000,
-    "url": "https://www.cazagangas.com.ar/juego/patchwork/tienda/doda/478929"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Pistas Cruzadas": {
   "slug": "pistas-cruzadas",
@@ -4667,9 +4975,14 @@
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/el-perro-verde/456422"
    },
    {
-    "store": "GG Juegos",
-    "price": 33000,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/gg-juegos/483980"
+    "store": "Bureau De Juegos",
+    "price": 31491,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/bureau-de-juegos/498465"
+   },
+   {
+    "store": "TukiGames",
+    "price": 33200,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/tuki-games/497505"
    },
    {
     "store": "Jugandera",
@@ -4687,34 +5000,14 @@
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/dados-en-mano/454637"
    },
    {
-    "store": "Entelequia",
-    "price": 34989,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/entelequia/482042"
+    "store": "La Colmena",
+    "price": 34990,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/la-colmena/496911"
    },
    {
     "store": "Aquí Hay Dragones",
     "price": 34990,
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/aqui-hay-dragones/491806"
-   },
-   {
-    "store": "Bureau De Juegos",
-    "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/bureau-de-juegos/490228"
-   },
-   {
-    "store": "Crossover",
-    "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/crossover/482823"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/dados-y-dragones/479464"
-   },
-   {
-    "store": "El Bosque Lúdico",
-    "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/el-bosque-ludico/454769"
    },
    {
     "store": "Elfo Oscuro",
@@ -4732,19 +5025,9 @@
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/hadouken/475138"
    },
    {
-    "store": "Michi Games",
+    "store": "El Bosque Lúdico",
     "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/michi-games/455536"
-   },
-   {
-    "store": "Fun Games",
-    "price": 34990,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/fun-games/461814"
-   },
-   {
-    "store": "Pésima Jugada",
-    "price": 35000,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/pesima-jugada/471706"
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/el-bosque-ludico/454769"
    },
    {
     "store": "Tienda Lúdica",
@@ -4762,14 +5045,19 @@
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/cofrecito/479856"
    },
    {
-    "store": "Adventurama",
-    "price": 37450,
-    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/adventurama/455658"
+    "store": "La Guarida del Troll",
+    "price": 36000,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/la-guarida-del-troll/493815"
    },
    {
     "store": "Akataka",
     "price": 37500,
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/akataka/454590"
+   },
+   {
+    "store": "Adventurama",
+    "price": 37990,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/adventurama/494787"
    },
    {
     "store": "El Abismo de Helm",
@@ -4785,9 +5073,14 @@
     "store": "Ludogonia Juegos Patagónicos",
     "price": 38900,
     "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/ludogonia/458239"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 39200,
+    "url": "https://www.cazagangas.com.ar/juego/pistas-cruzadas/tienda/acadia-juegos/494446"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Polilla Tramposa": {
   "slug": "polilla-tramposa",
@@ -4813,11 +5106,6 @@
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/leonardo-hobbies/458773"
    },
    {
-    "store": "Cáliz Board Games",
-    "price": 34000,
-    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/caliz-board-games/352995"
-   },
-   {
     "store": "Dig Games",
     "price": 34935,
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/dig-games/471223"
@@ -4833,9 +5121,14 @@
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/entelequia/465648"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "La Guarida del Troll",
     "price": 35000,
-    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/aqui-hay-dragones/484701"
+    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/la-guarida-del-troll/493816"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 35000,
+    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/el-bosque-ludico/332279"
    },
    {
     "store": "Fun Games",
@@ -4858,29 +5151,14 @@
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/hadouken/475222"
    },
    {
-    "store": "El Bosque Lúdico",
-    "price": 35000,
-    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/el-bosque-ludico/332279"
-   },
-   {
     "store": "Pésima Jugada",
     "price": 35000,
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/pesima-jugada/333006"
    },
    {
-    "store": "La Mesa Rectangular",
-    "price": 35000,
-    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/la-mesa-rectangular/409264"
-   },
-   {
     "store": "Invictvs",
     "price": 35000,
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/invictvs/486493"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 35000,
-    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/dados-y-dragones/489222"
    },
    {
     "store": "La Batikueva",
@@ -4918,6 +5196,11 @@
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/acadia-juegos/448920"
    },
    {
+    "store": "Adventurama",
+    "price": 39990,
+    "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/adventurama/494987"
+   },
+   {
     "store": "Aznarel",
     "price": 40000,
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/aznarel/490707"
@@ -4938,7 +5221,7 @@
     "url": "https://www.cazagangas.com.ar/juego/polilla-tramposa/tienda/geek-house/420345"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Power Hungry Pets": {
   "slug": "power-hungry-pets",
@@ -4954,11 +5237,6 @@
     "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/hadouken/474960"
    },
    {
-    "store": "Entelequia",
-    "price": 37999,
-    "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/entelequia/475452"
-   },
-   {
     "store": "La Mesa Rectangular",
     "price": 39000,
     "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/la-mesa-rectangular/356908"
@@ -4967,6 +5245,11 @@
     "store": "La Batikueva",
     "price": 40970,
     "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/la-batikueva/488713"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 41200,
+    "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/dados-en-mano/495783"
    },
    {
     "store": "Cofrecito",
@@ -5014,6 +5297,11 @@
     "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/acadia-juegos/339585"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/la-guarida-del-troll/493817"
+   },
+   {
     "store": "DODA",
     "price": 45200,
     "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/doda/478913"
@@ -5030,11 +5318,11 @@
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 48890,
-    "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/aqui-hay-dragones/481828"
+    "price": 48828,
+    "url": "https://www.cazagangas.com.ar/juego/power-hungry-pets/tienda/aqui-hay-dragones/497619"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Pradera": {
   "slug": "pradera",
@@ -5048,6 +5336,11 @@
     "store": "Invictvs",
     "price": 119000,
     "url": "https://www.cazagangas.com.ar/juego/pradera/tienda/invictvs/373762"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 120000,
+    "url": "https://www.cazagangas.com.ar/juego/pradera/tienda/la-guarida-del-troll/493818"
    },
    {
     "store": "El Perro Verde",
@@ -5100,25 +5393,25 @@
     "url": "https://www.cazagangas.com.ar/juego/pradera/tienda/monte-meeple/479565"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Quoridor Pac-man": {
   "slug": "quoridor-pac-man",
   "offers": [
-   {
-    "store": "Toti Juegos",
-    "price": 93965,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/toti-juegos/491673"
-   },
    {
     "store": "Fun Games",
     "price": 98890,
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/fun-games/490757"
    },
    {
-    "store": "Entelequia",
-    "price": 99900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/entelequia/456056"
+    "store": "TukiGames",
+    "price": 98900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/tuki-games/494436"
+   },
+   {
+    "store": "Toti Juegos",
+    "price": 98910,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/toti-juegos/493519"
    },
    {
     "store": "Cáliz Board Games",
@@ -5136,44 +5429,9 @@
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/jugandera/483375"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "Dados en Mano",
     "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/aqui-hay-dragones/480486"
-   },
-   {
-    "store": "TukiGames",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/tuki-games/456891"
-   },
-   {
-    "store": "Adventurama",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/adventurama/456922"
-   },
-   {
-    "store": "Casa Zanzi",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/casa-zanzi/491332"
-   },
-   {
-    "store": "Crossover",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/crossover/492660"
-   },
-   {
-    "store": "El Perro Verde",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/el-perro-verde/492079"
-   },
-   {
-    "store": "Maldón",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/maldon/493181"
-   },
-   {
-    "store": "Michi Games",
-    "price": 109900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/michi-games/462559"
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/dados-en-mano/496401"
    },
    {
     "store": "El Bosque Lúdico",
@@ -5181,9 +5439,49 @@
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/el-bosque-ludico/483963"
    },
    {
+    "store": "Michi Games",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/michi-games/462559"
+   },
+   {
+    "store": "Maldón",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/maldon/493181"
+   },
+   {
+    "store": "El Perro Verde",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/el-perro-verde/492079"
+   },
+   {
+    "store": "Crossover",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/crossover/492660"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/casa-zanzi/491332"
+   },
+   {
+    "store": "Adventurama",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/adventurama/456922"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 109900,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/aqui-hay-dragones/480486"
+   },
+   {
     "store": "La Batikueva",
     "price": 109905,
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/la-batikueva/488726"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 110000,
+    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/la-guarida-del-troll/493819"
    },
    {
     "store": "La Mesa Rectangular",
@@ -5196,17 +5494,12 @@
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/akataka/460478"
    },
    {
-    "store": "Estratagema",
-    "price": 121900,
-    "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/estratagema/478788"
-   },
-   {
     "store": "Ludogonia Juegos Patagónicos",
     "price": 129900,
     "url": "https://www.cazagangas.com.ar/juego/quoridor-pac-man/tienda/ludogonia/480708"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas": {
   "slug": null,
@@ -5267,11 +5560,6 @@
   "slug": "sagrada",
   "offers": [
    {
-    "store": "Nicolas M.",
-    "price": 85000,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/publicacion/KXJN2PFK"
-   },
-   {
     "store": "Fun Games",
     "price": 96470,
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/fun-games/481060"
@@ -5280,6 +5568,11 @@
     "store": "La Batikueva",
     "price": 96475,
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/la-batikueva/488769"
+   },
+   {
+    "store": "Entelequia",
+    "price": 96499,
+    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/entelequia/498146"
    },
    {
     "store": "Dados y Dragones",
@@ -5295,16 +5588,6 @@
     "store": "Soldado Heroico",
     "price": 96500,
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/soldado-heroico/485694"
-   },
-   {
-    "store": "Cáliz Board Games",
-    "price": 96500,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/caliz-board-games/466325"
-   },
-   {
-    "store": "Michi Games",
-    "price": 96500,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/michi-games/462563"
    },
    {
     "store": "Cofrecito",
@@ -5327,9 +5610,9 @@
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/dados-en-mano/483725"
    },
    {
-    "store": "Hadouken",
+    "store": "El Bosque Lúdico",
     "price": 97000,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/hadouken/493001"
+    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/el-bosque-ludico/498110"
    },
    {
     "store": "Pésima Jugada",
@@ -5342,11 +5625,6 @@
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/tienda-ludica/487989"
    },
    {
-    "store": "Aquí Hay Dragones",
-    "price": 97000,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/aqui-hay-dragones/493355"
-   },
-   {
     "store": "Casa Zanzi",
     "price": 98500,
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/casa-zanzi/491969"
@@ -5357,9 +5635,14 @@
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/melee-juegos/463183"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 100000,
+    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/la-guarida-del-troll/493831"
+   },
+   {
     "store": "Adventurama",
-    "price": 103040,
-    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/adventurama/483941"
+    "price": 103900,
+    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/adventurama/494989"
    },
    {
     "store": "El Abismo de Helm",
@@ -5375,6 +5658,11 @@
     "store": "Estratagema",
     "price": 106700,
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/estratagema/477391"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 109000,
+    "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/acadia-juegos/498181"
    },
    {
     "store": "La Mesa Rectangular",
@@ -5397,7 +5685,7 @@
     "url": "https://www.cazagangas.com.ar/juego/sagrada/tienda/ludogonia/480287"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Salem": {
   "slug": null,
@@ -5564,24 +5852,9 @@
     "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/fun-games/483084"
    },
    {
-    "store": "Dig Games",
-    "price": 43265,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/dig-games/471246"
-   },
-   {
-    "store": "La Batikueva",
-    "price": 43520,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/la-batikueva/332071"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/dados-y-dragones/467254"
-   },
-   {
-    "store": "Melee Juegos",
-    "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/melee-juegos/393137"
+    "store": "Michi Games",
+    "price": 43490,
+    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/michi-games/493416"
    },
    {
     "store": "Soldado Heroico",
@@ -5589,17 +5862,12 @@
     "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/soldado-heroico/485697"
    },
    {
-    "store": "Acadia Juegos",
-    "price": 48800,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/acadia-juegos/456104"
-   },
-   {
-    "store": "Estratagema",
-    "price": 50025,
-    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/estratagema/477408"
+    "store": "La Guarida del Troll",
+    "price": 51000,
+    "url": "https://www.cazagangas.com.ar/juego/skull-king/tienda/la-guarida-del-troll/493834"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Splendor Duel": {
   "slug": "splendor-duel",
@@ -5631,9 +5899,19 @@
     "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/okami-tcg/464531"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 70000,
+    "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/la-guarida-del-troll/493837"
+   },
+   {
     "store": "La Batikueva",
     "price": 74885,
     "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/la-batikueva/488813"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 74990,
+    "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/dados-en-mano/496578"
    },
    {
     "store": "Invictvs",
@@ -5644,9 +5922,14 @@
     "store": "El Bosque Lúdico",
     "price": 75000,
     "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/el-bosque-ludico/491841"
+   },
+   {
+    "store": "Soldado Heroico",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/spooky-tower/tienda/soldado-heroico/495776"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Sunrise Sunset": {
   "slug": "sunrise-sunset",
@@ -5773,9 +6056,9 @@
   "slug": "survive-the-island",
   "offers": [
    {
-    "store": "BoardBuster",
-    "price": 85500,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/boardbuster/491557"
+    "store": "Facundo L.",
+    "price": 82000,
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/publicacion/4G3QM6YP"
    },
    {
     "store": "Magia Nerda",
@@ -5803,14 +6086,14 @@
     "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/monte-meeple/479567"
    },
    {
-    "store": "Hadouken",
-    "price": 99900,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/hadouken/474996"
+    "store": "La Guarida del Troll",
+    "price": 101200,
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/la-guarida-del-troll/496700"
    },
    {
-    "store": "Dados en Mano",
-    "price": 103450,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/dados-en-mano/466988"
+    "store": "Hadouken",
+    "price": 102900,
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/hadouken/497975"
    },
    {
     "store": "El Perro Verde",
@@ -5820,17 +6103,27 @@
    {
     "store": "Cáliz Board Games",
     "price": 105000,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/caliz-board-games/353005"
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/caliz-board-games/498295"
    },
    {
     "store": "DODA",
     "price": 105300,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/doda/482009"
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/doda/496531"
+   },
+   {
+    "store": "Michi Games",
+    "price": 105500,
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/michi-games/495366"
    },
    {
     "store": "Entelequia",
     "price": 105999,
     "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/entelequia/392481"
+   },
+   {
+    "store": "BoardBuster",
+    "price": 106062,
+    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/boardbuster/495665"
    },
    {
     "store": "La Batikueva",
@@ -5861,22 +6154,17 @@
     "store": "Adventurama",
     "price": 116280,
     "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/adventurama/483942"
-   },
-   {
-    "store": "Aznarel",
-    "price": 120000,
-    "url": "https://www.cazagangas.com.ar/juego/survive-the-island/tienda/aznarel/489517"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Sushi Express": {
   "slug": "sushi-express",
   "offers": [
    {
     "store": "Toti Juegos",
-    "price": 42323,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/toti-juegos/491677"
+    "price": 44550,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/toti-juegos/493521"
    },
    {
     "store": "Jugandera",
@@ -5899,19 +6187,19 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/la-batikueva/488834"
    },
    {
-    "store": "Dados en Mano",
+    "store": "El Perro Verde",
     "price": 49500,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/dados-en-mano/456729"
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/el-perro-verde/456971"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 49500,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/la-guarida-del-troll/493840"
    },
    {
     "store": "El Bosque Lúdico",
     "price": 49500,
     "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/el-bosque-ludico/483967"
-   },
-   {
-    "store": "GG Juegos",
-    "price": 49500,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/gg-juegos/479588"
    },
    {
     "store": "Michi Games",
@@ -5934,9 +6222,9 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/hadouken/474909"
    },
    {
-    "store": "El Perro Verde",
+    "store": "Aquí Hay Dragones",
     "price": 49500,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/el-perro-verde/456971"
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/aqui-hay-dragones/482952"
    },
    {
     "store": "Crossover",
@@ -5951,7 +6239,7 @@
    {
     "store": "Adventurama",
     "price": 49500,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/adventurama/486155"
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/adventurama/498007"
    },
    {
     "store": "TukiGames",
@@ -5969,19 +6257,9 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/entelequia/456058"
    },
    {
-    "store": "Aquí Hay Dragones",
+    "store": "Dados en Mano",
     "price": 49500,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/aqui-hay-dragones/482952"
-   },
-   {
-    "store": "Cofrecito",
-    "price": 49590,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/cofrecito/491276"
-   },
-   {
-    "store": "La Mesa Rectangular",
-    "price": 51990,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/la-mesa-rectangular/456632"
+    "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/dados-en-mano/456729"
    },
    {
     "store": "Akataka",
@@ -5994,7 +6272,7 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-express/tienda/ludogonia/480702"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Sushi Go!": {
   "slug": "sushi-go-",
@@ -6126,9 +6404,29 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/dados-en-mano/468720"
    },
    {
+    "store": "Entelequia",
+    "price": 55999,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/entelequia/498149"
+   },
+   {
+    "store": "Soldado Heroico",
+    "price": 56000,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/soldado-heroico/485704"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 56000,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/el-bosque-ludico/498112"
+   },
+   {
     "store": "Pésima Jugada",
     "price": 56000,
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/pesima-jugada/462126"
+   },
+   {
+    "store": "Michi Games",
+    "price": 56000,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/michi-games/415763"
    },
    {
     "store": "Tienda Lúdica",
@@ -6139,36 +6437,6 @@
     "store": "Hadouken",
     "price": 56000,
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/hadouken/475177"
-   },
-   {
-    "store": "Aquí Hay Dragones",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/aqui-hay-dragones/479052"
-   },
-   {
-    "store": "TukiGames",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/tuki-games/461613"
-   },
-   {
-    "store": "Michi Games",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/michi-games/415763"
-   },
-   {
-    "store": "Soldado Heroico",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/soldado-heroico/485704"
-   },
-   {
-    "store": "Invictvs",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/invictvs/413767"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 56000,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/dados-y-dragones/473576"
    },
    {
     "store": "Dig Games",
@@ -6191,14 +6459,14 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/casa-zanzi/479362"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 57250,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/la-guarida-del-troll/496701"
+   },
+   {
     "store": "Melee Juegos",
     "price": 58000,
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/melee-juegos/393146"
-   },
-   {
-    "store": "La Mesa Rectangular",
-    "price": 59900,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/la-mesa-rectangular/491354"
    },
    {
     "store": "Akataka",
@@ -6211,9 +6479,9 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/cofrecito/486189"
    },
    {
-    "store": "El Abismo de Helm",
+    "store": "Estratagema",
     "price": 61600,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/el-abismo-de-helm/485184"
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/estratagema/493484"
    },
    {
     "store": "Elfo Oscuro",
@@ -6221,9 +6489,14 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/elfo-oscuro/351484"
    },
    {
+    "store": "El Abismo de Helm",
+    "price": 61600,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/el-abismo-de-helm/485184"
+   },
+   {
     "store": "Adventurama",
-    "price": 62900,
-    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/adventurama/479224"
+    "price": 62990,
+    "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/adventurama/494993"
    },
    {
     "store": "Aznarel",
@@ -6246,7 +6519,7 @@
     "url": "https://www.cazagangas.com.ar/juego/sushi-go-party-/tienda/ludogonia/435537"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Taco, atrás, cabra, queso, pizza": {
   "slug": "taco-atras-cabra-queso-pizza",
@@ -6655,9 +6928,14 @@
     "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/la-batikueva/488844"
    },
    {
-    "store": "Entelequia",
+    "store": "El Perro Verde",
     "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/entelequia/489374"
+    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/el-perro-verde/471530"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/la-guarida-del-troll/493846"
    },
    {
     "store": "El Bosque Lúdico",
@@ -6685,9 +6963,9 @@
     "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/maldon/493188"
    },
    {
-    "store": "El Perro Verde",
+    "store": "DODA",
     "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/el-perro-verde/471530"
+    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/doda/475969"
    },
    {
     "store": "Aquí Hay Dragones",
@@ -6705,9 +6983,9 @@
     "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/tuki-games/483664"
    },
    {
-    "store": "DODA",
+    "store": "Entelequia",
     "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/doda/475969"
+    "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/entelequia/489374"
    },
    {
     "store": "Cofrecito",
@@ -6735,7 +7013,7 @@
     "url": "https://www.cazagangas.com.ar/juego/taco-vs-burrito/tienda/ludogonia/480710"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Taco, gato, cabra, queso, pizza": {
   "slug": "taco-gato-cabra-queso-pizza",
@@ -7129,19 +7407,14 @@
   "slug": "the-gang",
   "offers": [
    {
-    "store": "Fun Games",
-    "price": 32950,
-    "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/fun-games/481059"
-   },
-   {
     "store": "Jugandera",
     "price": 32980,
     "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/jugandera/471995"
    },
    {
-    "store": "Elfo Oscuro",
-    "price": 36300,
-    "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/elfo-oscuro/463061"
+    "store": "La Guarida del Troll",
+    "price": 36500,
+    "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/la-guarida-del-troll/496702"
    },
    {
     "store": "Acadia Juegos",
@@ -7149,17 +7422,12 @@
     "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/acadia-juegos/463248"
    },
    {
-    "store": "La Mesa Rectangular",
-    "price": 37500,
-    "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/la-mesa-rectangular/492701"
-   },
-   {
     "store": "Estratagema",
     "price": 37950,
     "url": "https://www.cazagangas.com.ar/juego/the-gang/tienda/estratagema/477435"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "The Hanging Gardens": {
   "slug": "the-hanging-gardens",
@@ -7266,24 +7534,19 @@
   "slug": "the-mind",
   "offers": [
    {
-    "store": "Toti Juegos",
-    "price": 38475,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/toti-juegos/491679"
-   },
-   {
     "store": "Fun Games",
     "price": 40490,
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/fun-games/490776"
    },
    {
-    "store": "Cáliz Board Games",
-    "price": 43000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/caliz-board-games/333065"
+    "store": "Toti Juegos",
+    "price": 40500,
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/toti-juegos/493523"
    },
    {
-    "store": "Jugandera",
-    "price": 44710,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/jugandera/483380"
+    "store": "Cáliz Board Games",
+    "price": 43000,
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/caliz-board-games/496391"
    },
    {
     "store": "La Batikueva",
@@ -7291,9 +7554,19 @@
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/la-batikueva/488863"
    },
    {
-    "store": "Crossover",
+    "store": "Hadouken",
     "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/crossover/489713"
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/hadouken/475164"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/la-guarida-del-troll/493854"
+   },
+   {
+    "store": "GG Juegos",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/gg-juegos/486700"
    },
    {
     "store": "Michi Games",
@@ -7316,19 +7589,19 @@
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/maldon/493191"
    },
    {
-    "store": "Hadouken",
+    "store": "Dados en Mano",
     "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/hadouken/475164"
-   },
-   {
-    "store": "GG Juegos",
-    "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/gg-juegos/486700"
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/dados-en-mano/355678"
    },
    {
     "store": "El Perro Verde",
     "price": 45000,
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/el-perro-verde/322489"
+   },
+   {
+    "store": "Crossover",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/crossover/489713"
    },
    {
     "store": "Casa Zanzi",
@@ -7351,24 +7624,9 @@
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/pesima-jugada/324142"
    },
    {
-    "store": "Dados en Mano",
-    "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/dados-en-mano/355678"
-   },
-   {
     "store": "Entelequia",
     "price": 45000,
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/entelequia/467315"
-   },
-   {
-    "store": "Dados y Dragones",
-    "price": 45000,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/dados-y-dragones/336231"
-   },
-   {
-    "store": "Cofrecito",
-    "price": 45125,
-    "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/cofrecito/491277"
    },
    {
     "store": "Akataka",
@@ -7391,7 +7649,7 @@
     "url": "https://www.cazagangas.com.ar/juego/the-mind/tienda/ludogonia/480712"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Toy Battle": {
   "slug": "toy-battle",
@@ -7493,19 +7751,29 @@
     "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/soldado-heroico/485723"
    },
    {
-    "store": "DODA",
-    "price": 70300,
-    "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/doda/458050"
-   },
-   {
     "store": "Magia Nerda",
     "price": 71990,
     "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/magia-nerda/463696"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 74200,
+    "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/la-guarida-del-troll/496707"
+   },
+   {
+    "store": "DODA",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/doda/498319"
+   },
+   {
     "store": "Invictvs",
     "price": 75000,
     "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/invictvs/490960"
+   },
+   {
+    "store": "BoardBuster",
+    "price": 75000,
+    "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/boardbuster/495677"
    },
    {
     "store": "Adventurama",
@@ -7526,14 +7794,9 @@
     "store": "Akataka",
     "price": 80300,
     "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/akataka/492430"
-   },
-   {
-    "store": "BoardBuster",
-    "price": 675000,
-    "url": "https://www.cazagangas.com.ar/juego/tranvia-mortal/tienda/boardbuster/473456"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Tree Society": {
   "slug": "tree-society",
@@ -7572,18 +7835,18 @@
     "store": "Aquí Hay Dragones",
     "price": 95000,
     "url": "https://www.cazagangas.com.ar/juego/tree-society/tienda/aqui-hay-dragones/489205"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 95000,
+    "url": "https://www.cazagangas.com.ar/juego/tree-society/tienda/la-guarida-del-troll/493858"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Unmatched Battle of Legends Vol. 1": {
   "slug": "unmatched-battle-of-legends-volumen-uno",
   "offers": [
-   {
-    "store": "Cáliz Board Games",
-    "price": 96000,
-    "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/caliz-board-games/227759"
-   },
    {
     "store": "Invictvs",
     "price": 98900,
@@ -7603,11 +7866,6 @@
     "store": "Michi Games",
     "price": 99000,
     "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/michi-games/456696"
-   },
-   {
-    "store": "Hadouken",
-    "price": 104900,
-    "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/hadouken/474969"
    },
    {
     "store": "Aquí Hay Dragones",
@@ -7635,6 +7893,16 @@
     "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/okami-tcg/479376"
    },
    {
+    "store": "Soldado Heroico",
+    "price": 108900,
+    "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/soldado-heroico/485730"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 110000,
+    "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/la-guarida-del-troll/493859"
+   },
+   {
     "store": "La Mesa Rectangular",
     "price": 114345,
     "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/la-mesa-rectangular/458986"
@@ -7660,7 +7928,7 @@
     "url": "https://www.cazagangas.com.ar/juego/unmatched-battle-of-legends-volumen-uno/tienda/dados-en-mano/458029"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Unmatched: Robin Hood vs Bigfoot": {
   "slug": "unmatched-robin-hood-vs-bigfoot",
@@ -7787,9 +8055,9 @@
     "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/acadia-juegos/339718"
    },
    {
-    "store": "Hadouken",
-    "price": 86900,
-    "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/hadouken/474906"
+    "store": "La Guarida del Troll",
+    "price": 87000,
+    "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/la-guarida-del-troll/493861"
    },
    {
     "store": "La Batikueva",
@@ -7813,8 +8081,8 @@
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 102990,
-    "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/aqui-hay-dragones/482960"
+    "price": 103018,
+    "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/aqui-hay-dragones/497627"
    },
    {
     "store": "Adventurama",
@@ -7822,7 +8090,7 @@
     "url": "https://www.cazagangas.com.ar/juego/unstable-unicorns/tienda/adventurama/226485"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "The White Castle Duel": {
   "slug": "the-white-castle-duel",
@@ -7836,11 +8104,6 @@
     "store": "Dados y Dragones",
     "price": 51000,
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/dados-y-dragones/336228"
-   },
-   {
-    "store": "Cáliz Board Games",
-    "price": 52000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/caliz-board-games/353009"
    },
    {
     "store": "Dig Games",
@@ -7858,36 +8121,6 @@
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/dados-en-mano/483718"
    },
    {
-    "store": "Entelequia",
-    "price": 53999,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/entelequia/465656"
-   },
-   {
-    "store": "Pésima Jugada",
-    "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/pesima-jugada/333003"
-   },
-   {
-    "store": "Michi Games",
-    "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/michi-games/380018"
-   },
-   {
-    "store": "Hadouken",
-    "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/hadouken/474904"
-   },
-   {
-    "store": "Aquí Hay Dragones",
-    "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/aqui-hay-dragones/484721"
-   },
-   {
-    "store": "TukiGames",
-    "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/tuki-games/419163"
-   },
-   {
     "store": "DODA",
     "price": 54000,
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/doda/418595"
@@ -7895,7 +8128,37 @@
    {
     "store": "El Bosque Lúdico",
     "price": 54000,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/el-bosque-ludico/378940"
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/el-bosque-ludico/498115"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/caliz-board-games/496209"
+   },
+   {
+    "store": "Pésima Jugada",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/pesima-jugada/333003"
+   },
+   {
+    "store": "TukiGames",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/tuki-games/419163"
+   },
+   {
+    "store": "Michi Games",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/michi-games/380018"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/aqui-hay-dragones/484721"
+   },
+   {
+    "store": "Hadouken",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/hadouken/474904"
    },
    {
     "store": "Casa Zanzi",
@@ -7903,19 +8166,24 @@
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/casa-zanzi/334030"
    },
    {
+    "store": "La Guarida del Troll",
+    "price": 56200,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/la-guarida-del-troll/496705"
+   },
+   {
     "store": "Akataka",
     "price": 58500,
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/akataka/352951"
    },
    {
-    "store": "Elfo Oscuro",
-    "price": 59400,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/elfo-oscuro/351579"
-   },
-   {
     "store": "Estratagema",
     "price": 59400,
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/estratagema/477477"
+   },
+   {
+    "store": "Elfo Oscuro",
+    "price": 59400,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/elfo-oscuro/351579"
    },
    {
     "store": "Acadia Juegos",
@@ -7924,8 +8192,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 60670,
-    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/adventurama/330461"
+    "price": 60990,
+    "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/adventurama/495532"
    },
    {
     "store": "Madboard RPG",
@@ -7948,7 +8216,7 @@
     "url": "https://www.cazagangas.com.ar/juego/the-white-castle-duel/tienda/ludogonia/483386"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Wingspan": {
   "slug": "wingspan",
@@ -8015,14 +8283,29 @@
   "slug": "wyrmspan",
   "offers": [
    {
+    "store": "Okami TCG",
+    "price": 125895,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/okami-tcg/496941"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 125900,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/caliz-board-games/495235"
+   },
+   {
     "store": "Aquí Hay Dragones",
     "price": 126000,
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/aqui-hay-dragones/493364"
    },
    {
-    "store": "Soldado Heroico",
+    "store": "El Bosque Lúdico",
     "price": 126000,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/soldado-heroico/485736"
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/el-bosque-ludico/498116"
+   },
+   {
+    "store": "DODA",
+    "price": 126000,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/doda/498769"
    },
    {
     "store": "Fun Games",
@@ -8035,16 +8318,6 @@
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/tienda-ludica/487581"
    },
    {
-    "store": "Hadouken",
-    "price": 126000,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/hadouken/474942"
-   },
-   {
-    "store": "Crossover",
-    "price": 126000,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/crossover/492977"
-   },
-   {
     "store": "Pésima Jugada",
     "price": 126000,
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/pesima-jugada/464982"
@@ -8055,9 +8328,14 @@
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/tuki-games/463163"
    },
    {
-    "store": "Invictvs",
-    "price": 126720,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/invictvs/325648"
+    "store": "Hadouken",
+    "price": 126000,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/hadouken/474942"
+   },
+   {
+    "store": "Crossover",
+    "price": 126000,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/crossover/492977"
    },
    {
     "store": "Michi Games",
@@ -8070,6 +8348,11 @@
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/casa-zanzi/486249"
    },
    {
+    "store": "Entelequia",
+    "price": 129999,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/entelequia/498153"
+   },
+   {
     "store": "Dados en Mano",
     "price": 132300,
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/dados-en-mano/485979"
@@ -8080,24 +8363,19 @@
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/la-batikueva/488952"
    },
    {
-    "store": "La Mesa Rectangular",
-    "price": 135000,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/la-mesa-rectangular/479350"
-   },
-   {
-    "store": "Okami TCG",
-    "price": 135000,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/okami-tcg/457309"
-   },
-   {
     "store": "Dig Games",
-    "price": 135065,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/dig-games/471308"
+    "price": 135915,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/dig-games/497455"
    },
    {
     "store": "Jugandera",
     "price": 136000,
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/jugandera/471971"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 136000,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/la-guarida-del-troll/493864"
    },
    {
     "store": "Akataka",
@@ -8126,8 +8404,8 @@
    },
    {
     "store": "Adventurama",
-    "price": 141650,
-    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/adventurama/486372"
+    "price": 141900,
+    "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/adventurama/495547"
    },
    {
     "store": "Madboard RPG",
@@ -8145,7 +8423,7 @@
     "url": "https://www.cazagangas.com.ar/juego/wyrmspan/tienda/geek-house/420363"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
  },
  "Zombicide Segunda Edición": {
   "slug": "zombicide-segunda-edicion",
@@ -8232,29 +8510,19 @@
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/caliz-board-games/414258"
    },
    {
-    "store": "La Mesa Rectangular",
-    "price": 42000,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/la-mesa-rectangular/356710"
-   },
-   {
     "store": "Jugandera",
     "price": 43605,
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/jugandera/471963"
    },
    {
-    "store": "Hadouken",
-    "price": 43900,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/hadouken/474959"
-   },
-   {
-    "store": "Entelequia",
-    "price": 44000,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/entelequia/144639"
-   },
-   {
     "store": "El Perro Verde",
     "price": 44990,
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/el-perro-verde/407179"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 45000,
+    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/la-guarida-del-troll/493866"
    },
    {
     "store": "Cofrecito",
@@ -8282,6 +8550,11 @@
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/casa-zanzi/478661"
    },
    {
+    "store": "Hadouken",
+    "price": 47900,
+    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/hadouken/497974"
+   },
+   {
     "store": "Michi Games",
     "price": 48000,
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/michi-games/479479"
@@ -8292,24 +8565,14 @@
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/la-batikueva/488967"
    },
    {
-    "store": "DODA",
-    "price": 48700,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/doda/480459"
-   },
-   {
-    "store": "Akataka",
-    "price": 51500,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/akataka/460503"
-   },
-   {
     "store": "Elfo Oscuro",
     "price": 51900,
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/elfo-oscuro/381282"
    },
    {
     "store": "Aquí Hay Dragones",
-    "price": 52590,
-    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/aqui-hay-dragones/481832"
+    "price": 52588,
+    "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/aqui-hay-dragones/497630"
    },
    {
     "store": "Adventurama",
@@ -8317,6 +8580,470 @@
     "url": "https://www.cazagangas.com.ar/juego/zombie-kittens/tienda/adventurama/483946"
    }
   ],
-  "date": "2026-12-01"
+  "date": "2026-12-14"
+ },
+ "El Taller de Papá Noel": {
+  "slug": "el-taller-de-papa-noel",
+  "offers": [
+   {
+    "store": "Michi Games",
+    "price": 52990,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/michi-games/496514"
+   },
+   {
+    "store": "La Batikueva",
+    "price": 53975,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/la-batikueva/490289"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 53990,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/dados-en-mano/493444"
+   },
+   {
+    "store": "Entelequia",
+    "price": 53999,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/entelequia/498129"
+   },
+   {
+    "store": "Hadouken",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/hadouken/489919"
+   },
+   {
+    "store": "Soldado Heroico",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/soldado-heroico/489452"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/el-bosque-ludico/498100"
+   },
+   {
+    "store": "Fun Games",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/fun-games/491426"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/tienda-ludica/496473"
+   },
+   {
+    "store": "TukiGames",
+    "price": 54000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/tuki-games/497721"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 54900,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/casa-zanzi/484116"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 56000,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/caliz-board-games/482679"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 57800,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/la-guarida-del-troll/497015"
+   },
+   {
+    "store": "Akataka",
+    "price": 58500,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/akataka/492190"
+   },
+   {
+    "store": "Estratagema",
+    "price": 59400,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/estratagema/494904"
+   },
+   {
+    "store": "La Mesa Rectangular",
+    "price": 59400,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/la-mesa-rectangular/498051"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 60480,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/acadia-juegos/490885"
+   },
+   {
+    "store": "Adventurama",
+    "price": 60990,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/adventurama/495438"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 63720,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/madboard-rpg/482238"
+   },
+   {
+    "store": "La Buhardilla",
+    "price": 63720,
+    "url": "https://www.cazagangas.com.ar/juego/el-taller-de-papa-noel/tienda/la-buhardilla/482197"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "Catan: El Duelo": {
+  "slug": "catan-el-duelo",
+  "offers": [
+   {
+    "store": "Entelequia",
+    "price": 55999,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/entelequia/494123"
+   },
+   {
+    "store": "Michi Games",
+    "price": 57900,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/michi-games/330027"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 59490,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/dados-en-mano/493430"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/la-guarida-del-troll/497011"
+   },
+   {
+    "store": "La Batikueva",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/la-batikueva/488213"
+   },
+   {
+    "store": "Hadouken",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/hadouken/476452"
+   },
+   {
+    "store": "Crossover",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/crossover/497034"
+   },
+   {
+    "store": "TukiGames",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/tuki-games/497714"
+   },
+   {
+    "store": "Pésima Jugada",
+    "price": 59500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/pesima-jugada/498524"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 60000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/caliz-board-games/483673"
+   },
+   {
+    "store": "Melee Juegos",
+    "price": 61000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/melee-juegos/392907"
+   },
+   {
+    "store": "Akataka",
+    "price": 64400,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/akataka/350967"
+   },
+   {
+    "store": "Aznarel",
+    "price": 65000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/aznarel/458317"
+   },
+   {
+    "store": "Estratagema",
+    "price": 65450,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/estratagema/497217"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 66640,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/acadia-juegos/449289"
+   },
+   {
+    "store": "Ludogonia Juegos Patagónicos",
+    "price": 69900,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/ludogonia/489493"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 70210,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/madboard-rpg/381670"
+   },
+   {
+    "store": "La Buhardilla",
+    "price": 70210,
+    "url": "https://www.cazagangas.com.ar/juego/catan-el-duelo/tienda/la-buhardilla/381298"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "Catan: expansión Navegantes": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Catan: Piratas y Exploradores": {
+  "slug": "catan-piratas-y-exploradores",
+  "offers": [
+   {
+    "store": "Cáliz Board Games",
+    "price": 101500,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/caliz-board-games/466235"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 101990,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/dados-en-mano/475519"
+   },
+   {
+    "store": "La Guarida del Troll",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/la-guarida-del-troll/497014"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/aqui-hay-dragones/434599"
+   },
+   {
+    "store": "Michi Games",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/michi-games/330031"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/tienda-ludica/496486"
+   },
+   {
+    "store": "La Batikueva",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/la-batikueva/330949"
+   },
+   {
+    "store": "TukiGames",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/tuki-games/463154"
+   },
+   {
+    "store": "Pésima Jugada",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/pesima-jugada/478745"
+   },
+   {
+    "store": "Jugandera",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/jugandera/478593"
+   },
+   {
+    "store": "Invictvs",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/invictvs/475471"
+   },
+   {
+    "store": "Dig Games",
+    "price": 102000,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/dig-games/471007"
+   },
+   {
+    "store": "Akataka",
+    "price": 110400,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/akataka/492330"
+   },
+   {
+    "store": "Adventurama",
+    "price": 110990,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/adventurama/494943"
+   },
+   {
+    "store": "Estratagema",
+    "price": 112200,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/estratagema/477131"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 114240,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/acadia-juegos/449291"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 120360,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/madboard-rpg/381803"
+   },
+   {
+    "store": "La Buhardilla",
+    "price": 120360,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/la-buhardilla/381410"
+   },
+   {
+    "store": "Ludogonia Juegos Patagónicos",
+    "price": 122900,
+    "url": "https://www.cazagangas.com.ar/juego/catan-piratas-y-exploradores/tienda/ludogonia/490908"
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "Tic Tac Trek": {
+  "slug": "tic-tac-trek",
+  "offers": [
+   {
+    "store": "Fun Games",
+    "price": 25989,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/fun-games/481054"
+   },
+   {
+    "store": "Crossover",
+    "price": 25999,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/crossover/462905"
+   },
+   {
+    "store": "Primera Ronda",
+    "price": 26000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/primera-ronda/460934"
+   },
+   {
+    "store": "El Bosque Lúdico",
+    "price": 26000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/el-bosque-ludico/454778"
+   },
+   {
+    "store": "Tienda Lúdica",
+    "price": 26000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/tienda-ludica/487446"
+   },
+   {
+    "store": "La Mesa Rectangular",
+    "price": 26000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/la-mesa-rectangular/456488"
+   },
+   {
+    "store": "TukiGames",
+    "price": 26000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/tuki-games/463161"
+   },
+   {
+    "store": "Jugandera",
+    "price": 26010,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/jugandera/471831"
+   },
+   {
+    "store": "Cofrecito",
+    "price": 26030,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/cofrecito/479893"
+   },
+   {
+    "store": "La Batikueva",
+    "price": 26435,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/la-batikueva/488877"
+   },
+   {
+    "store": "Aquí Hay Dragones",
+    "price": 26500,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/aqui-hay-dragones/485526"
+   },
+   {
+    "store": "Casa Zanzi",
+    "price": 26900,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/casa-zanzi/490283"
+   },
+   {
+    "store": "Dados en Mano",
+    "price": 27300,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/dados-en-mano/455324"
+   },
+   {
+    "store": "Michi Games",
+    "price": 27490,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/michi-games/454426"
+   },
+   {
+    "store": "Cáliz Board Games",
+    "price": 28000,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/caliz-board-games/479339"
+   },
+   {
+    "store": "Entelequia",
+    "price": 28499,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/entelequia/494141"
+   },
+   {
+    "store": "Acadia Juegos",
+    "price": 29120,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/acadia-juegos/461560"
+   },
+   {
+    "store": "Madboard RPG",
+    "price": 31270,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/madboard-rpg/468294"
+   },
+   {
+    "store": "La Buhardilla",
+    "price": 31270,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/la-buhardilla/467963"
+   },
+   {
+    "store": "Adventurama",
+    "price": 31990,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/adventurama/495534"
+   },
+   {
+    "store": "Invictvs",
+    "price": 32500,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/invictvs/484886"
+   },
+   {
+    "store": "Geek House",
+    "price": 93500,
+    "url": "https://www.cazagangas.com.ar/juego/tic-tac-trek/tienda/geek-house/467804"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ "Rompecabezas Emerald Peacock - 1000 piezas": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Rompecabezas Mosaic Tree of Life - 1000 piezas": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Rompecabezas Poppies Panorama - 1000 piezas": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Pokémon TCG: Trainer's Toolkit 2024 (inglés)": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Pokémon TCG: Poké Ball Tin 2024": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Pokémon TCG: Dominio Delta - Blíster 3 Sobres (español)": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Dragon Shield Card Codex 160 - Iron Grey": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
+ },
+ "Ultra Pro Protector Eclipse Blanco x50": {
+  "slug": null,
+  "offers": [],
+  "date": "2026-12-14"
  }
 }
