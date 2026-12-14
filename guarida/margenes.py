@@ -201,6 +201,8 @@ def build(blue: float, clp: float) -> str:
     amazon_extra = extra.get("Amazon EE.UU.", 0)
     rows, missing, by_name = [], [], {}
     for it in items:
+        if it.get("reemplazado"):  # ya se compra en otro lado: solo cuenta para repartir los impuestos de su compra
+            continue
         cost = it["costo"] * (1 + extra.get(it["proveedor"], 0))
         if it["moneda"] == "CLP":
             cost = cost / clp * blue
