@@ -126,6 +126,64 @@ def refresh_amazon(names: list[str]) -> dict:
     return cache
 
 
+# Listas mayoristas en proveedores/: (patrón del archivo, hoja, fila de encabezado contiene, col. nombre, col. costo, ¿sin IVA?)
+LISTS = {
+    "Devir (lista)": ("Lista_de_Precios_Devir_*.xlsx", None, "Descripci", 3, 4, True),
+    "Invictvs (lista)": ("*Invictvs*.xlsx", "POR MARCA", "Nombre", 3, 6, True),
+    "Maldón (lista)": ("Guarida del Troll - Dic.xlsx", None, "Precio con descuento", 0, 3, True),
+    "Arken (pedido nov.)": ("pedido Arken Games*.xlsx", None, "Precio Mayorista Final", 1, 4, False),
+}
+
+
+# Nombre en la lista del proveedor -> nombre en la tienda (después de sacar prefijos y aclaraciones).
+LIST_ALIAS = {"aventureros al tren america": "Aventureros al Tren", "el jardin de alicia": "El Jardin de Alicia",
+              "bitoku": "Bitoku + Expansión", "alhambra ed 2020": "Alhambra", "guerra del anillo": "La Guerra del Anillo",
+              "las mansiones de la locura 2a edicion base": "Las Mansiones de la Locura 2ª Edición",
+              "white castle duel": "The White Castle Duel", "king of tokyo duel": "King of Tokio - Duel",
+              "terraforming mars el juego d dados mi": "Terraforming mars: El juego de dados",
+              "catan el duelo eras oscuras er": "Catan El Duelo: Eras Oscuras, Eras Doradas",
+              "catan mercaderes y barbaros": "Catan: expansión Mercaderes y Barbaros",
+              "catan navegantes": "Catan: expansión Navegantes", "catan piratas y explor": "Catan: Piratas y Exploradores",
+              "catan el duelo": "Catan: El Duelo", "7 wonders nueva edicion": "7 Wonders edición Estándar"}
+LIST_PREFIX = re.compile(r"^(FM|FP|EX|GDA)\s+")
+LIST_NOISE = re.compile(r"\((linea|línea) exploding kittens\)|\*nueva edicion\*|\bbase$", re.I)
+
+
+def list_name(raw: str, catalog: list[dict]) -> dict | None:
+    name = LIST_NOISE.sub("", LIST_PREFIX.sub("", raw.replace("\n", " ").strip())).strip()
+    alias = LIST_ALIAS.get(_key(name))
+    if alias:
+        return next((p for p in catalog if p["name"] == alias), None)
+    return match(name, catalog)
+
+
+def list_costs(catalog: list[dict]) -> dict[str, tuple[str, float]]:
+    """Costo con IVA más bajo de las listas mayoristas (la versión más nueva de cada una), por producto de la tienda."""
+    import openpyxl
+    best: dict[str, tuple[str, float]] = {}
+    for sup, (pattern, sheet, header, ci_name, ci_cost, no_iva) in LISTS.items():
+        files = sorted((ROOT / "proveedores").glob(pattern), key=lambda f: f.stat().st_mtime)
+        if not files:
+            continue
+        wb = openpyxl.load_workbook(files[-1], read_only=True, data_only=True)
+        started = False
+        for row in wb[sheet or wb.sheetnames[0]].iter_rows(values_only=True):
+            row = list(row) + [None] * 10
+            if not started:
+                started = any(isinstance(c, str) and header in c for c in row)
+                continue
+            name, cost = row[ci_name], row[ci_cost]
+            if not isinstance(name, str) or not isinstance(cost, (int, float)) or cost <= 0:
+                continue
+            p = list_name(name, catalog)
+            if not p:
+                continue
+            cost = cost * (1 + IVA) if no_iva else cost
+            if p["name"] not in best or cost < best[p["name"]][1]:
+                best[p["name"]] = (sup, cost)
+    return best
+
+
 def money(v: float) -> str:
     return ("-" if v < 0 else "") + "$" + f"{abs(round(v)):,}".replace(",", ".")
 
@@ -141,7 +199,7 @@ def build(blue: float, clp: float) -> str:
         if total:
             extra[sup] = (c.get("impuestos_usd", 0) + c.get("envio_usd", 0)) / total
     amazon_extra = extra.get("Amazon EE.UU.", 0)
-    rows, missing = [], []
+    rows, missing, by_name = [], [], {}
     for it in items:
         cost = it["costo"] * (1 + extra.get(it["proveedor"], 0))
         if it["moneda"] == "CLP":
@@ -154,10 +212,24 @@ def build(blue: float, clp: float) -> str:
         if not p or not p.get("price"):
             missing.append((it, cost))
             continue
+        by_name.setdefault(p["name"], (p, []))[1].append((it["proveedor"], cost, it.get("cantidad", 1)))
+    # Si un producto se compró más de una vez, costo promedio ponderado por unidades.
+    for name, (p, buys) in by_name.items():
+        units = sum(q for _, _, q in buys)
+        cost = sum(c * q for _, c, q in buys) / units
+        sup = " + ".join(dict.fromkeys(s for s, _, _ in buys))
         price = float(p["price"])
         transf = price * 0.9
         gain = transf - cost
-        rows.append((gain / transf * 100, p["name"], it["proveedor"], price, transf, cost, gain, p.get("in_stock")))
+        rows.append((gain / transf * 100, name, sup, price, transf, cost, gain, p.get("in_stock")))
+    bought = {r[1] for r in rows}
+    for name, (sup, cost) in list_costs(catalog).items():  # lo que no tiene una compra cargada
+        p = next(x for x in catalog if x["name"] == name)
+        if name in bought or not p.get("price"):
+            continue
+        transf = float(p["price"]) * 0.9
+        rows.append(((transf - cost) / transf * 100, name, sup, float(p["price"]), transf, cost, transf - cost,
+                     p.get("in_stock")))
     rows.sort()
     costed = {r[1] for r in rows}
     ref = []
@@ -175,7 +247,8 @@ def build(blue: float, clp: float) -> str:
     out = [f"# Márgenes ({date.today():%d/%m/%Y})", "",
            f"- Dólar blue venta (dolarito.ar): **${blue:,.0f}**".replace(",", "."),
            f"- Dólar observado Chile (Banco Central, vía mindicador.cl): **{clp:,.2f} CLP**",
-           "- Costo con IVA: a lo de Buró (lista sin IVA) se le suma 21%. Lo comprado en Chile ya trae IVA.",
+           "- Costo con IVA (somos monotributistas: el IVA es costo). Buró, Maldón, Devir e Invictvs facturan sin IVA: se suma 21%. Entrejuegos (Chile) ya trae IVA.",
+           "- Compras reales primero; lo que no tiene compra cargada usa la lista mayorista más barata (Devir, Invictvs, Maldón, Arken).",
            f"- Amazon EE.UU.: precio en USD al blue + impuestos de la compra repartidos ({amazon_extra:.0%} sobre el precio); envío gratis por superar US$100.",
            "- Margen = ganancia sobre el precio con 10% off (transferencia/efectivo), que es el peor caso.",
            f"- ⚠️ = margen menor a {LOW}% (no se marca en lo de Amazon: ahí solo importa no perder) · 🔴 = se pierde plata", "",
