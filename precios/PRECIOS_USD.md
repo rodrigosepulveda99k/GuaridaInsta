@@ -1,6 +1,6 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (16/12/2026): oficial compra **$1.595** / venta $1.645
+- Hoy (17/12/2026): oficial compra **$1.595** / venta $1.645
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+0.6%**
 - Productos en la base: 148 (nuevos hoy: 0, ya no están en la tienda: 0)
@@ -148,12 +148,12 @@
 | King of Tokyo | $100.000 | $136.000 | US$ 63.09 | US$ 85.27 | +35.2% | ok |
 | Rompecabezas Color Cactus – 1000 piezas | $40.000 | $57.000 | US$ 25.24 | US$ 35.74 | +41.6% | ok |
 | Flip 7 | $35.000 | $49.900 | US$ 22.08 | US$ 31.29 | +41.7% | ok |
+| Face Change | $35.000 | $50.000 | US$ 22.08 | US$ 31.35 | +42.0% | ok |
 | Llamagedón | $45.000 | $65.000 | US$ 28.39 | US$ 40.75 | +43.5% | ok |
 | Cover Your Assets | $45.000 | $67.000 | US$ 28.39 | US$ 42.01 | +48.0% | ok |
 | Don't Get Stabbed! | $45.000 | $67.000 | US$ 28.39 | US$ 42.01 | +48.0% | ok |
 | One Night Ultimate Werewolf | $45.000 | $70.000 | US$ 28.39 | US$ 43.89 | +54.6% | ok |
 | Rompecabezas Poppies Panorama – 1000 piezas | $40.000 | $67.000 | US$ 25.24 | US$ 42.01 | +66.4% | ok |
-| Face Change | $35.000 | $60.800 | US$ 22.08 | US$ 38.12 | +72.6% | ok |
 | Rompecabezas Mosaic Tree of Life – 1000 piezas | $40.000 | $73.700 | US$ 25.24 | US$ 46.21 | +83.1% | ok |
 | Rompecabezas Emerald Peacock – 1000 piezas | $40.000 | $74.500 | US$ 25.24 | US$ 46.71 | +85.1% | ok |
 | Terraforming mars: El juego de dados | $35.000 | $86.000 | US$ 22.08 | US$ 53.92 | +144.2% | ok |
