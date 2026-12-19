@@ -368,16 +368,37 @@ def product_line(p):
     return f"{line}\n   👥 {facts}" if facts else line
 
 
+# Cuadernillo de asesoría: 5 a 12 hashtags específicos del rubro, uno propio de marca, y variar.
+BASE_TAGS = ["#juegosdemesa", "#guaridadeltroll", "#juegosdemesamendoza", "#mendoza", "#maipu",
+             "#boardgames", "#nochedejuegos"]
+MAX_TAGS = 12
+
+# Guardados y compartidos son lo que más pesa en el algoritmo: cada post los pide.
+SAVE_CTA = {
+    "versus": "🔖 Guardalo para cuando tengas que elegir y etiquetá a tu rival de mesa.",
+    "lista": "🔖 Guardalo para tu próxima juntada y etiquetá a quien se suma.",
+    "galeria": "🔖 Guardalo para tu próxima juntada y etiquetá a quien se suma.",
+    "cierre": "🔖 Etiquetá a la persona con la que más jugaste este año.",
+}
+DEFAULT_SAVE_CTA = "🔖 Guardalo para tu próxima juntada y etiquetá a con quién lo jugarías."
+
+
+def hashtags(entry):
+    tags = list(dict.fromkeys([*BASE_TAGS, *entry.get("tags", [])]))
+    return " ".join(tags[:MAX_TAGS])
+
+
 def caption(entry, date):
     prods = [find(n) for n in entry["products"]]
     links = "\n".join(product_line(p) for p in prods[:4]) if entry["kind"] != "galeria" else \
         "\n".join(f"🛒 {short_name(p['name'])}: {p['url']}" for p in prods)
-    tags = " ".join(["#juegosdemesa", "#guaridadeltroll", *entry.get("tags", [])])
+    # La pregunta va antes del bloque comercial para que se lea y genere comentarios.
     return (
-        f"{entry['hook']}\n\n{entry['intro']}\n\n{links}\n\n"
+        f"{entry['hook']}\n\n{entry['intro']}\n\n"
+        f"{entry['question']} 👀\n{SAVE_CTA.get(entry['kind'], DEFAULT_SAVE_CTA)}\n\n"
+        f"{links}\n\n"
         "💸 10% OFF por transferencia o efectivo\n"
         "💳 3 cuotas sin interés con tarjeta de crédito\n"
         "🚚 Envíos a todo el país\n"
-        f"{local_line(date)}\n\n"
-        f"{entry['question']} 👀\n.\n.\n.\n{tags}"
+        f"{local_line(date)}\n.\n.\n.\n{hashtags(entry)}"
     )

@@ -170,7 +170,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--day", type=int)
     ap.add_argument("--since", type=int, help="regenera desde ese día y conserva los anteriores (ya publicados)")
+    ap.add_argument("--captions-since", type=int,
+                    help="solo reescribe los captions desde ese día (no toca láminas ni días publicados)")
     args = ap.parse_args()
+    if args.captions_since:
+        import json
+        cal = content.ROOT / "data" / "calendar.json"
+        days = json.loads(cal.read_text(encoding="utf-8"))
+        by_day = {e["day"]: e for e in ENTRIES}
+        for x in days:
+            day = int(x["date"][-2:])
+            e = by_day.get(day)
+            if day < args.captions_since or not e or e["kind"] == "catan":
+                continue
+            x["caption"] = content.caption({**e, "end": x["end"], "theme": x["theme"]}, date(YEAR, 12, day))
+        write_json_atomic(cal, days)
+        print("Captions actualizados desde el", args.captions_since)
+        return
     if args.since:
         import json
         cal = content.ROOT / "data" / "calendar.json"
