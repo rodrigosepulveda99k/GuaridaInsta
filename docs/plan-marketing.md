@@ -8,7 +8,7 @@ Lo marcado *(a confirmar)* hay que validarlo. Versión para presentar: Canva, "P
 - **Negocio:** tienda de juegos de mesa. Local 12, Paseo Alta Italia, Maipú, Mendoza. Abrió el 7/12/2026.
 - **Canales de venta:** local, Tienda Nube (guaridadeltroll.com.ar), Mercado Libre, Cazagangas. Envíos a todo el país.
 - **Horario:** lunes a jueves 18 a 21 h · viernes hasta las 23 h · sábados 10 a 23 h · domingo cerrado.
-- **Diferencial:** tarde de juegos en el local (sin reserva; gratis en diciembre, desde enero $5.000 por persona), recomendación en persona, variedad para todos los públicos.
+- **Diferencial:** tarde de juegos en el local (sin reserva; gratis en diciembre, desde enero $5.000 por persona) con consumición (gaseosas y snacks), recomendación en persona, variedad para todos los públicos.
 - **Condiciones:** 10% off por transferencia o efectivo, 3 cuotas sin interés.
 - **Foco:** B2C.
 - **Misión** *(propuesta)*: que más gente en Mendoza se junte a jugar, y ayudar a cada uno a encontrar su juego.
@@ -47,7 +47,7 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 | Ubicación | Gutiérrez 323, Ciudad de Mendoza (centro) + Avellaneda 34, Córdoba | Local 12, Paseo Alta Italia, Maipú |
 | Horario | Mar a sáb 10-13 y 17-21 h, domingo cerrado | Lun a jue 18-21 h, vie hasta 23 h, sáb 10-23 h, domingo cerrado |
 | Productos | Juegos modernos por categoría (estrategia, familiar, party, cooperativo, solitario, 2 jugadores), TCG (Magic, Yu-Gi-Oh!, One Piece, Star Wars Unlimited, Pokémon), rol, artesanales, gift card | Juegos de mesa para todos los públicos, Pokémon TCG |
-| Servicio | Espacio lúdico con cafetería, biblioteca para jugar en el lugar, noches de D&D, eventos con entrada paga | Tarde de juegos en el local, sin reserva, por orden de llegada (gratis en diciembre; desde enero $5.000 por persona) |
+| Servicio | Espacio lúdico con cafetería, biblioteca para jugar en el lugar, noches de D&D, eventos con entrada paga | Tarde de juegos en el local, sin reserva, por orden de llegada (gratis en diciembre; desde enero $5.000 por persona) · consumición: gaseosas y snacks |
 | Fidelización | Suscripción mensual "Socio Oro" (alta por WhatsApp) | Sin programa todavía |
 | Venta | Tienda Nube con envío a todo el país, WhatsApp | Local, Tienda Nube, Mercado Libre, Cazagangas, envíos a todo el país |
 | Redes | Instagram @aquihaydragonesarg, Facebook /haydragones | Instagram @guaridadeltroll |
@@ -64,7 +64,7 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 |---|---|
 | Local de juegos en Maipú *(confirmar que no haya otro)* · abierto vie y sáb hasta las 23 h · tarde de juegos sin reserva (gratis en diciembre: sirve para que conozcan el local) · venta online en 3 plataformas · recomendación en persona | Reyes y vacaciones · juegos como plan sin pantallas · público de Maipú, Luján y Godoy Cruz que no quiere ir al centro · programa de fidelización propio |
 | **Debilidades** | **Amenazas** |
-| Cuenta chica y nueva · contenido muy de catálogo · pocos videos · sin cafetería ni membresía · horario acotado entre semana | Aquí Hay Dragones (más instalado, café, eventos y TCG) · precios de Mercado Libre · dólar e importados · baja de consumo en enero |
+| Cuenta chica y nueva · contenido muy de catálogo · pocos videos · sin cafetería (solo gaseosas y snacks) ni membresía · horario acotado entre semana | Aquí Hay Dragones (más instalado, café, eventos y TCG) · precios de Mercado Libre · dólar e importados · baja de consumo en enero |
 
 ## 6. Objetivos SMART
 1. **Seguidores:** de 651 a 850 al 28/2/2027.
