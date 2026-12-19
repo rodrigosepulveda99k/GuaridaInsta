@@ -54,7 +54,7 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 
 - **Qué hacen bien:** se venden como lugar para ir (café, eventos, rol), no solo como tienda; tienen membresía y comunidad de TCG.
 - **Hueco que deja:** Maipú y alrededores; los lunes (cierran) y los viernes y sábados a la noche (cierran a las 21 h); jugar sin reserva.
-- **Falta relevar** su Instagram (seguidores, formatos, frecuencia, tono): la API no da permiso con el token actual y el perfil pide login. Revisarlo a mano.
+- **Su Instagram** (revisado a mano el 19/12): muestra lo mismo que la web; no suma diferencias nuevas.
 
 ### Indirecta
 - Mercado Libre (precio), reseñas de YouTube (información), otros planes de salida (bares, cine).
@@ -62,9 +62,9 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 ## 5. FODA
 | **Fortalezas** | **Oportunidades** |
 |---|---|
-| Local de juegos en Maipú *(confirmar que no haya otro)* · abierto vie y sáb hasta las 23 h · tarde de juegos sin reserva (gratis en diciembre: sirve para que conozcan el local) · venta online en 3 plataformas · recomendación en persona | Reyes y vacaciones · juegos como plan sin pantallas · público de Maipú, Luján y Godoy Cruz que no quiere ir al centro · programa de fidelización propio |
+| Única tienda de juegos en Maipú (a dic. 2026) · abierto vie y sáb hasta las 23 h · tarde de juegos sin reserva (gratis en diciembre: sirve para que conozcan el local) · venta online en 3 plataformas · recomendación en persona | Reyes y vacaciones · juegos como plan sin pantallas · público de Maipú, Luján y Godoy Cruz que no quiere ir al centro · programa de fidelización propio |
 | **Debilidades** | **Amenazas** |
-| Cuenta chica y nueva · contenido muy de catálogo · pocos videos · sin cafetería (solo gaseosas y snacks) ni membresía · horario acotado entre semana | Aquí Hay Dragones (más instalado, café, eventos y TCG) · precios de Mercado Libre · dólar e importados · baja de consumo en enero |
+| Cuenta chica y nueva · contenido muy de catálogo · pocos videos · sin cafetería (solo gaseosas y snacks) ni membresía · horario acotado entre semana | Aquí Hay Dragones (más instalado, café, eventos y TCG) · posible nueva tienda en Maipú (sin datos aún) · precios de Mercado Libre · dólar e importados · baja de consumo en enero |
 
 ## 6. Objetivos SMART
 1. **Seguidores:** de 651 a 850 al 28/2/2027.
@@ -91,7 +91,7 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 ## 9. Calendario
 - **Diciembre:** 20 al 31 armado (`data/calendar.json`), captions con el formato nuevo.
 - **Enero:** 1 post diario, un público por día (lun expertos · mar parejas · mié familias · jue versus · vie amigos · sáb principiantes/eventos · dom fans).
-  Más 2 por semana de Comunidad e Institucional: ver `data/plan-enero-2027.md` (pendiente de aprobar).
+  Más 2 por semana de Comunidad e Institucional: ver `data/plan-enero-2027.md` (aprobado el 19/12).
 
 ## 10. Atención y medición
 - Responder DMs y comentarios en el día; no borrar los negativos, responderlos con respeto.
@@ -106,9 +106,9 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 6. **Tarde de juegos:** gratis en diciembre; desde enero $5.000 por persona (el precio no va en los posts de juegos).
 
 ## Pendientes
-- Aplicar el cambio de formato (reel/foto) a los posts de enero al armarlos en Canva.
-- Aprobar el agregado de enero (`data/plan-enero-2027.md`, local).
-- Confirmar que no haya otra tienda de juegos en Maipú.
-- Relevar a mano el Instagram de @aquihaydragonesarg y sumar otros competidores si hay.
-- Pegar la bio nueva y el link de Maps en el perfil.
+- Validar en Canva el cambio de formato (reel/foto) de los posts de enero, día por día.
+- Seguir de cerca si abre otra tienda de juegos en Maipú (por ahora no hay datos).
 - Regenerar el token con `instagram_manage_insights` para medir alcance y guardados.
+
+Resuelto el 19/12: agregado de enero aprobado · hoy no hay otra tienda en Maipú · el Instagram de
+@aquihaydragonesarg muestra lo mismo que su web · bio nueva pegada en el perfil.
