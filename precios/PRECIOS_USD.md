@@ -1,15 +1,16 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (18/12/2026): oficial compra **$1.600** / venta $1.650
+- Hoy (19/12/2026): oficial compra **$1.600** / venta $1.650
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+0.9%**
-- Productos en la base: 148 (nuevos hoy: 0, ya no están en la tienda: 0)
+- Productos en la base: 161 (nuevos hoy: 13, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 0**
 
 | Producto | ARS base | ARS hoy | USD base | USD hoy | Variación | Estado |
 |---|---:|---:|---:|---:|---:|---|
 | Doomlings | $55.000 | $40.000 | US$ 34.70 | US$ 25.00 | -28.0% | ok |
+| HEAT: Pedal to the Metal | $230.000 | $175.000 | US$ 145.11 | US$ 109.38 | -24.6% | ok |
 | Boticario | $25.000 | $20.000 | US$ 15.77 | US$ 12.50 | -20.7% | ok |
 | Garden Nation | $70.000 | $65.000 | US$ 44.16 | US$ 40.62 | -8.0% | ok |
 | Power Hungry Pets | $45.000 | $43.600 | US$ 28.39 | US$ 27.25 | -4.0% | ok |
@@ -41,7 +42,6 @@
 | DIXIT Disney | $100.000 | $100.000 | US$ 63.09 | US$ 62.50 | -0.9% | ok |
 | Everdell (Muestra) | $100.000 | $100.000 | US$ 63.09 | US$ 62.50 | -0.9% | ok |
 | Ark Nova | $180.000 | $180.000 | US$ 113.56 | US$ 112.50 | -0.9% | ok |
-| Hues and Cues | $80.000 | $80.000 | US$ 50.47 | US$ 50.00 | -0.9% | ok |
 | Take Time | $80.000 | $80.000 | US$ 50.47 | US$ 50.00 | -0.9% | ok |
 | Cofre de Baratijas | $46.000 | $46.000 | US$ 29.02 | US$ 28.75 | -0.9% | ok |
 | Alhambra | $60.000 | $60.000 | US$ 37.85 | US$ 37.50 | -0.9% | ok |
@@ -55,18 +55,31 @@
 | El Jardin de Alicia | $50.000 | $50.300 | US$ 31.55 | US$ 31.44 | -0.3% | ok |
 | Patchwork | $110.000 | $111.000 | US$ 69.40 | US$ 69.38 | -0.0% | ok |
 | FM Tic Tac Trek | $29.500 | $29.500 | US$ 18.44 | US$ 18.44 | +0.0% | ok |
+| Dixit Daydreams | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Harmonies | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Journey | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Memories | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Mirrors | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Origins | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Quest | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dixit Revelations | $57.900 | $57.900 | US$ 36.19 | US$ 36.19 | +0.0% | ok |
+| Dungeons & Drinks | $41.900 | $41.900 | US$ 26.19 | US$ 26.19 | +0.0% | ok |
+| Folios Classic Standard 63,5 x 88 mm | $9.600 | $9.600 | US$ 6.00 | US$ 6.00 | +0.0% | ok |
+| Heat: Visión de Túnel | $82.500 | $82.500 | US$ 51.56 | US$ 51.56 | +0.0% | ok |
+| Quickstop Adultos | $46.900 | $46.900 | US$ 29.31 | US$ 29.31 | +0.0% | ok |
+| Quickstop Familia | $46.900 | $46.900 | US$ 29.31 | US$ 29.31 | +0.0% | ok |
 | Evergreen | $130.000 | $131.300 | US$ 82.02 | US$ 82.06 | +0.0% | ok |
 | Unstable Unicorns | $87.000 | $87.900 | US$ 54.89 | US$ 54.94 | +0.1% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.69 | +0.4% | ok |
 | Unmatched Battle of Legends Vol. 1 | $110.000 | $112.000 | US$ 69.40 | US$ 70.00 | +0.9% | ok |
 | Código Secreto | $65.000 | $66.200 | US$ 41.01 | US$ 41.38 | +0.9% | ok |
 | King of Tokyo: Monster Box | $230.000 | $234.600 | US$ 145.11 | US$ 146.62 | +1.0% | ok |
-| HEAT: Pedal to the Metal | $230.000 | $235.000 | US$ 145.11 | US$ 146.88 | +1.2% | ok |
 | Duelo por Cardia | $36.000 | $36.800 | US$ 22.71 | US$ 23.00 | +1.3% | ok |
 | La Escalera Encantada | $70.000 | $71.700 | US$ 44.16 | US$ 44.81 | +1.5% | ok |
 | Brick Like This - LEGO | $78.900 | $80.900 | US$ 49.78 | US$ 50.56 | +1.6% | ok |
 | Taco vs Burrito | $45.000 | $46.200 | US$ 28.39 | US$ 28.88 | +1.7% | ok |
 | Kittin | $35.000 | $36.000 | US$ 22.08 | US$ 22.50 | +1.9% | ok |
+| Hues and Cues | $80.000 | $82.300 | US$ 50.47 | US$ 51.44 | +1.9% | ok |
 | Wyrmspan | $136.000 | $140.000 | US$ 85.80 | US$ 87.50 | +2.0% | ok |
 | Catan | $110.000 | $113.400 | US$ 69.40 | US$ 70.88 | +2.1% | ok |
 | Catan: expansión Mercaderes y Barbaros | $110.000 | $113.400 | US$ 69.40 | US$ 70.88 | +2.1% | ok |
@@ -103,7 +116,6 @@
 | Sagrada | $100.000 | $107.800 | US$ 63.09 | US$ 67.38 | +6.8% | ok |
 | Zombie Kittens | $45.000 | $48.600 | US$ 28.39 | US$ 30.38 | +7.0% | ok |
 | Carrera Loca | $130.000 | $140.500 | US$ 82.02 | US$ 87.81 | +7.1% | ok |
-| Got Five! | $60.000 | $64.900 | US$ 37.85 | US$ 40.56 | +7.2% | ok |
 | Taco Gato Cabra Queso Pizza Impermeable | $35.000 | $37.900 | US$ 22.08 | US$ 23.69 | +7.3% | ok |
 | Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas | $60.000 | $65.000 | US$ 37.85 | US$ 40.62 | +7.3% | ok |
 | Gaudí | $80.000 | $86.900 | US$ 50.47 | US$ 54.31 | +7.6% | ok |
@@ -136,6 +148,7 @@
 | Pokémon TCG: Trainer's Toolkit 2024 (inglés) | $124.800 | $142.000 | US$ 78.00 | US$ 88.75 | +13.8% | ok |
 | Experimento 626: un juego de travesuras alienígenas | $36.000 | $41.900 | US$ 22.71 | US$ 26.19 | +15.3% | ok |
 | The Gang | $36.000 | $41.900 | US$ 22.71 | US$ 26.19 | +15.3% | ok |
+| Got Five! | $60.000 | $69.990 | US$ 37.85 | US$ 43.74 | +15.6% | ok |
 | HDP Dibujame | $45.000 | $52.600 | US$ 28.39 | US$ 32.88 | +15.8% | ok |
 | Rompecabezas Petals & Pages – 1000 piezas | $40.000 | $46.900 | US$ 25.24 | US$ 29.31 | +16.1% | ok |
 | Rompecabezas Tree of Life – 1000 piezas | $40.000 | $46.900 | US$ 25.24 | US$ 29.31 | +16.1% | ok |

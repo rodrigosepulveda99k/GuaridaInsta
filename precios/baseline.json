@@ -889,6 +889,84 @@
    "ars": 13832.0,
    "usd": 8.64,
    "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-daydreams-16edy/": {
+   "name": "Dixit Daydreams",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-harmonies-1a7ef/": {
+   "name": "Dixit Harmonies",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-journey-5lo8g/": {
+   "name": "Dixit Journey",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-memories-1jpsk/": {
+   "name": "Dixit Memories",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-mirrors-1n4wl/": {
+   "name": "Dixit Mirrors",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-origins-12ux0/": {
+   "name": "Dixit Origins",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-quest-c618u/": {
+   "name": "Dixit Quest",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dixit-revelations-16vna/": {
+   "name": "Dixit Revelations",
+   "ars": 57900.0,
+   "usd": 36.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/dungeons-drinks-orrfr/": {
+   "name": "Dungeons & Drinks",
+   "ars": 41900.0,
+   "usd": 26.19,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/folios-classic-standard-635-x-88-mm-16h66/": {
+   "name": "Folios Classic Standard 63,5 x 88 mm",
+   "ars": 9600.0,
+   "usd": 6.0,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/heat-vision-de-tunel-il3kb/": {
+   "name": "Heat: Visión de Túnel",
+   "ars": 82500.0,
+   "usd": 51.56,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/quickstop-adultos-3x11b/": {
+   "name": "Quickstop Adultos",
+   "ars": 46900.0,
+   "usd": 29.31,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/quickstop-familia-1e6xc/": {
+   "name": "Quickstop Familia",
+   "ars": 46900.0,
+   "usd": 29.31,
+   "in_stock": true
   }
  }
 }
