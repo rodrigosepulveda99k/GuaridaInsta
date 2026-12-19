@@ -10,7 +10,7 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
 - Usar datos verificados y reseñas reales; incluir comparaciones y diferencias entre juegos.
 - Investigar los componentes de cada juego (qué trae la caja) antes de escribir o diseñar. No inventar.
 - Juegos con historia (ej. Mansiones de la Locura): armar posts narrativos.
-- Desde el 13/12 promocionar la tarde de juegos en el local: en el horario del local, sin reserva, por orden de llegada. Va en una publicación APARTE, no en los posts de muestra de juegos (no agregar "vení a jugar" a esos captions). Las láminas de cierre con la tarde de juegos quedan para más adelante.
+- Desde el 13/12 promocionar la tarde de juegos en el local: en el horario del local, sin reserva, por orden de llegada. Gratis en diciembre; desde enero $5.000 por persona. Va en una publicación APARTE, no en los posts de muestra de juegos (no agregar "vení a jugar" a esos captions). Las láminas de cierre con la tarde de juegos quedan para más adelante.
 - Oveja Oveja es el mismo juego que Mouton Mouton, en inglés.
 
 ## Imágenes

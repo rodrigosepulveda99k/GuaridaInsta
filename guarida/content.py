@@ -370,7 +370,7 @@ def product_line(p):
 
 # Cuadernillo de asesoría: 5 a 12 hashtags específicos del rubro, uno propio de marca, y variar.
 BASE_TAGS = ["#juegosdemesa", "#guaridadeltroll", "#juegosdemesamendoza", "#mendoza", "#maipu",
-             "#boardgames", "#nochedejuegos"]
+             "#boardgames", "#juegosdemesaargentina"]
 MAX_TAGS = 12
 
 # Guardados y compartidos son lo que más pesa en el algoritmo: cada post los pide.

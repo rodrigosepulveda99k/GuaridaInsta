@@ -1,14 +1,14 @@
 # Plan de marketing en redes – La Guarida del Troll
 
 Armado el 19/12/2026 a partir del cuadernillo de asesoría (redes sociales para emprendedores).
-Los datos de la auditoría son reales (API de Instagram, 19/12). Lo marcado *(a confirmar)* hay que validarlo;
-la competencia queda a completar (no se inventa).
+Los datos de la auditoría son reales (API de Instagram, 19/12) y la competencia está relevada de su web.
+Lo marcado *(a confirmar)* hay que validarlo. Versión para presentar: Canva, "Plan de marketing en redes – La Guarida del Troll".
 
 ## 1. Brief: análisis de situación
 - **Negocio:** tienda de juegos de mesa. Local 12, Paseo Alta Italia, Maipú, Mendoza. Abrió el 7/12/2026.
 - **Canales de venta:** local, Tienda Nube (guaridadeltroll.com.ar), Mercado Libre, Cazagangas. Envíos a todo el país.
 - **Horario:** lunes a jueves 18 a 21 h · viernes hasta las 23 h · sábados 10 a 23 h · domingo cerrado.
-- **Diferencial:** tarde de juegos en el local (sin reserva), recomendación en persona, variedad para todos los públicos.
+- **Diferencial:** tarde de juegos en el local (sin reserva; gratis en diciembre, desde enero $5.000 por persona), recomendación en persona, variedad para todos los públicos.
 - **Condiciones:** 10% off por transferencia o efectivo, 3 cuotas sin interés.
 - **Foco:** B2C.
 - **Misión** *(propuesta)*: que más gente en Mendoza se junte a jugar, y ayudar a cada uno a encontrar su juego.
@@ -47,13 +47,13 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 | Ubicación | Gutiérrez 323, Ciudad de Mendoza (centro) + Avellaneda 34, Córdoba | Local 12, Paseo Alta Italia, Maipú |
 | Horario | Mar a sáb 10-13 y 17-21 h, domingo cerrado | Lun a jue 18-21 h, vie hasta 23 h, sáb 10-23 h, domingo cerrado |
 | Productos | Juegos modernos por categoría (estrategia, familiar, party, cooperativo, solitario, 2 jugadores), TCG (Magic, Yu-Gi-Oh!, One Piece, Star Wars Unlimited, Pokémon), rol, artesanales, gift card | Juegos de mesa para todos los públicos, Pokémon TCG |
-| Servicio | Espacio lúdico con cafetería, biblioteca para jugar en el lugar, noches de D&D, eventos con entrada paga | Tarde de juegos en el local, sin reserva, por orden de llegada |
+| Servicio | Espacio lúdico con cafetería, biblioteca para jugar en el lugar, noches de D&D, eventos con entrada paga | Tarde de juegos en el local, sin reserva, por orden de llegada (gratis en diciembre; desde enero $5.000 por persona) |
 | Fidelización | Suscripción mensual "Socio Oro" (alta por WhatsApp) | Sin programa todavía |
 | Venta | Tienda Nube con envío a todo el país, WhatsApp | Local, Tienda Nube, Mercado Libre, Cazagangas, envíos a todo el país |
 | Redes | Instagram @aquihaydragonesarg, Facebook /haydragones | Instagram @guaridadeltroll |
 
 - **Qué hacen bien:** se venden como lugar para ir (café, eventos, rol), no solo como tienda; tienen membresía y comunidad de TCG.
-- **Hueco que deja:** Maipú y alrededores; los viernes y sábados a la noche (cierran a las 21 h); jugar gratis sin entrada ni reserva.
+- **Hueco que deja:** Maipú y alrededores; los lunes (cierran) y los viernes y sábados a la noche (cierran a las 21 h); jugar sin reserva.
 - **Falta relevar** su Instagram (seguidores, formatos, frecuencia, tono): la API no da permiso con el token actual y el perfil pide login. Revisarlo a mano.
 
 ### Indirecta
@@ -62,13 +62,13 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 ## 5. FODA
 | **Fortalezas** | **Oportunidades** |
 |---|---|
-| Local de juegos en Maipú *(confirmar que no haya otro)* · abierto vie y sáb hasta las 23 h · tarde de juegos gratis y sin reserva · venta online en 3 plataformas · recomendación en persona | Reyes y vacaciones · juegos como plan sin pantallas · público de Maipú, Luján y Godoy Cruz que no quiere ir al centro · programa de fidelización propio |
+| Local de juegos en Maipú *(confirmar que no haya otro)* · abierto vie y sáb hasta las 23 h · tarde de juegos sin reserva (gratis en diciembre: sirve para que conozcan el local) · venta online en 3 plataformas · recomendación en persona | Reyes y vacaciones · juegos como plan sin pantallas · público de Maipú, Luján y Godoy Cruz que no quiere ir al centro · programa de fidelización propio |
 | **Debilidades** | **Amenazas** |
 | Cuenta chica y nueva · contenido muy de catálogo · pocos videos · sin cafetería ni membresía · horario acotado entre semana | Aquí Hay Dragones (más instalado, café, eventos y TCG) · precios de Mercado Libre · dólar e importados · baja de consumo en enero |
 
 ## 6. Objetivos SMART
 1. **Seguidores:** de 651 a 850 al 28/2/2027.
-2. **Comentarios:** de 0,8 a 3 por post en promedio durante enero.
+2. **Comentarios:** de 0,8 a 1,5 por post en promedio en enero y a 3 al 28/2/2027.
 3. **Consultas:** 15 por mes desde Instagram (WhatsApp/DM) en enero; etiqueta "Instagram" en WhatsApp Business.
 4. **Local:** 20 personas por mes en la tarde de juegos que llegan por Instagram (preguntar "¿cómo nos conociste?").
 
@@ -81,10 +81,11 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 | Local | Mostrar el lugar y la gente | Posts institucionales con fotos reales · tarde de juegos en publicación aparte |
 
 ## 8. Estrategia de contenido
-- **Mezcla objetivo:** 35% Marketing (productos, versus) · 40% Comunidad (reels, encuestas, humor) · 25% Institucional (local, equipo, detrás de escena).
+- **Mezcla objetivo (meta para febrero):** 35% Marketing (productos, versus) · 40% Comunidad (reels, encuestas, humor) · 25% Institucional (local, equipo, detrás de escena).
+- **Enero (transición):** se mantienen los temas aprobados, pero 2 o 3 posts de producto por semana pasan de carrusel a reel corto o foto con pregunta (sobre todo jueves versus y viernes amigos), porque el carrusel de producto es el formato que peor anda.
 - **Embudo:** arriba = reels de humor / "qué team sos"; medio = versus, listas por público, "fácil de explicar"; abajo = reseñas de clientes, "llegó", stock limitado.
 - **Copy:** hook corto → viñetas 🔹 → pregunta + pedido de guardar o etiquetar → links → local y horarios → 5 a 12 hashtags.
-- **Hashtags fijos:** #juegosdemesa #guaridadeltroll #juegosdemesamendoza #mendoza #maipu #boardgames #nochedejuegos + 1-2 del juego.
+- **Hashtags fijos:** #juegosdemesa #guaridadeltroll #juegosdemesamendoza #mendoza #maipu #boardgames #juegosdemesaargentina + 1-2 del juego. Sin hashtags de la tarde de juegos en los posts de producto (va en publicación aparte).
 - **Estilo visual:** paleta de la marca (verde oliva, marrón madera, carbón), fotos reales, misma tipografía.
 
 ## 9. Calendario
@@ -96,7 +97,18 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 - Responder DMs y comentarios en el día; no borrar los negativos, responderlos con respeto.
 - Una vez por mes: `python -m guarida.insights` y comparar contra los objetivos SMART.
 
+## Revisión 19/12 (decidido)
+1. **Mezcla vs. calendario:** enero quedaba ~78% de producto y en carrusel, el formato que peor anda. → 2 o 3 posts de producto por semana pasan a reel o foto con pregunta; 35/40/25 queda como meta para febrero.
+2. **Comentarios:** 3 en un mes era casi 4 veces más (ni los reels llegan: 1,7). → 1,5 en enero y 3 al 28/2.
+3. **Hashtag:** #nochedejuegos mezclaba la tarde de juegos con los posts de producto. → reemplazado por #juegosdemesaargentina (`content.BASE_TAGS`, captions del 20/12 en adelante).
+4. **Volumen vs. cuota de Canva** (9 posts por semana, de a un día): si no se llega, priorizar los de comunidad antes que otro carrusel.
+5. **Línea de base del local:** empezar ya a preguntar "¿cómo nos conociste?".
+6. **Tarde de juegos:** gratis en diciembre; desde enero $5.000 por persona (el precio no va en los posts de juegos).
+
 ## Pendientes
+- Aplicar el cambio de formato (reel/foto) a los posts de enero al armarlos en Canva.
 - Aprobar el agregado de enero (`data/plan-enero-2027.md`, local).
+- Confirmar que no haya otra tienda de juegos en Maipú.
 - Relevar a mano el Instagram de @aquihaydragonesarg y sumar otros competidores si hay.
-- Copia propia de la plantilla de Canva (Archivo → Hacer una copia) para volcar este plan.
+- Pegar la bio nueva y el link de Maps en el perfil.
+- Regenerar el token con `instagram_manage_insights` para medir alcance y guardados.
