@@ -1,6 +1,6 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (21/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (22/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
 - Productos en la base: 161 (nuevos hoy: 0, ya no están en la tienda: 0)
@@ -12,7 +12,10 @@
 | Doomlings | $55.000 | $40.000 | US$ 34.70 | US$ 24.92 | -28.2% | ok |
 | HEAT: Pedal to the Metal | $230.000 | $175.000 | US$ 145.11 | US$ 109.03 | -24.9% | ok |
 | Boticario | $25.000 | $20.000 | US$ 15.77 | US$ 12.46 | -21.0% | ok |
+| Coffee Rush Invierno | $120.000 | $110.000 | US$ 75.71 | US$ 68.54 | -9.5% | ok |
+| Unmatched Battle of Legends Vol. 1 | $110.000 | $102.000 | US$ 69.40 | US$ 63.55 | -8.4% | ok |
 | Garden Nation | $70.000 | $65.000 | US$ 44.16 | US$ 40.50 | -8.3% | ok |
+| Magical Athlete | $86.000 | $80.300 | US$ 54.26 | US$ 50.03 | -7.8% | ok |
 | Power Hungry Pets | $45.000 | $43.600 | US$ 28.39 | US$ 27.17 | -4.3% | ok |
 | Wingspan | $130.000 | $126.900 | US$ 82.02 | US$ 79.07 | -3.6% | ok |
 | Toy Battle | $80.000 | $79.800 | US$ 50.47 | US$ 49.72 | -1.5% | ok |
@@ -71,7 +74,6 @@
 | Evergreen | $130.000 | $131.300 | US$ 82.02 | US$ 81.81 | -0.3% | ok |
 | Unstable Unicorns | $87.000 | $87.900 | US$ 54.89 | US$ 54.77 | -0.2% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.53 | +0.1% | ok |
-| Unmatched Battle of Legends Vol. 1 | $110.000 | $112.000 | US$ 69.40 | US$ 69.78 | +0.5% | ok |
 | Código Secreto | $65.000 | $66.200 | US$ 41.01 | US$ 41.25 | +0.6% | ok |
 | King of Tokyo: Monster Box | $230.000 | $234.600 | US$ 145.11 | US$ 146.17 | +0.7% | ok |
 | Duelo por Cardia | $36.000 | $36.800 | US$ 22.71 | US$ 22.93 | +1.0% | ok |
@@ -96,11 +98,9 @@
 | The Hanging Gardens | $60.000 | $62.300 | US$ 37.85 | US$ 38.82 | +2.6% | ok |
 | Covenant | $100.000 | $103.900 | US$ 63.09 | US$ 64.74 | +2.6% | ok |
 | One Round? | $38.000 | $39.600 | US$ 23.97 | US$ 24.67 | +2.9% | ok |
-| Magical Athlete | $86.000 | $89.700 | US$ 54.26 | US$ 55.89 | +3.0% | ok |
 | Amigos de Mierda 2 | $20.000 | $20.900 | US$ 12.62 | US$ 13.02 | +3.2% | ok |
 | Rompecabezas Eibsee Lake - 1000 piezas | $40.000 | $41.800 | US$ 25.24 | US$ 26.04 | +3.2% | ok |
 | Zombicide Segunda Edición | $320.000 | $335.200 | US$ 201.89 | US$ 208.85 | +3.4% | ok |
-| Coffee Rush Invierno | $120.000 | $125.800 | US$ 75.71 | US$ 78.38 | +3.5% | ok |
 | Catan El Duelo: Eras Oscuras, Eras Doradas | $55.000 | $57.800 | US$ 34.70 | US$ 36.01 | +3.8% | ok |
 | El Monstruo de Colores | $75.000 | $78.900 | US$ 47.32 | US$ 49.16 | +3.9% | ok |
 | Las Mansiones de la Locura 2ª Edición | $350.000 | $368.700 | US$ 220.82 | US$ 229.72 | +4.0% | ok |
@@ -146,7 +146,6 @@
 | Pokémon TCG: Poké Ball Tin 2024 | $54.900 | $62.300 | US$ 34.31 | US$ 38.82 | +13.1% | ok |
 | Pokémon TCG: Dominio Delta - Blíster 3 Sobres (español) | $46.600 | $52.900 | US$ 29.12 | US$ 32.96 | +13.2% | ok |
 | Pokémon TCG: Trainer's Toolkit 2024 (inglés) | $124.800 | $142.000 | US$ 78.00 | US$ 88.47 | +13.4% | ok |
-| Experimento 626: un juego de travesuras alienígenas | $36.000 | $41.900 | US$ 22.71 | US$ 26.11 | +15.0% | ok |
 | The Gang | $36.000 | $41.900 | US$ 22.71 | US$ 26.11 | +15.0% | ok |
 | Got Five! | $60.000 | $69.990 | US$ 37.85 | US$ 43.61 | +15.2% | ok |
 | HDP Dibujame | $45.000 | $52.600 | US$ 28.39 | US$ 32.77 | +15.4% | ok |
@@ -165,6 +164,7 @@
 | Llamagedón | $45.000 | $65.000 | US$ 28.39 | US$ 40.50 | +42.7% | ok |
 | Cover Your Assets | $45.000 | $67.000 | US$ 28.39 | US$ 41.74 | +47.0% | ok |
 | Don't Get Stabbed! | $45.000 | $67.000 | US$ 28.39 | US$ 41.74 | +47.0% | ok |
+| Experimento 626: un juego de travesuras alienígenas | $36.000 | $55.000 | US$ 22.71 | US$ 34.27 | +50.9% | ok |
 | One Night Ultimate Werewolf | $45.000 | $70.000 | US$ 28.39 | US$ 43.61 | +53.6% | ok |
 | Rompecabezas Poppies Panorama – 1000 piezas | $40.000 | $67.000 | US$ 25.24 | US$ 41.74 | +65.4% | ok |
 | Rompecabezas Mosaic Tree of Life – 1000 piezas | $40.000 | $73.700 | US$ 25.24 | US$ 45.92 | +81.9% | ok |
