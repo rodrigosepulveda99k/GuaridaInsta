@@ -111,7 +111,7 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 3. **Fiestas:** del 24 al 31/12 el local abre de 10 a 13 h y se toman pedidos online hasta las 18 h (en los captions).
    El 23/12 pasa a guía de regalos por público (7 juegos con stock), con historias en secuencia el mismo día.
 4. **Reels:** 15 s con fotos reales y texto en pantalla (`guarida.reels`), se publican solos. Calendario:
-   22/12 El Monstruo de Colores (publicado) · 26/12 The Gang · 28/12 Hive Pocket · 30/12 Polilla Tramposa · 2/1 Sunrise Sunset.
+   22/12 El Monstruo de Colores (publicado) · 26/12 The Gang · 28/12 Hive Pocket · 30/12 Polilla Tramposa.
 5. **Imágenes con IA:** solo ilustraciones con el troll; nunca personas ni chicos realistas. Para "chicos sin pantallas",
    fotos reales de la tarde de juegos con permiso de los padres (o solo manos y mesa).
 6. **Comentarios y mensajes:** desde el 22/12, borradores automáticos de respuesta (`guarida.respuestas`); lo anterior no se responde.

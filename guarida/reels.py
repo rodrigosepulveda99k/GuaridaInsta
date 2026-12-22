@@ -84,15 +84,6 @@ REELS = [
       "🔹 Podés hacerlas desaparecer: tirarlas al piso, esconderlas en la manga...\n"
       "🔹 Pero el que hace de guardia puede acusarte. Si te atrapa, la pagás.",
       "¿QUIÉN ES EL MÁS TRAMPOSO DE TU FAMILIA?", "#polillatramposa #juegosenfamilia"),
-    R("2027-01-02", "Sunrise Sunset", [1],
-      [("HORUS\nCONTRA\nSETH", None, "Un duelo de cartas para 2"),
-       ("SUNRISE\nSUNSET", 0, "15 a 25 minutos"),
-       ("ANTICIPAR,\nENGAÑAR Y JUGAR\nEN EL MOMENTO\nJUSTO", 0, "Con información oculta")],
-      "Horus contra Seth: un duelo de cartas para dos ☀️🌙",
-      "🔹 Sunrise Sunset es un duelo de cartas con información oculta y mucha interacción.\n"
-      "🔹 La clave: anticipar, engañar y jugar en el momento justo.\n"
-      "🔹 Partidas de 15 a 25 minutos.",
-      "¿HORUS O SETH?", "#sunrisesunset #juegosparados"),
 ]
 
 # Historias en secuencia (tipo carrusel): se publican una detrás de otra el mismo día.
