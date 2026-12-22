@@ -107,7 +107,7 @@ ENTRIES = [
                       "Akrópolis", "El Señor de los Anillos: El destino de la Comunidad", "Sunrise Sunset"],
       "¿Te falta un regalo y es mañana?",
       "Decinos para quién es y te decimos cuál llevar. 🎁 Todos están en el local:\n"
-      "🔹 Para la familia con chicos: El Monstruo de Colores (cooperativo, desde 3 años) y Polilla Tramposa (acá hacer trampa está permitido).\n"
+      "🔹 Para la familia con chicos: El Monstruo de Colores (cooperativo, desde 4 años) y Polilla Tramposa (acá hacer trampa está permitido).\n"
       "🔹 Para regalarle a tu pareja: Hive Pocket (2 jugadores, 20 minutos, entra en el bolsillo).\n"
       "🔹 Para el grupo de amigos: The Gang (cooperativo, se explica en un minuto).\n"
       "🔹 Para el que ya tiene Catan: Akrópolis (fácil de explicar, difícil de dominar).\n"
