@@ -244,5 +244,18 @@ def main(argv: list[str] | None = None) -> int:
     return 0
 
 
+def check_replies() -> None:
+    """Comentarios y mensajes nuevos con borrador (solo en la PC: en Actions el estado no persiste)."""
+    if os.environ.get("GITHUB_ACTIONS"):
+        return
+    from guarida import respuestas
+    try:
+        respuestas.check(load_env(), alert)
+    except Exception as e:
+        log(f"no pude revisar comentarios y mensajes: {e}")
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    check_replies()
+    sys.exit(code)
