@@ -290,8 +290,8 @@ def showcase(heading, prods, idx):
     return img
 
 
-def single_showcase(p, idx):
-    """Una lámina, una foto: nombre, cantidad de piezas y la foto grande en tarjeta (sin mezclar estilos)."""
+def single_showcase(p, idx, sub=None):
+    """Una lámina, una foto: nombre, cantidad de piezas (o subtítulo) y la foto grande en tarjeta (sin mezclar estilos)."""
     from guarida.slides import _festive, _photo
     img = bg(idx + 1)
     _festive(img, p["name"])
@@ -299,8 +299,8 @@ def single_showcase(p, idx):
     logo(img, 36, 300)
     y = outlined(d, short_name(p["name"]).upper(), 120, 76, width=980)
     m = re.search(r"(\d+)\s*piezas", p["name"], re.I)
-    if m:
-        y = outlined(d, f"{m.group(1)} PIEZAS", y + 6, 46, _accent, 6, BOLD)
+    if m or sub:
+        y = outlined(d, sub.upper() if sub else f"{m.group(1)} PIEZAS", y + 6, 46, _accent, 6, BOLD)
     card = _photo(cover_file(p), (900, min(900, 1290 - y - 60)), grow=True)
     blend(img, card, (CAROUSEL[0] - card.width) // 2, y + 20 + max(0, (1290 - y - 20 - card.height) // 2))
     return img
@@ -350,7 +350,8 @@ def build_slides(entry, opened):
         return [cover(entry["hook"], prods, 0, entry.get("labels")), *panels, last]
     if kind == "galeria":
         by = {n: p for n, p in zip(names, prods)}
-        panels = [single_showcase(by[n], i) for i, n in enumerate(entry["singles"])]
+        subs = entry.get("subs", {})
+        panels = [single_showcase(by[n], i, subs.get(n)) for i, n in enumerate(entry["singles"])]
         return [cover(entry["hook"], [by[n] for n in entry["cover"]], 0), *panels, last]
     if kind == "cierre":
         return [cover(entry["hook"], prods, 0), last]
@@ -358,6 +359,9 @@ def build_slides(entry, opened):
 
 
 def local_line(date):
+    if date.year == 2026 and date.month == 12 and 24 <= date.day <= 31:
+        # Horario de fiestas (confirmado el 22/12/2026).
+        return "📍 Local 12, Paseo Alta Italia, Maipú\n🕕 Del 24 al 31 de diciembre: local de 10 a 13 h · pedidos online hasta las 18 h"
     return "📍 Local 12, Paseo Alta Italia, Maipú\n🕕 Lunes a jueves de 18 a 21 h · Viernes hasta las 23 h · Sábados de 10 a 23 h · Domingo cerrado"
 
 
@@ -395,7 +399,7 @@ def caption(entry, date):
     # La pregunta va antes del bloque comercial para que se lea y genere comentarios.
     return (
         f"{entry['hook']}\n\n{entry['intro']}\n\n"
-        f"{entry['question']} 👀\n{SAVE_CTA.get(entry['kind'], DEFAULT_SAVE_CTA)}\n\n"
+        f"{entry['question']} 👀\n{entry.get('save') or SAVE_CTA.get(entry['kind'], DEFAULT_SAVE_CTA)}\n\n"
         f"{links}\n\n"
         "💸 10% OFF por transferencia o efectivo\n"
         "💳 3 cuotas sin interés con tarjeta de crédito\n"

@@ -102,11 +102,29 @@ ENTRIES = [
     E(22, "lista", ["Evergreen", "Garden Nation", "El Jardin de Alicia"],     "Juegos tranquilos para después de cenar",
           "Tres juegos para jugar sin apuro. 🌳\n🔹 Evergreen: elegís biomas y plantás árboles evitando las sombras. De 1 a 4.\n🔹 Garden Nation: construís edificios y cumplís objetivos, eligiendo dónde y quién juega después. De 2 a 4.\n🔹 El Jardín de Alicia: armás tu jardín con losetas en unos 30 minutos. De 1 a 4.", "¿CUÁL ELEGÍS?",
       tags=["#juegostranquilos"]),
-    E(23, "lista", ["Taco, gato, cabra, queso, pizza", "Zombie Kittens", "Exploding Kittens"],
-      "Se explican en 2 minutos", "Tres juegos para jugar ya. 💥\n🔹 Taco, gato, cabra, queso, pizza: decís la secuencia y golpeás el mazo cuando coincide con la carta.\n🔹 Exploding Kittens: robás cartas y evitás al gato explosivo.\n🔹 Zombie Kittens: lo mismo, pero los eliminados pueden volver.",
-      "¿CUÁL JUGARÍAS?", tags=["#partygames"]),
-    E(24, "cierre", ["Coffee Rush Invierno", "Dixit", "Fantasma Blitz"], "¡Feliz Nochebuena!",
-      "Esta noche la mesa es para compartir. 🎄 Si después del brindis quedan ganas de jugar, estos andan bien con toda la familia:\n🔹 Coffee Rush Invierno: la cafetería navideña, contrarreloj.\n🔹 Dixit: imaginación pura, sin importar la edad.\n🔹 Fantasma Blitz: reflejos y risas en dos minutos.\n¡Felices fiestas de parte de La Guarida del Troll!",
+    # Guía de regalos por público (sin precios). Todos con stock en Tienda Nube al 22/12.
+    E(23, "galeria", ["El Monstruo de Colores", "Polilla Tramposa", "Hive Pocket Ultimate", "The Gang",
+                      "Akrópolis", "El Señor de los Anillos: El destino de la Comunidad", "Sunrise Sunset"],
+      "¿Te falta un regalo y es mañana?",
+      "Decinos para quién es y te decimos cuál llevar. 🎁 Todos están en el local:\n"
+      "🔹 Para la familia con chicos: El Monstruo de Colores (cooperativo, desde 3 años) y Polilla Tramposa (acá hacer trampa está permitido).\n"
+      "🔹 Para regalarle a tu pareja: Hive Pocket (2 jugadores, 20 minutos, entra en el bolsillo).\n"
+      "🔹 Para el grupo de amigos: The Gang (cooperativo, se explica en un minuto).\n"
+      "🔹 Para el que ya tiene Catan: Akrópolis (fácil de explicar, difícil de dominar).\n"
+      "🔹 Para el fan de El Señor de los Anillos: El Destino de la Comunidad.\n"
+      "🔹 Para alguien que nunca jugó: Sunrise Sunset (se aprende en una partida).\n"
+      "¿No te decidís? Escribinos y te recomendamos uno en un minuto.",
+      "¿PARA QUIÉN ES EL REGALO?", tags=["#regalos", "#navidad"],
+      save="🔖 Etiquetá a quien todavía no compró el regalo.",
+      cover=["El Monstruo de Colores", "Hive Pocket Ultimate", "Akrópolis"],
+      subs={"El Monstruo de Colores": "Para la familia con chicos", "Polilla Tramposa": "Para la familia con chicos",
+            "Hive Pocket Ultimate": "Para regalarle a tu pareja", "The Gang": "Para el grupo de amigos",
+            "Akrópolis": "Para el que ya tiene Catan", "El Señor de los Anillos: El destino de la Comunidad": "Para el fan de ESDLA",
+            "Sunrise Sunset": "Para alguien que nunca jugó"},
+      singles=["El Monstruo de Colores", "Polilla Tramposa", "Hive Pocket Ultimate", "The Gang",
+               "Akrópolis", "El Señor de los Anillos: El destino de la Comunidad", "Sunrise Sunset"]),
+    E(24, "cierre", ["Coffee Rush Invierno", "DIXIT Disney", "Fantasma Blitz"], "¡Feliz Nochebuena!",
+      "Esta noche la mesa es para compartir. 🎄 Si después del brindis quedan ganas de jugar, estos andan bien con toda la familia:\n🔹 Coffee Rush Invierno: la cafetería navideña, contrarreloj.\n🔹 Dixit Disney: imaginación pura con los personajes de siempre, sin importar la edad.\n🔹 Fantasma Blitz: reflejos y risas en dos minutos.\n¡Felices fiestas de parte de La Guarida del Troll!",
       "¿QUÉ JUGÁS HOY?", tags=["#navidad", "#nochebuena"]),
     E(25, "versus", ["Catan", "Aventureros al Tren"], "Catan vs Aventureros al Tren",
       "Si hoy llegó un clásico de regalo, seguro es uno de estos dos. 🎁🎲\n🔹 Catan: los dados dan recursos y negociás para construir. Mucha charla en la mesa. De 3 a 4, 60-75 min.\n🔹 Aventureros al Tren: juntás cartas de vagón y reclamás rutas. Más fácil de explicar. De 2 a 5, 30-60 min.",
