@@ -119,7 +119,7 @@ ENTRIES = [
       cover=["El Monstruo de Colores", "Hive Pocket Ultimate", "Akrópolis"],
       subs={"El Monstruo de Colores": "Para la familia con chicos", "Polilla Tramposa": "Para la familia con chicos",
             "Hive Pocket Ultimate": "Para regalarle a tu pareja", "The Gang": "Para el grupo de amigos",
-            "Akrópolis": "Para el que ya tiene Catan", "El Señor de los Anillos: El destino de la Comunidad": "Para el fan de ESDLA",
+            "Akrópolis": "Para el que ya tiene Catan", "El Señor de los Anillos: El destino de la Comunidad": "Para el fan de LOTR",
             "Sunrise Sunset": "Para alguien que nunca jugó"},
       singles=["El Monstruo de Colores", "Polilla Tramposa", "Hive Pocket Ultimate", "The Gang",
                "Akrópolis", "El Señor de los Anillos: El destino de la Comunidad", "Sunrise Sunset"]),
