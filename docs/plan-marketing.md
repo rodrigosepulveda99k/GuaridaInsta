@@ -105,7 +105,24 @@ Fuentes: aquihaydragones.com.ar (inicio, contacto, eventos, Socio Oro) y enmendo
 5. **Línea de base del local:** empezar ya a preguntar "¿cómo nos conociste?".
 6. **Tarde de juegos:** gratis en diciembre; desde enero $5.000 por persona (el precio no va en los posts de juegos).
 
+## Revisión 22/12 (decidido)
+1. **Nunca precios** en posts, reels, historias ni guías. Las guías de regalo van por público ("para quién es").
+2. **Ganchos con respuesta clara:** un problema del público + para quién es, cuánto dura, qué tan difícil es y dónde está.
+3. **Fiestas:** del 24 al 31/12 el local abre de 10 a 13 h y se toman pedidos online hasta las 18 h (en los captions).
+   El 23/12 pasa a guía de regalos por público (7 juegos con stock), con historias en secuencia el mismo día.
+4. **Reels:** 15 s con fotos reales y texto en pantalla (`guarida.reels`), se publican solos. Calendario:
+   22/12 El Monstruo de Colores (publicado) · 26/12 The Gang · 28/12 Hive Pocket · 30/12 Polilla Tramposa · 2/1 Sunrise Sunset.
+5. **Imágenes con IA:** solo ilustraciones con el troll; nunca personas ni chicos realistas. Para "chicos sin pantallas",
+   fotos reales de la tarde de juegos con permiso de los padres (o solo manos y mesa).
+6. **Comentarios y mensajes:** desde el 22/12, borradores automáticos de respuesta (`guarida.respuestas`); lo anterior no se responde.
+7. **30/12:** Brass (ludoteca, no se vende) reemplazado por Ark Nova.
+
 ## Pendientes
+- Grabar fotos o videos reales de partidas en el local: los reels hoy solo tienen fotos de la caja.
+- Al subir cada reel, Instagram no deja elegir música por la API: si se quiere audio, agregarlo desde la app.
+- Aclarar el post del 14/12 ("Tan solo por $5000 por persona"): el plan dice que en diciembre la tarde de juegos es gratis.
+- Plan de enero: 6/1 La Escalera Encantada está sin stock; El Monstruo de Colores se repite el 6/1 y el 27/1.
+- Canva: las copias del 23, 24 y 30/12 tienen las láminas viejas (lo que se publica sale del repo).
 - Validar en Canva el cambio de formato (reel/foto) de los posts de enero, día por día.
 - Seguir de cerca si abre otra tienda de juegos en Maipú (por ahora no hay datos).
 - Regenerar el token con `instagram_manage_insights` para medir alcance y guardados.

@@ -255,7 +255,18 @@ def check_replies() -> None:
         log(f"no pude revisar comentarios y mensajes: {e}")
 
 
+def publish_extras() -> None:
+    """Reels e historias programados para hoy (guarida.reels)."""
+    from guarida import reels
+    try:
+        reels.publish_today(date.today().isoformat())
+    except Exception as e:
+        log(f"reels/historias: {e}")
+        alert(f"No se pudo publicar el reel o las historias de hoy: {str(e)[:150]}", load_env())
+
+
 if __name__ == "__main__":
     code = main()
+    publish_extras()
     check_replies()
     sys.exit(code)

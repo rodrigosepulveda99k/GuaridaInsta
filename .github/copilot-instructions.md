@@ -5,8 +5,8 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
 ## Textos de los posts
 - Tono simple, cercano y claro; poca repetición. Español de Mendoza, sin lunfardo fuerte ni malas palabras.
 - Estructura: hook corto, intro con viñetas 🔹, pregunta de cierre.
-- Sin precios en los posts. Línea de producto: `🛒 Nombre: url`.
-- Siempre la línea del local con dirección y horarios (`content.local_line()`): lunes a jueves 18 a 21 h, viernes hasta las 23 h, sábados 10 a 23 h, domingo cerrado.
+- NUNCA precios en posts, reels, historias ni guías de regalo (pedido del usuario, 22/12). Las guías se arman por público (para quién es), no por presupuesto. Línea de producto: `🛒 Nombre: url`.
+- Siempre la línea del local con dirección y horarios (`content.local_line()`): lunes a jueves 18 a 21 h, viernes hasta las 23 h, sábados 10 a 23 h, domingo cerrado. Del 24 al 31/12/2026: local de 10 a 13 h y pedidos online hasta las 18 h (ya está en `local_line`).
 - Usar datos verificados y reseñas reales; incluir comparaciones y diferencias entre juegos.
 - Investigar los componentes de cada juego (qué trae la caja) antes de escribir o diseñar. No inventar.
 - Juegos con historia (ej. Mansiones de la Locura): armar posts narrativos.
@@ -30,7 +30,10 @@ Tienda: La Guarida del Troll. Local 12, Paseo Alta Italia, Maipú, Mendoza. Vent
 - Canva: las fotos subidas por la API (create-upload-url) no aparecen en "Subidos" y no se pueden mover a carpetas; se usan por ID (`data/canva_fotos.json`). Para tenerlas ordenadas en Canva, arrastrar a mano las carpetas de `assets\canva\fotos-por-juego` (nombre exacto de la tienda; los ":" quedan como " -" porque Windows no los acepta).
 
 ## Publicación
-- No publicar ni hacer push sin aprobación del usuario. La publicación automática está desactivada (tarea `GuaridaInstagramDiario` y workflow "Publicar en Instagram", id 437141330).
+- No publicar ni hacer push sin aprobación del usuario.
+- Publicación automática ACTIVA (desde 3/12): el workflow "Publicar en Instagram" y la tarea `GuaridaInstagramDiario` de la PC corren `python -m guarida.scheduler` desde las 13 h. Publican el carrusel del día (`data/calendar.json`), el reel del día y las historias en secuencia (`guarida.reels`, `data/calendar/reels.json`; las historias solo desde la PC). Para cambiar un día: `plan.py`, regenerar ese día y hacer push antes de las 13 h.
+- Reels: 15 s con fotos reales y datos de la descripción de la tienda (`python -m guarida.reels --build`). Ganchos con un problema del público y respuesta clara. Imágenes con IA solo en estilo ilustración (el troll); nunca personas o chicos realistas.
+- Comentarios y mensajes: `python -m guarida.respuestas` (la tarea de la PC lo corre cada 30 min) deja borradores; nada se envía sin `--send`. Lo anterior al 22/12 no se responde.
 - El calendario (días, orden, textos) está bien armado. El diseño de las imágenes generadas con Python NO se publica: solo se publica lo diseñado en Canva y revisado por el usuario. Sin su aprobación en Canva, no se activa ni se publica ningún día.
 - Canva se hace de a un día por vez, según la cuota. Las láminas de Python sirven de borrador/base; los diseños viejos van a la carpeta "Borradores ilustrados (descartados)".
 - Cuidado con duplicados: el post del 2/12 ya está publicado; si cambia el hook de un día ya publicado, podría republicarse.

@@ -45,3 +45,22 @@ def test_new_items_get_draft_and_alert_once(tmp_path, monkeypatch):
     assert respuestas.check({"x": 1}, alerts.append) == 0  # ya conocido: no se repite
     assert len(alerts) == 1
     assert json.loads(f.read_text(encoding="utf-8"))["pendientes"]["c1"]["auto"] is True
+
+
+def test_reel_captions_have_no_prices():
+    from guarida import reels
+    for r in reels.REELS:
+        assert "$" not in reels.caption(r)
+
+
+def test_reels_publish_today_skips_done(tmp_path, monkeypatch):
+    from guarida import reels
+    idx = tmp_path / "reels.json"
+    idx.write_text(json.dumps([{"date": "2026-12-26", "kind": "reel", "file": "x.mp4", "caption": "hola"}]),
+                   encoding="utf-8")
+    monkeypatch.setattr(reels, "INDEX", idx)
+    st = tmp_path / "st.json"
+    st.write_text(json.dumps({"2026-12-26:reel": "1"}), encoding="utf-8")
+    monkeypatch.setattr(reels, "publish_reel", lambda *a: pytest.fail("ya estaba publicado"))
+    assert reels.publish_today("2026-12-26", {"x": 1}, st) == []
+    assert reels.publish_today("2026-12-27", {"x": 1}, st) == []
