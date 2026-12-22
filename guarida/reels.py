@@ -27,6 +27,9 @@ DIR = DATA / "calendar" / "reels"
 INDEX = DATA / "calendar" / "reels.json"
 W, H, FPS = 1080, 1920, 30
 OLIVE, DARK, CREAM, CHAR = (83, 103, 44), (36, 26, 18), (245, 242, 232), (36, 26, 18)
+# Fondos (pedido del usuario, 22/12): alternar, no siempre verde. Degradé del color hacia uno más oscuro.
+FONDOS = {"verde": (83, 103, 44), "marron": (152, 108, 69), "marron_oscuro": (74, 52, 34),
+          "piedra": (93, 92, 89), "negro": (28, 28, 28), "gris": (120, 120, 116)}
 ACCENT = (214, 196, 120)
 IMPACT = r"C:\Windows\Fonts\impact.ttf"
 BOLD = r"C:\Windows\Fonts\segoeuib.ttf"
@@ -35,8 +38,8 @@ logger = get_logger("reels", DATA / "scheduler.log")
 TAGS = "#juegosdemesa #guaridadeltroll #juegosdemesamendoza #mendoza #maipu #boardgames #juegosdemesaargentina"
 
 
-def R(day, product, photos, scenes, hook, intro, question, tags=""):
-    return {"date": day, "product": product, "photos": photos, "scenes": scenes, "hook": hook,
+def R(day, product, photos, scenes, hook, intro, question, tags="", fondo="verde"):
+    return {"date": day, "product": product, "photos": photos, "scenes": scenes, "hook": hook, "fondo": fondo,
             "intro": intro, "question": question, "tags": tags}
 
 
@@ -51,7 +54,7 @@ REELS = [
       "🔹 El Monstruo de Colores es cooperativo: todos ayudan al Monstruo a descubrir sus emociones.\n"
       "🔹 Para ganar cada ficha, contás una historia o algo que te pasó con esa emoción.\n"
       "🔹 Recomendado desde 4 años, para jugar en familia.",
-      "¿LO JUGARÍAN EN TU CASA?", "#juegosenfamilia #sinpantallas"),
+      "¿LO JUGARÍAN EN TU CASA?", "#juegosenfamilia #sinpantallas", fondo="verde"),
     R("2026-12-26", "The Gang", [1],
       [("PÓKER...\nPERO JUGANDO\nTODOS JUNTOS", None, "Y sin poder hablar"),
        ("THE GANG", 0, "De 3 a 6 · 20 minutos · desde 10 años"),
@@ -62,7 +65,7 @@ REELS = [
       "🔹 Cada uno toma una ficha según cree que está su mano comparada con la del resto. No se puede hablar.\n"
       "🔹 Si al final todos acertaron, el robo sale bien y la banda va por golpes más difíciles.\n"
       "Fue uno de los recomendados del Kennerspiel des Jahres 2025. De 3 a 6 jugadores, unos 20 minutos.",
-      "¿CON QUIÉN ARMARÍAS LA BANDA?", "#thegang #partygames"),
+      "¿CON QUIÉN ARMARÍAS LA BANDA?", "#thegang #partygames", fondo="negro"),
     R("2026-12-28", "Hive Pocket Ultimate", [1],
       [("¿SIEMPRE\nTERMINAN\nVIENDO SERIES?", None, "Un plan para dos"),
        ("HIVE POCKET", 0, "2 jugadores · 20 minutos"),
@@ -73,7 +76,7 @@ REELS = [
       "🔹 Es portátil: se juega en cualquier mesa.\n"
       "🔹 La versión Ultimate trae todas las expansiones: el Mosquito, la Mariquita y la Cochinilla.\n"
       "2 jugadores, 20 minutos, desde 9 años.",
-      "¿QUIÉN GANA EN TU CASA?", "#hive #juegosparados"),
+      "¿QUIÉN GANA EN TU CASA?", "#hive #juegosparados", fondo="marron"),
     R("2026-12-30", "Polilla Tramposa", [1, 2],
       [("EL ÚNICO JUEGO\nDONDE HACER\nTRAMPA ESTÁ\nPERMITIDO", None, ""),
        ("POLILLA\nTRAMPOSA", 0, ""),
@@ -83,13 +86,13 @@ REELS = [
       "🔹 En Polilla Tramposa tenés que quedarte sin cartas.\n"
       "🔹 Podés hacerlas desaparecer: tirarlas al piso, esconderlas en la manga...\n"
       "🔹 Pero el que hace de guardia puede acusarte. Si te atrapa, la pagás.",
-      "¿QUIÉN ES EL MÁS TRAMPOSO DE TU FAMILIA?", "#polillatramposa #juegosenfamilia"),
+      "¿QUIÉN ES EL MÁS TRAMPOSO DE TU FAMILIA?", "#polillatramposa #juegosenfamilia", fondo="gris"),
 ]
 
 # Historias en secuencia (tipo carrusel): se publican una detrás de otra el mismo día.
 # Cada lámina: (texto grande, producto o None, texto chico).
 STORIES = [
-    {"date": "2026-12-23", "slides": [
+    {"date": "2026-12-23", "fondo": "marron_oscuro", "slides": [
         ("¿TE FALTA\nUN REGALO?", None, "Te decimos cuál llevar según para quién es"),
         ("PARA LA FAMILIA\nCON CHICOS", "El Monstruo de Colores", "El Monstruo de Colores · desde 4 años"),
         ("PARA LA FAMILIA\nCON CHICOS", "Polilla Tramposa", "Polilla Tramposa · hacer trampa está permitido"),
@@ -109,9 +112,11 @@ def _font(face, size):
     return ImageFont.truetype(face, size)
 
 
-def _bg():
+def _bg(fondo: str = "verde"):
+    top = FONDOS[fondo]
+    bottom = tuple(int(c * 0.45) for c in top)
     mask = Image.linear_gradient("L").resize((W, H))
-    return Image.composite(Image.new("RGB", (W, H), DARK), Image.new("RGB", (W, H), OLIVE), mask)
+    return Image.composite(Image.new("RGB", (W, H), bottom), Image.new("RGB", (W, H), top), mask)
 
 
 def _wrap(d, s, f, maxw):
@@ -209,7 +214,7 @@ def render_reel(reel: dict, out: Path) -> Path:
     n = 3 * FPS  # 3 s por escena
     for draw in scenes:
         for i in range(n):
-            img = _bg()
+            img = _bg(reel.get("fondo", "verde"))
             draw(img, i / n)
             if i < 6:
                 img = Image.blend(Image.new("RGB", (W, H), DARK), img, (i + 1) / 7)
@@ -220,8 +225,8 @@ def render_reel(reel: dict, out: Path) -> Path:
     return out
 
 
-def render_story(big, product, small) -> Image.Image:
-    img = _bg()
+def render_story(big, product, small, fondo="verde") -> Image.Image:
+    img = _bg(fondo)
     d = ImageDraw.Draw(img)
     if product is None:
         _logo(img, 260, 520)
@@ -257,7 +262,7 @@ def build() -> None:
         files = []
         for i, sl in enumerate(s["slides"], 1):
             p = DIR / f"{s['date']}_historia_{i}.jpg"
-            render_story(*sl).save(p, "JPEG", quality=92)
+            render_story(*sl, fondo=s.get("fondo", "verde")).save(p, "JPEG", quality=92)
             files.append(p.relative_to(ROOT).as_posix())
         index.append({"date": s["date"], "kind": "historias", "files": files})
         print(s["date"], "historias", len(files))
