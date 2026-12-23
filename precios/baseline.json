@@ -967,6 +967,114 @@
    "ars": 46900.0,
    "usd": 29.31,
    "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/azul-1yo10/": {
+   "name": "Azul",
+   "ars": 127900.0,
+   "usd": 79.69,
+   "in_stock": false
+  },
+  "https://www.guaridadeltroll.com.ar/productos/azul-jardin-de-la-reina-14lil/": {
+   "name": "Azul: Jardín de la Reina",
+   "ars": 125600.0,
+   "usd": 78.26,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/circadia-1o69j/": {
+   "name": "Circadia",
+   "ars": 49900.0,
+   "usd": 31.09,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/exploding-kittens-el-bien-contra-el-mal-10h4c/": {
+   "name": "Exploding Kittens: El Bien contra el Mal",
+   "ars": 65900.0,
+   "usd": 41.06,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/garras-en-juego-jso0f/": {
+   "name": "Garras en Juego",
+   "ars": 40900.0,
+   "usd": 25.48,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/king-of-tokyo-godzilla-1f08w/": {
+   "name": "King of Tokyo: Godzilla",
+   "ars": 195600.0,
+   "usd": 121.87,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/la-comunidad-del-anillo-el-juego-de-bazas-fidy9/": {
+   "name": "La Comunidad del Anillo: el juego de bazas",
+   "ars": 59900.0,
+   "usd": 37.32,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/luz-13aon/": {
+   "name": "Luz",
+   "ars": 47800.0,
+   "usd": 29.78,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/mazescape-noir-dcpl3/": {
+   "name": "Mazescape Noir",
+   "ars": 42900.0,
+   "usd": 26.73,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/pandemic-1847y/": {
+   "name": "Pandemic",
+   "ars": 155000.0,
+   "usd": 96.57,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/rock-hard-1977-niuc6/": {
+   "name": "Rock Hard: 1977",
+   "ars": 230000.0,
+   "usd": 143.3,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/splendor-nueva-edicion-emddv/": {
+   "name": "Splendor (nueva edición)",
+   "ars": 98800.0,
+   "usd": 61.56,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-white-castle-boeki-expansion-enfkn/": {
+   "name": "The White Castle: Bōeki (expansión)",
+   "ars": 39900.0,
+   "usd": 24.86,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/the-white-castle-gqr8f/": {
+   "name": "The White Castle",
+   "ars": 94900.0,
+   "usd": 59.13,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-battle-of-legends-vol-2-1bxw9/": {
+   "name": "Unmatched Battle of Legends Vol. 2",
+   "ars": 165200.0,
+   "usd": 102.93,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-houdini-vs-el-genio-qjx29/": {
+   "name": "Unmatched: Houdini vs el Genio",
+   "ars": 104500.0,
+   "usd": 65.11,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-slings-arrows-h6gn2/": {
+   "name": "Unmatched: Slings & Arrows",
+   "ars": 165000.0,
+   "usd": 102.8,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/unmatched-suns-origin-py6cm/": {
+   "name": "Unmatched: Sun's Origin",
+   "ars": 104500.0,
+   "usd": 65.11,
+   "in_stock": true
   }
  }
 }

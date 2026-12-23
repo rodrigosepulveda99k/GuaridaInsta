@@ -1,9 +1,9 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (22/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (23/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
-- Productos en la base: 161 (nuevos hoy: 0, ya no están en la tienda: 0)
+- Productos en la base: 179 (nuevos hoy: 18, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 0**
 
@@ -34,6 +34,7 @@
 | Aventureros al Tren EUROPA | $120.000 | $120.000 | US$ 75.71 | US$ 74.77 | -1.2% | ok |
 | Cofre de Baratijas | $46.000 | $46.000 | US$ 29.02 | US$ 28.66 | -1.2% | ok |
 | 7 Wonders Duel | $110.000 | $110.000 | US$ 69.40 | US$ 68.54 | -1.2% | ok |
+| Coffee Rush | $110.000 | $110.000 | US$ 69.40 | US$ 68.54 | -1.2% | ok |
 | DIXIT Disney | $100.000 | $100.000 | US$ 63.09 | US$ 62.31 | -1.2% | ok |
 | Everdell (Muestra) | $100.000 | $100.000 | US$ 63.09 | US$ 62.31 | -1.2% | ok |
 | Sushi Go! | $29.500 | $29.500 | US$ 18.61 | US$ 18.38 | -1.2% | ok |
@@ -72,7 +73,26 @@
 | Quickstop Familia | $46.900 | $46.900 | US$ 29.31 | US$ 29.22 | -0.3% | ok |
 | Dungeons & Drinks | $41.900 | $41.900 | US$ 26.19 | US$ 26.11 | -0.3% | ok |
 | Evergreen | $130.000 | $131.300 | US$ 82.02 | US$ 81.81 | -0.3% | ok |
+| Sagrada | $100.000 | $101.000 | US$ 63.09 | US$ 62.93 | -0.3% | ok |
 | Unstable Unicorns | $87.000 | $87.900 | US$ 54.89 | US$ 54.77 | -0.2% | ok |
+| Azul | $127.900 | $127.900 | US$ 79.69 | US$ 79.69 | +0.0% | ok |
+| Azul: Jardín de la Reina | $125.600 | $125.600 | US$ 78.26 | US$ 78.26 | +0.0% | ok |
+| Circadia | $49.900 | $49.900 | US$ 31.09 | US$ 31.09 | +0.0% | ok |
+| Exploding Kittens: El Bien contra el Mal | $65.900 | $65.900 | US$ 41.06 | US$ 41.06 | +0.0% | ok |
+| Garras en Juego | $40.900 | $40.900 | US$ 25.48 | US$ 25.48 | +0.0% | ok |
+| King of Tokyo: Godzilla | $195.600 | $195.600 | US$ 121.87 | US$ 121.87 | +0.0% | ok |
+| La Comunidad del Anillo: el juego de bazas | $59.900 | $59.900 | US$ 37.32 | US$ 37.32 | +0.0% | ok |
+| Luz | $47.800 | $47.800 | US$ 29.78 | US$ 29.78 | +0.0% | ok |
+| Mazescape Noir | $42.900 | $42.900 | US$ 26.73 | US$ 26.73 | +0.0% | ok |
+| Pandemic | $155.000 | $155.000 | US$ 96.57 | US$ 96.57 | +0.0% | ok |
+| Rock Hard: 1977 | $230.000 | $230.000 | US$ 143.30 | US$ 143.30 | +0.0% | ok |
+| Splendor (nueva edición) | $98.800 | $98.800 | US$ 61.56 | US$ 61.56 | +0.0% | ok |
+| The White Castle: Bōeki (expansión) | $39.900 | $39.900 | US$ 24.86 | US$ 24.86 | +0.0% | ok |
+| The White Castle | $94.900 | $94.900 | US$ 59.13 | US$ 59.13 | +0.0% | ok |
+| Unmatched Battle of Legends Vol. 2 | $165.200 | $165.200 | US$ 102.93 | US$ 102.93 | +0.0% | ok |
+| Unmatched: Houdini vs el Genio | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
+| Unmatched: Slings & Arrows | $165.000 | $165.000 | US$ 102.80 | US$ 102.80 | +0.0% | ok |
+| Unmatched: Sun's Origin | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.53 | +0.1% | ok |
 | Código Secreto | $65.000 | $66.200 | US$ 41.01 | US$ 41.25 | +0.6% | ok |
 | King of Tokyo: Monster Box | $230.000 | $234.600 | US$ 145.11 | US$ 146.17 | +0.7% | ok |
@@ -100,6 +120,7 @@
 | One Round? | $38.000 | $39.600 | US$ 23.97 | US$ 24.67 | +2.9% | ok |
 | Amigos de Mierda 2 | $20.000 | $20.900 | US$ 12.62 | US$ 13.02 | +3.2% | ok |
 | Rompecabezas Eibsee Lake - 1000 piezas | $40.000 | $41.800 | US$ 25.24 | US$ 26.04 | +3.2% | ok |
+| El Taller de Papá Noel | $57.800 | $59.900 | US$ 36.12 | US$ 37.32 | +3.3% | ok |
 | Zombicide Segunda Edición | $320.000 | $335.200 | US$ 201.89 | US$ 208.85 | +3.4% | ok |
 | Catan El Duelo: Eras Oscuras, Eras Doradas | $55.000 | $57.800 | US$ 34.70 | US$ 36.01 | +3.8% | ok |
 | El Monstruo de Colores | $75.000 | $78.900 | US$ 47.32 | US$ 49.16 | +3.9% | ok |
@@ -112,8 +133,6 @@
 | Ultra Pro Protector Eclipse Blanco x50 | $13.832 | $14.600 | US$ 8.64 | US$ 9.10 | +5.3% | ok |
 | Dragon Shield Card Codex 160 - Iron Grey | $56.000 | $59.600 | US$ 35.00 | US$ 37.13 | +6.1% | ok |
 | Sushi GO Party | $58.000 | $62.300 | US$ 36.59 | US$ 38.82 | +6.1% | ok |
-| El Taller de Papá Noel | $57.800 | $61.600 | US$ 36.12 | US$ 38.38 | +6.3% | ok |
-| Sagrada | $100.000 | $107.800 | US$ 63.09 | US$ 67.17 | +6.5% | ok |
 | Zombie Kittens | $45.000 | $48.600 | US$ 28.39 | US$ 30.28 | +6.7% | ok |
 | Carrera Loca | $130.000 | $140.500 | US$ 82.02 | US$ 87.54 | +6.7% | ok |
 | Taco Gato Cabra Queso Pizza Impermeable | $35.000 | $37.900 | US$ 22.08 | US$ 23.61 | +6.9% | ok |
@@ -123,7 +142,6 @@
 | Iceberg | $55.000 | $60.000 | US$ 34.70 | US$ 37.38 | +7.7% | ok |
 | The White Castle Duel | $55.000 | $60.000 | US$ 34.70 | US$ 37.38 | +7.7% | ok |
 | Harmonies | $120.000 | $130.900 | US$ 75.71 | US$ 81.56 | +7.7% | ok |
-| Coffee Rush | $110.000 | $120.000 | US$ 69.40 | US$ 74.77 | +7.7% | ok |
 | Dnup | $36.000 | $39.300 | US$ 22.71 | US$ 24.49 | +7.8% | ok |
 | CATAN AMP. 5-6 JUG. | $60.500 | $66.200 | US$ 38.17 | US$ 41.25 | +8.1% | ok |
 | Survive the Island | $100.000 | $109.900 | US$ 63.09 | US$ 68.47 | +8.5% | ok |
@@ -159,7 +177,6 @@
 | Brass | $200.000 | $268.100 | US$ 126.18 | US$ 167.04 | +32.4% | ok |
 | King of Tokyo | $100.000 | $136.000 | US$ 63.09 | US$ 84.74 | +34.3% | ok |
 | Rompecabezas Color Cactus – 1000 piezas | $40.000 | $57.000 | US$ 25.24 | US$ 35.51 | +40.7% | ok |
-| Flip 7 | $35.000 | $49.900 | US$ 22.08 | US$ 31.09 | +40.8% | ok |
 | Face Change | $35.000 | $50.000 | US$ 22.08 | US$ 31.15 | +41.1% | ok |
 | Llamagedón | $45.000 | $65.000 | US$ 28.39 | US$ 40.50 | +42.7% | ok |
 | Cover Your Assets | $45.000 | $67.000 | US$ 28.39 | US$ 41.74 | +47.0% | ok |
@@ -167,6 +184,7 @@
 | Experimento 626: un juego de travesuras alienígenas | $36.000 | $55.000 | US$ 22.71 | US$ 34.27 | +50.9% | ok |
 | One Night Ultimate Werewolf | $45.000 | $70.000 | US$ 28.39 | US$ 43.61 | +53.6% | ok |
 | Rompecabezas Poppies Panorama – 1000 piezas | $40.000 | $67.000 | US$ 25.24 | US$ 41.74 | +65.4% | ok |
+| Flip 7 | $35.000 | $59.990 | US$ 22.08 | US$ 37.38 | +69.3% | ok |
 | Rompecabezas Mosaic Tree of Life – 1000 piezas | $40.000 | $73.700 | US$ 25.24 | US$ 45.92 | +81.9% | ok |
 | Rompecabezas Emerald Peacock – 1000 piezas | $40.000 | $74.500 | US$ 25.24 | US$ 46.42 | +83.9% | ok |
 | Terraforming mars: El juego de dados | $35.000 | $86.000 | US$ 22.08 | US$ 53.58 | +142.7% | ok |
