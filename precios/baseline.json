@@ -1075,6 +1075,24 @@
    "ars": 104500.0,
    "usd": 65.11,
    "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/hitster-1my7t/": {
+   "name": "Hitster",
+   "ars": 72900.0,
+   "usd": 45.42,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/saboteur-13yje/": {
+   "name": "Saboteur",
+   "ars": 38900.0,
+   "usd": 24.24,
+   "in_stock": true
+  },
+  "https://www.guaridadeltroll.com.ar/productos/tinderblox-tja3d/": {
+   "name": "Tinderblox",
+   "ars": 38900.0,
+   "usd": 24.24,
+   "in_stock": true
   }
  }
 }

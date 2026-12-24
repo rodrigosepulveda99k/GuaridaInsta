@@ -1,9 +1,9 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (23/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (24/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
-- Productos en la base: 179 (nuevos hoy: 18, ya no están en la tienda: 0)
+- Productos en la base: 182 (nuevos hoy: 3, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 0**
 
@@ -25,7 +25,6 @@
 | Agricola | $170.000 | $170.000 | US$ 107.26 | US$ 105.92 | -1.2% | ok |
 | King of Tokio - Duel | $85.000 | $85.000 | US$ 53.63 | US$ 52.96 | -1.2% | ok |
 | Take Time | $80.000 | $80.000 | US$ 50.47 | US$ 49.84 | -1.2% | ok |
-| 7 Wonders edición Estándar | $160.000 | $160.000 | US$ 100.95 | US$ 99.69 | -1.2% | ok |
 | Carcassonne Big Box (Muestra) | $160.000 | $160.000 | US$ 100.95 | US$ 99.69 | -1.2% | ok |
 | Bitoku + Expansión | $200.000 | $200.000 | US$ 126.18 | US$ 124.61 | -1.2% | ok |
 | Alhambra | $60.000 | $60.000 | US$ 37.85 | US$ 37.38 | -1.2% | ok |
@@ -93,6 +92,9 @@
 | Unmatched: Houdini vs el Genio | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
 | Unmatched: Slings & Arrows | $165.000 | $165.000 | US$ 102.80 | US$ 102.80 | +0.0% | ok |
 | Unmatched: Sun's Origin | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
+| Hitster | $72.900 | $72.900 | US$ 45.42 | US$ 45.42 | +0.0% | ok |
+| Saboteur | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
+| Tinderblox | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.53 | +0.1% | ok |
 | Código Secreto | $65.000 | $66.200 | US$ 41.01 | US$ 41.25 | +0.6% | ok |
 | King of Tokyo: Monster Box | $230.000 | $234.600 | US$ 145.11 | US$ 146.17 | +0.7% | ok |
@@ -174,6 +176,7 @@
 | Alce Agrupa Caos - Una Aventura Salvaje | $35.000 | $42.500 | US$ 22.08 | US$ 26.48 | +19.9% | ok |
 | Spooky Tower | $70.000 | $86.500 | US$ 44.16 | US$ 53.89 | +22.0% | ok |
 | Código Secreto: Regreso a Hogwarts | $77.500 | $95.900 | US$ 48.90 | US$ 59.75 | +22.2% | ok |
+| 7 Wonders edición Estándar | $160.000 | $200.000 | US$ 100.95 | US$ 124.61 | +23.4% | ok |
 | Brass | $200.000 | $268.100 | US$ 126.18 | US$ 167.04 | +32.4% | ok |
 | King of Tokyo | $100.000 | $136.000 | US$ 63.09 | US$ 84.74 | +34.3% | ok |
 | Rompecabezas Color Cactus – 1000 piezas | $40.000 | $57.000 | US$ 25.24 | US$ 35.51 | +40.7% | ok |
