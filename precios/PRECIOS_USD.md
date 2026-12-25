@@ -1,9 +1,9 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (24/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (25/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
-- Productos en la base: 182 (nuevos hoy: 3, ya no están en la tienda: 0)
+- Productos en la base: 182 (nuevos hoy: 0, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 0**
 
