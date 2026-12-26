@@ -1,6 +1,6 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (25/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (26/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
 - Productos en la base: 182 (nuevos hoy: 0, ya no están en la tienda: 0)
@@ -80,7 +80,6 @@
 | Exploding Kittens: El Bien contra el Mal | $65.900 | $65.900 | US$ 41.06 | US$ 41.06 | +0.0% | ok |
 | Garras en Juego | $40.900 | $40.900 | US$ 25.48 | US$ 25.48 | +0.0% | ok |
 | King of Tokyo: Godzilla | $195.600 | $195.600 | US$ 121.87 | US$ 121.87 | +0.0% | ok |
-| La Comunidad del Anillo: el juego de bazas | $59.900 | $59.900 | US$ 37.32 | US$ 37.32 | +0.0% | ok |
 | Luz | $47.800 | $47.800 | US$ 29.78 | US$ 29.78 | +0.0% | ok |
 | Mazescape Noir | $42.900 | $42.900 | US$ 26.73 | US$ 26.73 | +0.0% | ok |
 | Pandemic | $155.000 | $155.000 | US$ 96.57 | US$ 96.57 | +0.0% | ok |
@@ -124,6 +123,7 @@
 | Rompecabezas Eibsee Lake - 1000 piezas | $40.000 | $41.800 | US$ 25.24 | US$ 26.04 | +3.2% | ok |
 | El Taller de Papá Noel | $57.800 | $59.900 | US$ 36.12 | US$ 37.32 | +3.3% | ok |
 | Zombicide Segunda Edición | $320.000 | $335.200 | US$ 201.89 | US$ 208.85 | +3.4% | ok |
+| La Comunidad del Anillo: el juego de bazas | $59.900 | $62.000 | US$ 37.32 | US$ 38.63 | +3.5% | ok |
 | Catan El Duelo: Eras Oscuras, Eras Doradas | $55.000 | $57.800 | US$ 34.70 | US$ 36.01 | +3.8% | ok |
 | El Monstruo de Colores | $75.000 | $78.900 | US$ 47.32 | US$ 49.16 | +3.9% | ok |
 | Las Mansiones de la Locura 2ª Edición | $350.000 | $368.700 | US$ 220.82 | US$ 229.72 | +4.0% | ok |
