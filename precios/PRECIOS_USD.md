@@ -1,21 +1,19 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (26/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (27/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
 - Productos en la base: 182 (nuevos hoy: 0, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
-- **Productos en alerta: 0**
+- **Productos en alerta: 1**
 
 | Producto | ARS base | ARS hoy | USD base | USD hoy | Variación | Estado |
 |---|---:|---:|---:|---:|---:|---|
+| Coffee Rush Invierno | $120.000 | $0 | US$ 75.71 | US$ 0.00 | -100.0% | ⚠️ ALERTA |
 | Doomlings | $55.000 | $40.000 | US$ 34.70 | US$ 24.92 | -28.2% | ok |
 | HEAT: Pedal to the Metal | $230.000 | $175.000 | US$ 145.11 | US$ 109.03 | -24.9% | ok |
 | Boticario | $25.000 | $20.000 | US$ 15.77 | US$ 12.46 | -21.0% | ok |
-| Coffee Rush Invierno | $120.000 | $110.000 | US$ 75.71 | US$ 68.54 | -9.5% | ok |
-| Unmatched Battle of Legends Vol. 1 | $110.000 | $102.000 | US$ 69.40 | US$ 63.55 | -8.4% | ok |
 | Garden Nation | $70.000 | $65.000 | US$ 44.16 | US$ 40.50 | -8.3% | ok |
-| Magical Athlete | $86.000 | $80.300 | US$ 54.26 | US$ 50.03 | -7.8% | ok |
 | Power Hungry Pets | $45.000 | $43.600 | US$ 28.39 | US$ 27.17 | -4.3% | ok |
 | Wingspan | $130.000 | $126.900 | US$ 82.02 | US$ 79.07 | -3.6% | ok |
 | Toy Battle | $80.000 | $79.800 | US$ 50.47 | US$ 49.72 | -1.5% | ok |
@@ -37,7 +35,6 @@
 | DIXIT Disney | $100.000 | $100.000 | US$ 63.09 | US$ 62.31 | -1.2% | ok |
 | Everdell (Muestra) | $100.000 | $100.000 | US$ 63.09 | US$ 62.31 | -1.2% | ok |
 | Sushi Go! | $29.500 | $29.500 | US$ 18.61 | US$ 18.38 | -1.2% | ok |
-| Unmatched: Robin Hood vs Bigfoot | $77.000 | $77.000 | US$ 48.58 | US$ 47.98 | -1.2% | ok |
 | Exploding Kittens | $45.000 | $45.000 | US$ 28.39 | US$ 28.04 | -1.2% | ok |
 | Fantasma Blitz | $45.000 | $45.000 | US$ 28.39 | US$ 28.04 | -1.2% | ok |
 | Say my name | $45.000 | $45.000 | US$ 28.39 | US$ 28.04 | -1.2% | ok |
@@ -72,20 +69,16 @@
 | Quickstop Familia | $46.900 | $46.900 | US$ 29.31 | US$ 29.22 | -0.3% | ok |
 | Dungeons & Drinks | $41.900 | $41.900 | US$ 26.19 | US$ 26.11 | -0.3% | ok |
 | Evergreen | $130.000 | $131.300 | US$ 82.02 | US$ 81.81 | -0.3% | ok |
-| Sagrada | $100.000 | $101.000 | US$ 63.09 | US$ 62.93 | -0.3% | ok |
 | Unstable Unicorns | $87.000 | $87.900 | US$ 54.89 | US$ 54.77 | -0.2% | ok |
 | Azul | $127.900 | $127.900 | US$ 79.69 | US$ 79.69 | +0.0% | ok |
 | Azul: Jardín de la Reina | $125.600 | $125.600 | US$ 78.26 | US$ 78.26 | +0.0% | ok |
 | Circadia | $49.900 | $49.900 | US$ 31.09 | US$ 31.09 | +0.0% | ok |
 | Exploding Kittens: El Bien contra el Mal | $65.900 | $65.900 | US$ 41.06 | US$ 41.06 | +0.0% | ok |
-| Garras en Juego | $40.900 | $40.900 | US$ 25.48 | US$ 25.48 | +0.0% | ok |
 | King of Tokyo: Godzilla | $195.600 | $195.600 | US$ 121.87 | US$ 121.87 | +0.0% | ok |
-| Luz | $47.800 | $47.800 | US$ 29.78 | US$ 29.78 | +0.0% | ok |
 | Mazescape Noir | $42.900 | $42.900 | US$ 26.73 | US$ 26.73 | +0.0% | ok |
 | Pandemic | $155.000 | $155.000 | US$ 96.57 | US$ 96.57 | +0.0% | ok |
 | Rock Hard: 1977 | $230.000 | $230.000 | US$ 143.30 | US$ 143.30 | +0.0% | ok |
 | Splendor (nueva edición) | $98.800 | $98.800 | US$ 61.56 | US$ 61.56 | +0.0% | ok |
-| The White Castle: Bōeki (expansión) | $39.900 | $39.900 | US$ 24.86 | US$ 24.86 | +0.0% | ok |
 | The White Castle | $94.900 | $94.900 | US$ 59.13 | US$ 59.13 | +0.0% | ok |
 | Unmatched Battle of Legends Vol. 2 | $165.200 | $165.200 | US$ 102.93 | US$ 102.93 | +0.0% | ok |
 | Unmatched: Houdini vs el Genio | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
@@ -94,7 +87,9 @@
 | Hitster | $72.900 | $72.900 | US$ 45.42 | US$ 45.42 | +0.0% | ok |
 | Saboteur | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
 | Tinderblox | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
+| Unmatched: Robin Hood vs Bigfoot | $77.000 | $78.000 | US$ 48.58 | US$ 48.60 | +0.0% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.53 | +0.1% | ok |
+| Unmatched Battle of Legends Vol. 1 | $110.000 | $112.000 | US$ 69.40 | US$ 69.78 | +0.5% | ok |
 | Código Secreto | $65.000 | $66.200 | US$ 41.01 | US$ 41.25 | +0.6% | ok |
 | King of Tokyo: Monster Box | $230.000 | $234.600 | US$ 145.11 | US$ 146.17 | +0.7% | ok |
 | Duelo por Cardia | $36.000 | $36.800 | US$ 22.71 | US$ 22.93 | +1.0% | ok |
@@ -119,6 +114,7 @@
 | The Hanging Gardens | $60.000 | $62.300 | US$ 37.85 | US$ 38.82 | +2.6% | ok |
 | Covenant | $100.000 | $103.900 | US$ 63.09 | US$ 64.74 | +2.6% | ok |
 | One Round? | $38.000 | $39.600 | US$ 23.97 | US$ 24.67 | +2.9% | ok |
+| Magical Athlete | $86.000 | $89.700 | US$ 54.26 | US$ 55.89 | +3.0% | ok |
 | Amigos de Mierda 2 | $20.000 | $20.900 | US$ 12.62 | US$ 13.02 | +3.2% | ok |
 | Rompecabezas Eibsee Lake - 1000 piezas | $40.000 | $41.800 | US$ 25.24 | US$ 26.04 | +3.2% | ok |
 | El Taller de Papá Noel | $57.800 | $59.900 | US$ 36.12 | US$ 37.32 | +3.3% | ok |
@@ -135,9 +131,9 @@
 | Ultra Pro Protector Eclipse Blanco x50 | $13.832 | $14.600 | US$ 8.64 | US$ 9.10 | +5.3% | ok |
 | Dragon Shield Card Codex 160 - Iron Grey | $56.000 | $59.600 | US$ 35.00 | US$ 37.13 | +6.1% | ok |
 | Sushi GO Party | $58.000 | $62.300 | US$ 36.59 | US$ 38.82 | +6.1% | ok |
+| Sagrada | $100.000 | $107.800 | US$ 63.09 | US$ 67.17 | +6.5% | ok |
 | Zombie Kittens | $45.000 | $48.600 | US$ 28.39 | US$ 30.28 | +6.7% | ok |
 | Carrera Loca | $130.000 | $140.500 | US$ 82.02 | US$ 87.54 | +6.7% | ok |
-| Taco Gato Cabra Queso Pizza Impermeable | $35.000 | $37.900 | US$ 22.08 | US$ 23.61 | +6.9% | ok |
 | Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas | $60.000 | $65.000 | US$ 37.85 | US$ 40.50 | +7.0% | ok |
 | Gaudí | $80.000 | $86.900 | US$ 50.47 | US$ 54.14 | +7.3% | ok |
 | Azul Mini | $85.000 | $92.500 | US$ 53.63 | US$ 57.63 | +7.5% | ok |
@@ -155,6 +151,7 @@
 | Magic Maze | $90.000 | $100.300 | US$ 56.78 | US$ 62.49 | +10.1% | ok |
 | Unstable Unicorns NSFW | $87.000 | $97.000 | US$ 54.89 | US$ 60.44 | +10.1% | ok |
 | Rompecabezas The Starry Night – 2000 piezas | $60.000 | $66.900 | US$ 37.85 | US$ 41.68 | +10.1% | ok |
+| The White Castle: Bōeki (expansión) | $39.900 | $44.000 | US$ 24.86 | US$ 27.41 | +10.3% | ok |
 | Splendor Marvel | $150.000 | $167.600 | US$ 94.64 | US$ 104.42 | +10.3% | ok |
 | Catan: expansión Navegantes | $102.000 | $113.400 | US$ 63.75 | US$ 70.65 | +10.8% | ok |
 | Catan: Piratas y Exploradores | $102.000 | $113.400 | US$ 63.75 | US$ 70.65 | +10.8% | ok |
@@ -162,6 +159,7 @@
 | Splendor Duel | $85.000 | $96.000 | US$ 53.63 | US$ 59.81 | +11.5% | ok |
 | Jinxo | $70.000 | $79.600 | US$ 44.16 | US$ 49.60 | +12.3% | ok |
 | Azul: Pabellón de Verano Mini | $85.000 | $96.800 | US$ 53.63 | US$ 60.31 | +12.5% | ok |
+| Luz | $47.800 | $53.800 | US$ 29.78 | US$ 33.52 | +12.6% | ok |
 | Pradera | $120.000 | $137.200 | US$ 75.71 | US$ 85.48 | +12.9% | ok |
 | Pokémon TCG: Poké Ball Tin 2024 | $54.900 | $62.300 | US$ 34.31 | US$ 38.82 | +13.1% | ok |
 | Pokémon TCG: Dominio Delta - Blíster 3 Sobres (español) | $46.600 | $52.900 | US$ 29.12 | US$ 32.96 | +13.2% | ok |
@@ -174,20 +172,22 @@
 | Mal Trago | $35.000 | $41.600 | US$ 22.08 | US$ 25.92 | +17.4% | ok |
 | Rompecabezas Disney – 2000 piezas | $55.000 | $65.500 | US$ 34.70 | US$ 40.81 | +17.6% | ok |
 | Alce Agrupa Caos - Una Aventura Salvaje | $35.000 | $42.500 | US$ 22.08 | US$ 26.48 | +19.9% | ok |
+| Garras en Juego | $40.900 | $49.900 | US$ 25.48 | US$ 31.09 | +22.0% | ok |
 | Spooky Tower | $70.000 | $86.500 | US$ 44.16 | US$ 53.89 | +22.0% | ok |
 | Código Secreto: Regreso a Hogwarts | $77.500 | $95.900 | US$ 48.90 | US$ 59.75 | +22.2% | ok |
 | 7 Wonders edición Estándar | $160.000 | $200.000 | US$ 100.95 | US$ 124.61 | +23.4% | ok |
 | Brass | $200.000 | $268.100 | US$ 126.18 | US$ 167.04 | +32.4% | ok |
 | King of Tokyo | $100.000 | $136.000 | US$ 63.09 | US$ 84.74 | +34.3% | ok |
+| Taco Gato Cabra Queso Pizza Impermeable | $35.000 | $47.900 | US$ 22.08 | US$ 29.84 | +35.1% | ok |
 | Rompecabezas Color Cactus – 1000 piezas | $40.000 | $57.000 | US$ 25.24 | US$ 35.51 | +40.7% | ok |
 | Face Change | $35.000 | $50.000 | US$ 22.08 | US$ 31.15 | +41.1% | ok |
 | Llamagedón | $45.000 | $65.000 | US$ 28.39 | US$ 40.50 | +42.7% | ok |
 | Cover Your Assets | $45.000 | $67.000 | US$ 28.39 | US$ 41.74 | +47.0% | ok |
 | Don't Get Stabbed! | $45.000 | $67.000 | US$ 28.39 | US$ 41.74 | +47.0% | ok |
-| Experimento 626: un juego de travesuras alienígenas | $36.000 | $55.000 | US$ 22.71 | US$ 34.27 | +50.9% | ok |
 | One Night Ultimate Werewolf | $45.000 | $70.000 | US$ 28.39 | US$ 43.61 | +53.6% | ok |
 | Rompecabezas Poppies Panorama – 1000 piezas | $40.000 | $67.000 | US$ 25.24 | US$ 41.74 | +65.4% | ok |
 | Flip 7 | $35.000 | $59.990 | US$ 22.08 | US$ 37.38 | +69.3% | ok |
+| Experimento 626: un juego de travesuras alienígenas | $36.000 | $65.000 | US$ 22.71 | US$ 40.50 | +78.3% | ok |
 | Rompecabezas Mosaic Tree of Life – 1000 piezas | $40.000 | $73.700 | US$ 25.24 | US$ 45.92 | +81.9% | ok |
 | Rompecabezas Emerald Peacock – 1000 piezas | $40.000 | $74.500 | US$ 25.24 | US$ 46.42 | +83.9% | ok |
 | Terraforming mars: El juego de dados | $35.000 | $86.000 | US$ 22.08 | US$ 53.58 | +142.7% | ok |
