@@ -1,9 +1,9 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (27/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (28/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
-- Productos en la base: 182 (nuevos hoy: 0, ya no están en la tienda: 0)
+- Productos en la base: 229 (nuevos hoy: 47, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 1**
 
@@ -54,7 +54,6 @@
 | The Mind | $45.000 | $45.200 | US$ 28.39 | US$ 28.16 | -0.8% | ok |
 | El Jardin de Alicia | $50.000 | $50.300 | US$ 31.55 | US$ 31.34 | -0.7% | ok |
 | Patchwork | $110.000 | $111.000 | US$ 69.40 | US$ 69.16 | -0.3% | ok |
-| Folios Classic Standard 63,5 x 88 mm | $9.600 | $9.600 | US$ 6.00 | US$ 5.98 | -0.3% | ok |
 | Dixit Daydreams | $57.900 | $57.900 | US$ 36.19 | US$ 36.07 | -0.3% | ok |
 | Dixit Harmonies | $57.900 | $57.900 | US$ 36.19 | US$ 36.07 | -0.3% | ok |
 | Dixit Journey | $57.900 | $57.900 | US$ 36.19 | US$ 36.07 | -0.3% | ok |
@@ -84,9 +83,54 @@
 | Unmatched: Houdini vs el Genio | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
 | Unmatched: Slings & Arrows | $165.000 | $165.000 | US$ 102.80 | US$ 102.80 | +0.0% | ok |
 | Unmatched: Sun's Origin | $104.500 | $104.500 | US$ 65.11 | US$ 65.11 | +0.0% | ok |
-| Hitster | $72.900 | $72.900 | US$ 45.42 | US$ 45.42 | +0.0% | ok |
-| Saboteur | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
 | Tinderblox | $38.900 | $38.900 | US$ 24.24 | US$ 24.24 | +0.0% | ok |
+| A.T.R. | $49.000 | $49.000 | US$ 30.53 | US$ 30.53 | +0.0% | ok |
+| Álbum Pokémon Pikachu Ultra Pro 9 bolsillos | $110.000 | $110.000 | US$ 68.54 | US$ 68.54 | +0.0% | ok |
+| Alice ha desaparecido | $62.000 | $62.000 | US$ 38.63 | US$ 38.63 | +0.0% | ok |
+| Alice ha desaparecido: Silent Falls | $55.000 | $55.000 | US$ 34.27 | US$ 34.27 | +0.0% | ok |
+| Castle Builder | $64.500 | $64.500 | US$ 40.19 | US$ 40.19 | +0.0% | ok |
+| Datos No Opiniones: Drogas Legales (y de las otras) | $2.200 | $2.200 | US$ 1.37 | US$ 1.37 | +0.0% | ok |
+| Datos No Opiniones: Sexo y otras chanchadas | $22.000 | $22.000 | US$ 13.71 | US$ 13.71 | +0.0% | ok |
+| El Laberinto Mágico | $79.900 | $79.900 | US$ 49.78 | US$ 49.78 | +0.0% | ok |
+| Ethnos | $92.000 | $92.000 | US$ 57.32 | US$ 57.32 | +0.0% | ok |
+| Everdell: Edición Esencial | $126.900 | $126.900 | US$ 79.07 | US$ 79.07 | +0.0% | ok |
+| Faraway | $54.000 | $54.000 | US$ 33.64 | US$ 33.64 | +0.0% | ok |
+| Finspan | $112.900 | $112.900 | US$ 70.34 | US$ 70.34 | +0.0% | ok |
+| Folios Classic Chimera 57,5 x 89 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Copper 65 x 100 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Euro 59 x 92 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Gold 80 x 120 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Helvetic 45 x 90 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Mini Euro 44 x 68 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic Mini USA 41 x 63 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| Folios Classic USA 56 x 87 mm | $9.900 | $9.900 | US$ 6.17 | US$ 6.17 | +0.0% | ok |
+| HDP 0 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 2 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 3 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 4 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 5 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 6 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 7 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP 8 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP Fútbol | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP Política | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP Religiones | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP Sexo | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| HDP Sexo 2 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| La Grieta | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| La Grieta 2 | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| La Grieta Fútbol | $12.000 | $12.000 | US$ 7.48 | US$ 7.48 | +0.0% | ok |
+| La Torre Encantada | $36.000 | $36.000 | US$ 22.43 | US$ 22.43 | +0.0% | ok |
+| Mazescape: Versailles | $25.600 | $25.600 | US$ 15.95 | US$ 15.95 | +0.0% | ok |
+| Pokémon TCG: Mega Moonlit Tin x6 | $92.000 | $92.000 | US$ 57.32 | US$ 57.32 | +0.0% | ok |
+| Pokémon TCG: Mega Zygarde ex Premium Collection | $165.600 | $165.600 | US$ 103.18 | US$ 103.18 | +0.0% | ok |
+| Pokémon TCG: Poké Ball Tin 2025 | $69.900 | $69.900 | US$ 43.55 | US$ 43.55 | +0.0% | ok |
+| Póquer de Bichos | $38.000 | $38.000 | US$ 23.68 | US$ 23.68 | +0.0% | ok |
+| Protectores Pokémon Pikachu 2019 (65 unidades) | $46.500 | $46.500 | US$ 28.97 | US$ 28.97 | +0.0% | ok |
+| Scythe | $192.000 | $192.000 | US$ 119.63 | US$ 119.63 | +0.0% | ok |
+| The White Castle: Matcha | $59.900 | $59.900 | US$ 37.32 | US$ 37.32 | +0.0% | ok |
+| Traidores a Bordo | $39.800 | $39.800 | US$ 24.80 | US$ 24.80 | +0.0% | ok |
+| Wingspan: expansión Américas | $67.900 | $67.900 | US$ 42.31 | US$ 42.31 | +0.0% | ok |
 | Unmatched: Robin Hood vs Bigfoot | $77.000 | $78.000 | US$ 48.58 | US$ 48.60 | +0.0% | ok |
 | Azul Duel | $80.000 | $81.100 | US$ 50.47 | US$ 50.53 | +0.1% | ok |
 | Unmatched Battle of Legends Vol. 1 | $110.000 | $112.000 | US$ 69.40 | US$ 69.78 | +0.5% | ok |
@@ -111,8 +155,10 @@
 | Decisiones de Mierda | $20.000 | $20.700 | US$ 12.62 | US$ 12.90 | +2.2% | ok |
 | Skull King | $51.000 | $52.800 | US$ 32.18 | US$ 32.90 | +2.2% | ok |
 | Hive Pocket Ultimate | $50.000 | $51.800 | US$ 31.55 | US$ 32.27 | +2.3% | ok |
+| Saboteur | $38.900 | $39.900 | US$ 24.24 | US$ 24.86 | +2.6% | ok |
 | The Hanging Gardens | $60.000 | $62.300 | US$ 37.85 | US$ 38.82 | +2.6% | ok |
 | Covenant | $100.000 | $103.900 | US$ 63.09 | US$ 64.74 | +2.6% | ok |
+| Folios Classic Standard 63,5 x 88 mm | $9.600 | $9.900 | US$ 6.00 | US$ 6.17 | +2.8% | ok |
 | One Round? | $38.000 | $39.600 | US$ 23.97 | US$ 24.67 | +2.9% | ok |
 | Magical Athlete | $86.000 | $89.700 | US$ 54.26 | US$ 55.89 | +3.0% | ok |
 | Amigos de Mierda 2 | $20.000 | $20.900 | US$ 12.62 | US$ 13.02 | +3.2% | ok |
@@ -134,6 +180,7 @@
 | Sagrada | $100.000 | $107.800 | US$ 63.09 | US$ 67.17 | +6.5% | ok |
 | Zombie Kittens | $45.000 | $48.600 | US$ 28.39 | US$ 30.28 | +6.7% | ok |
 | Carrera Loca | $130.000 | $140.500 | US$ 82.02 | US$ 87.54 | +6.7% | ok |
+| Hitster | $72.900 | $77.900 | US$ 45.42 | US$ 48.54 | +6.9% | ok |
 | Rompecabezas - A sunday afternoon on the island of la grand jatte - 2000 piezas | $60.000 | $65.000 | US$ 37.85 | US$ 40.50 | +7.0% | ok |
 | Gaudí | $80.000 | $86.900 | US$ 50.47 | US$ 54.14 | +7.3% | ok |
 | Azul Mini | $85.000 | $92.500 | US$ 53.63 | US$ 57.63 | +7.5% | ok |
@@ -161,7 +208,6 @@
 | Azul: Pabellón de Verano Mini | $85.000 | $96.800 | US$ 53.63 | US$ 60.31 | +12.5% | ok |
 | Luz | $47.800 | $53.800 | US$ 29.78 | US$ 33.52 | +12.6% | ok |
 | Pradera | $120.000 | $137.200 | US$ 75.71 | US$ 85.48 | +12.9% | ok |
-| Pokémon TCG: Poké Ball Tin 2024 | $54.900 | $62.300 | US$ 34.31 | US$ 38.82 | +13.1% | ok |
 | Pokémon TCG: Dominio Delta - Blíster 3 Sobres (español) | $46.600 | $52.900 | US$ 29.12 | US$ 32.96 | +13.2% | ok |
 | Pokémon TCG: Trainer's Toolkit 2024 (inglés) | $124.800 | $142.000 | US$ 78.00 | US$ 88.47 | +13.4% | ok |
 | The Gang | $36.000 | $41.900 | US$ 22.71 | US$ 26.11 | +15.0% | ok |
@@ -172,13 +218,14 @@
 | Mal Trago | $35.000 | $41.600 | US$ 22.08 | US$ 25.92 | +17.4% | ok |
 | Rompecabezas Disney – 2000 piezas | $55.000 | $65.500 | US$ 34.70 | US$ 40.81 | +17.6% | ok |
 | Alce Agrupa Caos - Una Aventura Salvaje | $35.000 | $42.500 | US$ 22.08 | US$ 26.48 | +19.9% | ok |
-| Garras en Juego | $40.900 | $49.900 | US$ 25.48 | US$ 31.09 | +22.0% | ok |
+| Pokémon TCG: Poké Ball Tin 2024 | $54.900 | $66.700 | US$ 34.31 | US$ 41.56 | +21.1% | ok |
 | Spooky Tower | $70.000 | $86.500 | US$ 44.16 | US$ 53.89 | +22.0% | ok |
 | Código Secreto: Regreso a Hogwarts | $77.500 | $95.900 | US$ 48.90 | US$ 59.75 | +22.2% | ok |
 | 7 Wonders edición Estándar | $160.000 | $200.000 | US$ 100.95 | US$ 124.61 | +23.4% | ok |
 | Brass | $200.000 | $268.100 | US$ 126.18 | US$ 167.04 | +32.4% | ok |
 | King of Tokyo | $100.000 | $136.000 | US$ 63.09 | US$ 84.74 | +34.3% | ok |
 | Taco Gato Cabra Queso Pizza Impermeable | $35.000 | $47.900 | US$ 22.08 | US$ 29.84 | +35.1% | ok |
+| Garras en Juego | $40.900 | $56.000 | US$ 25.48 | US$ 34.89 | +36.9% | ok |
 | Rompecabezas Color Cactus – 1000 piezas | $40.000 | $57.000 | US$ 25.24 | US$ 35.51 | +40.7% | ok |
 | Face Change | $35.000 | $50.000 | US$ 22.08 | US$ 31.15 | +41.1% | ok |
 | Llamagedón | $45.000 | $65.000 | US$ 28.39 | US$ 40.50 | +42.7% | ok |
