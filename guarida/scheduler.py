@@ -155,8 +155,15 @@ def slide_url(rel: str, today: str, n: int) -> str:
     return retry(lambda: images.upload(Image.open(ROOT / rel).convert("RGB"), f"{today}_{n}.jpg"))
 
 
-def find_entry(today: str) -> dict | None:
-    return next((e for e in json.loads(CAL.read_text(encoding="utf-8")) if e["date"] == today), None)
+EXTRAS = DATA / "calendar_extras.json"
+
+
+def find_entries(today: str) -> list[dict]:
+    """Post del calendario + posts extra del día (calendar_extras.json, con "slot"), para publicar dos el mismo día."""
+    out = [e for e in json.loads(CAL.read_text(encoding="utf-8")) if e["date"] == today][:1]
+    if EXTRAS.exists():
+        out += [e for e in json.loads(EXTRAS.read_text(encoding="utf-8")) if e["date"] == today]
+    return out
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -172,10 +179,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     today = args.date or date.today().isoformat()
 
-    entry = find_entry(today)
-    if not entry:
+    entries = find_entries(today)
+    if not entries:
         log(f"{today}: sin publicación programada")
         return 0
+    return max(run_entry(e, f"{today}-{e['slot']}" if e.get("slot") else today, args) for e in entries)
+
+
+def run_entry(entry: dict, today: str, args) -> int:
+    """Publica una entrada; `today` es la clave (fecha, o fecha-slot para los extras)."""
     state = load_state()
     st = state.setdefault(today, {"attempts": 0})
     if st.get("done"):

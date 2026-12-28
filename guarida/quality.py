@@ -97,9 +97,9 @@ def check_static(entry: dict, calendar: list[dict] | None = None) -> list[tuple[
             out.append(("error", "el caption dice que el local abre el 12/12 pero esa fecha ya pasó"))
         if "Ya estamos en Paseo Alta Italia" in cap and before:
             out.append(("aviso", "el caption dice 'ya estamos' antes de la apertura"))
-    if entry.get("kind") != "catan" and not LINE.search(cap):
+    if entry.get("kind") not in ("catan", "agenda") and not LINE.search(cap):
         out.append(("aviso", "el caption no tiene links de producto"))
-    if entry.get("kind") != "catan":
+    if entry.get("kind") not in ("catan", "agenda"):
         out += check_copy(cap)
     if calendar and any(o.get("date") != entry.get("date") and o.get("caption") == cap for o in calendar):
         out.append(("aviso", "caption repetido en otro día"))

@@ -2,6 +2,12 @@
 data/*
 !data/calendar.json
 !data/calendar/
+!data/calendar_extras.json
+!data/eventos/
+data/eventos/*
+!data/eventos/agenda-enero-2027/
+data/eventos/agenda-enero-2027/*
+!data/eventos/agenda-enero-2027/canva/
 __pycache__/
 .pytest_cache/
 
