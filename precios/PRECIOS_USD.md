@@ -1,9 +1,9 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (28/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (29/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
-- Productos en la base: 229 (nuevos hoy: 47, ya no están en la tienda: 0)
+- Productos en la base: 229 (nuevos hoy: 0, ya no están en la tienda: 0)
 - Umbral de alerta: caída de 35% o más en USD
 - **Productos en alerta: 1**
 
@@ -89,7 +89,6 @@
 | Alice ha desaparecido | $62.000 | $62.000 | US$ 38.63 | US$ 38.63 | +0.0% | ok |
 | Alice ha desaparecido: Silent Falls | $55.000 | $55.000 | US$ 34.27 | US$ 34.27 | +0.0% | ok |
 | Castle Builder | $64.500 | $64.500 | US$ 40.19 | US$ 40.19 | +0.0% | ok |
-| Datos No Opiniones: Drogas Legales (y de las otras) | $2.200 | $2.200 | US$ 1.37 | US$ 1.37 | +0.0% | ok |
 | Datos No Opiniones: Sexo y otras chanchadas | $22.000 | $22.000 | US$ 13.71 | US$ 13.71 | +0.0% | ok |
 | El Laberinto Mágico | $79.900 | $79.900 | US$ 49.78 | US$ 49.78 | +0.0% | ok |
 | Ethnos | $92.000 | $92.000 | US$ 57.32 | US$ 57.32 | +0.0% | ok |
@@ -238,3 +237,4 @@
 | Rompecabezas Mosaic Tree of Life – 1000 piezas | $40.000 | $73.700 | US$ 25.24 | US$ 45.92 | +81.9% | ok |
 | Rompecabezas Emerald Peacock – 1000 piezas | $40.000 | $74.500 | US$ 25.24 | US$ 46.42 | +83.9% | ok |
 | Terraforming mars: El juego de dados | $35.000 | $86.000 | US$ 22.08 | US$ 53.58 | +142.7% | ok |
+| Datos No Opiniones: Drogas Legales (y de las otras) | $2.200 | $22.000 | US$ 1.37 | US$ 13.71 | +900.7% | ok |
