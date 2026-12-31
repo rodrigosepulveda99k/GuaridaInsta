@@ -1,6 +1,6 @@
 # Precios en USD (dólar oficial)
 
-- Hoy (30/12/2026): oficial compra **$1.605** / venta $1.655
+- Hoy (31/12/2026): oficial compra **$1.605** / venta $1.655
 - Snapshot base: 2026-12-01 con oficial compra $1.585
 - Dólar hoy vs. base: **+1.3%**
 - Productos en la base: 229 (nuevos hoy: 0, ya no están en la tienda: 0)
@@ -88,7 +88,6 @@
 | Álbum Pokémon Pikachu Ultra Pro 9 bolsillos | $110.000 | $110.000 | US$ 68.54 | US$ 68.54 | +0.0% | ok |
 | Alice ha desaparecido | $62.000 | $62.000 | US$ 38.63 | US$ 38.63 | +0.0% | ok |
 | Alice ha desaparecido: Silent Falls | $55.000 | $55.000 | US$ 34.27 | US$ 34.27 | +0.0% | ok |
-| Castle Builder | $64.500 | $64.500 | US$ 40.19 | US$ 40.19 | +0.0% | ok |
 | Datos No Opiniones: Sexo y otras chanchadas | $22.000 | $22.000 | US$ 13.71 | US$ 13.71 | +0.0% | ok |
 | El Laberinto Mágico | $79.900 | $79.900 | US$ 49.78 | US$ 49.78 | +0.0% | ok |
 | Ethnos | $92.000 | $92.000 | US$ 57.32 | US$ 57.32 | +0.0% | ok |
@@ -192,6 +191,7 @@
 | The Lord of the Rings: Adventure to Mount Doom | $200.000 | $220.000 | US$ 126.18 | US$ 137.07 | +8.6% | ok |
 | La Isla de los Gatos | $110.000 | $121.200 | US$ 69.40 | US$ 75.51 | +8.8% | ok |
 | Salem | $90.000 | $99.200 | US$ 56.78 | US$ 61.81 | +8.9% | ok |
+| Castle Builder | $64.500 | $70.460 | US$ 40.19 | US$ 43.90 | +9.2% | ok |
 | Dixit | $100.000 | $110.900 | US$ 63.09 | US$ 69.10 | +9.5% | ok |
 | Polilla Tramposa | $35.000 | $38.900 | US$ 22.08 | US$ 24.24 | +9.8% | ok |
 | Magic Maze | $90.000 | $100.300 | US$ 56.78 | US$ 62.49 | +10.1% | ok |
